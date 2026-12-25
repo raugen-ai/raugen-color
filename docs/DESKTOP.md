@@ -87,3 +87,10 @@ CSS export writes `:root` variables and a `--gradient` value. Tailwind export wr
 | Ctrl+S | Save palette |
 | Ctrl+C | Copy palette |
 | Ctrl+E | Export PNG |
+
+## Related documents
+
+- [Product overview](../README.md)
+- [Screenshots](ui/README.md)
+- [Packaging](../packaging/README.md)
+- [Python library](LIBRARY.md)

@@ -33,4 +33,42 @@ colors = extract(photo, 5)
 render_palette(colors).save("palette.png")
 ```
 
-Other calls include `rgb`, `hsv`, `cmyk`, `sample`, `nearest_pantone`, `search_palettes`, and `export_palette`. Invalid photo or export input raises `StudioError`.
+Invalid photo or export input raises `StudioError`. Invalid hex input to the search helpers raises `ValueError`.
+
+## API
+
+| Name | What it does |
+| --- | --- |
+| `hex_color(value)` | Return a normalized `#RRGGBB` color, or `None` if the value is not hex |
+| `rgb(color)` | Return `[r, g, b]` for a hex color |
+| `to_hex(values)` | Return a hex color from RGB values |
+| `hsv(color)` | Return `[hue, saturation, value]` |
+| `from_hsv(h, s, v)` | Return a hex color from HSV values |
+| `cmyk(color)` | Return `[c, m, y, k]` |
+| `from_cmyk(values)` | Return a hex color from CMYK values |
+| `luminance(color)` | Return relative luminance |
+| `contrast(a, b)` | Return the WCAG contrast ratio of two colors |
+| `wcag(score)` | Return which WCAG levels a contrast score meets |
+| `ink(background)` | Return black or white text for a background color |
+| `steps(start, end, count)` | Return evenly spaced colors between two endpoints |
+| `harmonize(base, mode)` | Return a harmony palette. Modes are the keys of `HARMONIES` |
+| `HARMONIES` | Harmony names and hue offsets |
+| `distance(a, b)` | Return the color distance used for nearest-color search |
+| `dominant(pixels, count)` | Return dominant colors from RGBA pixel bytes |
+| `open_photo(path)` | Open a photo and return a Pillow image |
+| `sample(image, x, y)` | Return the hex color at a relative position from 0 to 1 |
+| `extract(image, count)` | Return a palette extracted from a photo |
+| `palette_text(colors, fmt, css)` | Return CSS, Tailwind, JSON, or SVG text for a palette |
+| `export_palette(path, colors, fmt, css)` | Write a palette file and return the path |
+| `render_palette(colors, width=1440, height=810)` | Render palette swatches |
+| `render_gradient(colors, angle, radial, width, height)` | Render a linear or radial gradient |
+| `render_collage(photo, colors, position)` | Render a photo with a swatch strip |
+| `export_png(path, colors, ...)` | Write a palette, gradient, or collage PNG |
+| `parse_palette_text(text)` | Read hex colors from pasted text |
+| `Palette` | Working palette with `colors` and `css()` |
+| `NAMED_COLORS`, `PALETTES`, `GRADIENTS`, `PANTONE` | Built-in color collections |
+| `search_named(query="", category="")` | Search named colors |
+| `search_palettes(query="", category="")` | Search palettes |
+| `search_gradients(query="")` | Search gradients |
+| `nearest_pantone(color, count=5)` | Return the nearest curated Pantone references |
+| `StudioError` | Raised when a photo or export cannot be completed |
