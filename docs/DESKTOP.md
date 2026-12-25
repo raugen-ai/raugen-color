@@ -6,7 +6,7 @@ This guide describes the raugen-color workspace and the tasks you can complete i
 
 ## Workspace
 
-Start the studio with `python -m raugen_color`. It opens at [http://127.0.0.1:8773/](http://127.0.0.1:8773/).
+Start the studio with `make run`. It opens at [http://127.0.0.1:8773/](http://127.0.0.1:8773/).
 
 The workspace has four areas:
 
