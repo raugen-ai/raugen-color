@@ -8,7 +8,7 @@ The online color studio is [Color Studio](https://raugen.com/ai-studio/color-stu
 
 ## Get the studio
 
-Run raugen-color from source, or build a desktop package with the [packaging guide](packaging/README.md). A packaged build includes Python, so it opens without a separate Python install. Running from source opens the local studio in your browser. Photos and palettes stay on this device.
+Start raugen-color from this repository, or build a desktop package with the [packaging guide](packaging/README.md). A packaged build includes Python, so it opens without a separate Python install. The local studio opens in your browser. Photos and palettes stay on this device.
 
 ## Features
 
@@ -43,7 +43,27 @@ Pantone matches are approximate screen comparisons against a curated reference l
 - A browser, when running the studio from source
 - No separate Python install for a packaged desktop build
 
-## Run from source
+## Start the studio
+
+Install [Python 3.11 or later](https://www.python.org/downloads/), then clone the repository and start the studio. The first start creates a local environment, installs the package, and opens [http://127.0.0.1:8773/](http://127.0.0.1:8773/). Later starts reuse that environment.
+
+Windows: double-click `run.bat`, or:
+
+```powershell
+git clone https://github.com/raugen-ai/raugen-color.git
+cd raugen-color
+py -3 run.py
+```
+
+macOS: double-click `run.command`, or:
+
+```bash
+git clone https://github.com/raugen-ai/raugen-color.git
+cd raugen-color
+python3 run.py
+```
+
+Linux:
 
 ```bash
 git clone https://github.com/raugen-ai/raugen-color.git
@@ -51,17 +71,16 @@ cd raugen-color
 make run
 ```
 
-`make run` creates `.venv` if needed, installs the package, and opens the studio at [http://127.0.0.1:8773/](http://127.0.0.1:8773/). Use `make run ARGS=--no-browser` on a headless host, or `make run PORT=8873` for another port. `make test` runs the test suite. `make package` builds the desktop package for the current system.
+Use `--no-browser` on a headless host, or `--port 8873` for another port. `make test` runs the test suite. `make package` builds the desktop package for the current system.
 
-On Windows without Make:
+Without cloning the repository:
 
-```powershell
-git clone https://github.com/raugen-ai/raugen-color.git
-cd raugen-color
-py -3 -m venv .venv
-.venv\Scripts\pip install -e .
-.venv\Scripts\python.exe -m raugen_color
+```bash
+pip install git+https://github.com/raugen-ai/raugen-color.git
+python -m raugen_color
 ```
+
+On Windows, use `py -3 -m pip install git+https://github.com/raugen-ai/raugen-color.git` and `py -3 -m raugen_color`.
 
 ## Use from Python
 

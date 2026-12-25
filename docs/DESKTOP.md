@@ -6,7 +6,7 @@ This guide describes the raugen-color workspace and the tasks you can complete i
 
 ## Workspace
 
-From the repository root, start the studio with `make run`. It opens at [http://127.0.0.1:8773/](http://127.0.0.1:8773/).
+Start the studio from the repository root. On Windows, double-click `run.bat` or run `py -3 run.py`. On macOS, double-click `run.command` or run `python3 run.py`. On Linux, run `make run` or `python3 run.py`. It opens at [http://127.0.0.1:8773/](http://127.0.0.1:8773/).
 
 The workspace has four areas:
 
