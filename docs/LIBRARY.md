@@ -12,9 +12,9 @@ From a local checkout:
 pip install -e .
 ```
 
-Importing the package does not open the desktop window.
+Importing the package does not start the studio.
 
-The desktop studio and other packages use the same `Engine`. Create one engine, edit its palette, extract colors from a photo, and export.
+The local studio and other packages use the same `Engine`. Create one engine, edit its palette, extract colors from a photo, and export.
 
 ```python
 from raugen_color import Engine

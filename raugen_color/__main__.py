@@ -1,4 +1,4 @@
-"""Launch the raugen-color desktop studio."""
+"""Launch the raugen-color studio."""
 
 from raugen_color.studio import main
 

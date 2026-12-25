@@ -1,6 +1,6 @@
-"""raugen-color desktop studio and color library.
+"""raugen-color local studio and color library.
 
-Importing this package does not start the desktop window.
+Importing this package does not start the studio.
 """
 
 from raugen_color.colors import (

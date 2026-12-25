@@ -1,6 +1,6 @@
 # Packaging raugen-color
 
-Windows and Linux packages freeze the studio with PyInstaller. Mac packages include a private CPython runtime and the studio's Python libraries. Each package includes Python and Qt, so users can open it without installing those separately.
+Windows and Linux packages freeze the studio with PyInstaller. Mac packages include a private CPython runtime and the studio's Python libraries. Each package includes Python, so users can open it without installing Python separately.
 
 | System | Package |
 | --- | --- |
@@ -9,7 +9,7 @@ Windows and Linux packages freeze the studio with PyInstaller. Mac packages incl
 | Apple Silicon Mac | `raugen-color-macos-arm64.dmg` |
 | Intel Mac | `raugen-color-macos-x86_64.dmg` |
 
-The packages include the studio, Python, and Qt.
+The packages include the studio and Python.
 
 ## Requirements
 
@@ -58,7 +58,7 @@ On Linux, with Docker:
 packaging/build_windows_docker.sh
 ```
 
-The Windows build writes `dist/release/raugen-color.exe`. It also downloads the ICU libraries Qt needs on Windows and stores them in `packaging/windows-icu/`.
+The Windows build writes `dist/release/raugen-color.exe`.
 
 ## macOS
 

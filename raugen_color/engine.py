@@ -190,7 +190,7 @@ def export_png(
 
 
 class Engine:
-    """Central color engine used by the desktop studio and other packages."""
+    """Central color engine used by the local studio and other packages."""
 
     def __init__(self, saved_path: str | Path | None = None, tool_id: str = DEFAULT_TOOL) -> None:
         self.palette = Palette(tool_id)

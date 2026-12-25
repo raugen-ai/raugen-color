@@ -9,7 +9,7 @@ def test_import_does_not_load_the_desktop_window() -> None:
     script = (
         "import sys, raugen_color; "
         "assert 'raugen_color.studio' not in sys.modules; "
-        "assert 'PySide6' not in sys.modules; "
+        "assert 'raugen_color.server' not in sys.modules; "
         "from raugen_color import Engine, contrast, harmonize, hex_color"
     )
     subprocess.check_call([sys.executable, "-c", script])

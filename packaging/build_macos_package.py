@@ -24,8 +24,6 @@ APP_NAME = "raugen-color"
 PYTHON_VERSION = LOCK["python_version"]
 PYTHON_MINOR = ".".join(PYTHON_VERSION.split(".")[:2])
 REQUIREMENTS = [
-    "PySide6-Essentials==6.11.3",
-    "shiboken6==6.11.3",
     "pillow==13.0.0",
 ]
 
@@ -191,9 +189,6 @@ def stage_payload(work: Path, target: str) -> Path:
     site.mkdir(parents=True, exist_ok=True)
     for wheel in sorted(wheels.glob("*.whl")):
         install_wheel(wheel, site, prefix)
-    drivers = site / "PySide6" / "Qt" / "plugins" / "sqldrivers"
-    if drivers.exists():
-        shutil.rmtree(drivers)
     shutil.copytree(
         ROOT / "raugen_color",
         payload / "raugen_color",

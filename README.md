@@ -1,6 +1,6 @@
 # raugen-color
 
-raugen-color is a desktop color studio for Windows, macOS, and Linux. Browse named colors, palettes, and gradients, build harmonies, extract colors from a photo, check contrast, compare approximate Pantone references, and export CSS, Tailwind, JSON, SVG, or PNG. The same package can also be imported from another Python program.
+raugen-color is a local color studio for Windows, macOS, and Linux. Browse named colors, palettes, and gradients, build harmonies, extract colors from a photo, check contrast, compare approximate Pantone references, and export CSS, Tailwind, JSON, SVG, or PNG. The studio opens in your browser and keeps photos and palettes on this device. The same package can also be imported from another Python program.
 
 The online color studio is [Color Studio](https://raugen.com/ai-studio/color-studio) on raugen.com.
 
@@ -8,7 +8,7 @@ The online color studio is [Color Studio](https://raugen.com/ai-studio/color-stu
 
 ## Get the studio
 
-Run raugen-color from source, or build a desktop package with the [packaging guide](packaging/README.md). A packaged build includes Python and Qt, so it opens without a separate Python install. Photos and palettes stay on this device.
+Run raugen-color from source, or build a desktop package with the [packaging guide](packaging/README.md). A packaged build includes Python, so it opens without a separate Python install. Running from source opens the local studio in your browser. Photos and palettes stay on this device.
 
 ## Features
 
@@ -24,7 +24,7 @@ Run raugen-color from source, or build a desktop package with the [packaging gui
 - Save the latest 24 palettes on this device
 - Export CSS variables, Tailwind tokens, JSON, SVG swatches, or a PNG
 
-See the [user guide](docs/DESKTOP.md) for the workspace, menus, and step-by-step tasks.
+See the [user guide](docs/DESKTOP.md) for the workspace and step-by-step tasks.
 
 Pantone matches are approximate screen comparisons against a curated reference list. Check a physical color guide before printing.
 
@@ -40,6 +40,7 @@ Pantone matches are approximate screen comparisons against a curated reference l
 
 - Windows, macOS, or Linux
 - Python 3.11 or later, when running from source or using the library
+- A browser, when running the studio from source
 - No separate Python install for a packaged desktop build
 
 ## Install from source
@@ -81,7 +82,7 @@ Install the package in the environment that will import it:
 pip install git+https://github.com/raugen-ai/raugen-color.git
 ```
 
-The import name is `raugen_color`. Importing the library does not open the desktop window.
+The import name is `raugen_color`. Importing the library does not start the studio.
 
 ```python
 from raugen_color import Engine
@@ -96,7 +97,7 @@ The [library guide](docs/LIBRARY.md) lists the engine and every public function,
 
 ## Build a desktop package
 
-The [packaging guide](packaging/README.md) builds `raugen-color.exe`, `raugen-color-linux`, and the two Mac disk images. Each package includes the studio, Python, and Qt.
+The [packaging guide](packaging/README.md) builds `raugen-color.exe`, `raugen-color-linux`, and the two Mac disk images. Each package includes the studio and Python.
 
 ## Documentation
 

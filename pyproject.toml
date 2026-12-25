@@ -1,10 +1,9 @@
 [project]
 name = "raugen-color"
 version = "0.1.0"
-description = "raugen-color desktop studio and color library"
+description = "raugen-color local studio and color library"
 requires-python = ">=3.11"
 dependencies = [
-  "PySide6>=6.10",
   "pillow>=10",
 ]
 
@@ -23,7 +22,7 @@ build-backend = "setuptools.build_meta"
 include = ["raugen_color*"]
 
 [tool.setuptools.package-data]
-raugen_color = ["data/*"]
+raugen_color = ["data/*", "web/**/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
