@@ -80,15 +80,25 @@ def _stop_color(colors: list[str], t: float) -> tuple[int, int, int]:
 
 
 def render_gradient(colors: list[str], angle: float, radial: bool, width: int, height: int) -> Image.Image:
-    image = Image.new("RGB", (width, height))
-    pixels = image.load()
+    stops = [rgb(color) for color in colors]
+    pixels = bytearray(width * height * 3)
+    last = max(1, len(stops) - 1)
     if radial:
         cx, cy = width / 2, height / 2
         radius = math.hypot(width, height) / 2 or 1
         for y in range(height):
+            row = y * width * 3
             for x in range(width):
-                pixels[x, y] = _stop_color(colors, math.hypot(x - cx, y - cy) / radius)
-        return image
+                t = min(1.0, math.hypot(x - cx, y - cy) / radius)
+                scaled = t * last
+                index = min(last - 1, int(scaled)) if last else 0
+                local = scaled - index
+                start, end = stops[index], stops[min(index + 1, len(stops) - 1)]
+                offset = row + x * 3
+                pixels[offset] = int(start[0] + (end[0] - start[0]) * local)
+                pixels[offset + 1] = int(start[1] + (end[1] - start[1]) * local)
+                pixels[offset + 2] = int(start[2] + (end[2] - start[2]) * local)
+        return Image.frombytes("RGB", (width, height), bytes(pixels))
     radians = math.radians(angle)
     dx, dy = math.sin(radians), -math.cos(radians)
     length = (abs(width * dx) + abs(height * dy)) / 2 or 1
@@ -97,10 +107,18 @@ def render_gradient(colors: list[str], angle: float, radial: bool, width: int, h
     vx, vy = x1 - x0, y1 - y0
     denom = vx * vx + vy * vy or 1
     for y in range(height):
+        row = y * width * 3
         for x in range(width):
-            t = ((x - x0) * vx + (y - y0) * vy) / denom
-            pixels[x, y] = _stop_color(colors, t)
-    return image
+            t = max(0.0, min(1.0, ((x - x0) * vx + (y - y0) * vy) / denom))
+            scaled = t * last
+            index = min(last - 1, int(scaled)) if last else 0
+            local = scaled - index
+            start, end = stops[index], stops[min(index + 1, len(stops) - 1)]
+            offset = row + x * 3
+            pixels[offset] = int(start[0] + (end[0] - start[0]) * local)
+            pixels[offset + 1] = int(start[1] + (end[1] - start[1]) * local)
+            pixels[offset + 2] = int(start[2] + (end[2] - start[2]) * local)
+    return Image.frombytes("RGB", (width, height), bytes(pixels))
 
 
 def render_palette(colors: list[str], width: int = 1440, height: int = 810) -> Image.Image:

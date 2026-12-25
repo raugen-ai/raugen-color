@@ -108,20 +108,30 @@ def pixmap_from_image(image) -> QPixmap:
 
 
 def wheel_image(size: int = 320) -> QImage:
-    image = QImage(size, size, QImage.Format.Format_ARGB32)
-    image.fill(QColor(0, 0, 0, 0))
+    table = []
+    for hue in range(360):
+        row = []
+        for sat in range(101):
+            red, green, blue = rgb(from_hsv(hue, sat, 100))
+            row.append(bytes((blue, green, red, 255)))
+        table.append(row)
     center = (size - 1) / 2
     radius = size / 2 - 1
+    pixels = bytearray(size * size * 4)
     for y in range(size):
+        dy = (y - center) / radius
+        row = y * size * 4
         for x in range(size):
             dx = (x - center) / radius
-            dy = (y - center) / radius
             dist = math.hypot(dx, dy)
             if dist > 1:
                 continue
-            hue = (math.degrees(math.atan2(dx, -dy)) + 360) % 360
-            image.setPixelColor(x, y, QColor(from_hsv(hue, min(100.0, dist * 100), 100)))
-    return image
+            hue = int((math.degrees(math.atan2(dx, -dy)) + 360) % 360)
+            sat = min(100, int(dist * 100))
+            offset = row + x * 4
+            pixels[offset : offset + 4] = table[hue][sat]
+    image = QImage(bytes(pixels), size, size, size * 4, QImage.Format.Format_ARGB32)
+    return image.copy()
 
 
 class ColorWheel(QWidget):
@@ -131,7 +141,7 @@ class ColorWheel(QWidget):
         super().__init__()
         self.setMinimumSize(260, 260)
         self.colors: list[str] = []
-        self._wheel = QPixmap.fromImage(wheel_image())
+        self._wheel = QPixmap()
         self.setCursor(Qt.CursorShape.CrossCursor)
 
     def set_colors(self, colors: list[str]) -> None:
@@ -141,6 +151,8 @@ class ColorWheel(QWidget):
     def paintEvent(self, event) -> None:  # noqa: N802
         painter = QPainter(self)
         painter.setRenderHint(QPainter.RenderHint.Antialiasing)
+        if self._wheel.isNull():
+            self._wheel = QPixmap.fromImage(wheel_image())
         side = min(self.width(), self.height()) - 8
         origin = QPointF((self.width() - side) / 2, (self.height() - side) / 2)
         rect = QRectF(origin.x(), origin.y(), side, side)
@@ -180,6 +192,9 @@ class PhotoView(QLabel):
         self._pixmap = QPixmap()
 
     def set_photo(self, image) -> None:
+        if image is self._image and not self._pixmap.isNull():
+            self._refresh()
+            return
         self._image = image
         self._pixmap = pixmap_from_image(image)
         self._refresh()
