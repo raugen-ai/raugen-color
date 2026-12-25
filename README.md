@@ -1,12 +1,16 @@
 # raugen-color
 
-raugen-color is a desktop color studio for Windows, macOS, and Linux. Browse named colors, palettes, and gradients, build harmonies, extract colors from a photo, check contrast, compare approximate Pantone references, and export CSS, Tailwind, JSON, SVG, or PNG.
+raugen-color is a desktop color studio for Windows, macOS, and Linux. Browse named colors, palettes, and gradients, build harmonies, extract colors from a photo, check contrast, compare approximate Pantone references, and export CSS, Tailwind, JSON, SVG, or PNG. The same package can also be imported from another Python program.
 
 The online color studio is [Color Studio](https://raugen.com/ai-studio/color-studio) on raugen.com.
 
 ![raugen-color with the tool list, a working palette, and the palette generator](docs/ui/studio.png)
 
-## What you can do
+## Get the studio
+
+Run raugen-color from source, or build a desktop package with the [packaging guide](packaging/README.md). A packaged build includes Python and Qt, so it opens without a separate Python install. Photos and palettes stay on this device.
+
+## Features
 
 - Browse popular colors, palettes, and gradients
 - Pick a hue on the color wheel and generate harmony palettes
@@ -22,7 +26,7 @@ The online color studio is [Color Studio](https://raugen.com/ai-studio/color-stu
 
 See the [user guide](docs/DESKTOP.md) for the workspace, menus, and step-by-step tasks.
 
-Pantone matches are approximate screen comparisons against a curated reference list. Check a physical color guide before printing. Photos stay on this device.
+Pantone matches are approximate screen comparisons against a curated reference list. Check a physical color guide before printing.
 
 ## Supported files
 
@@ -32,39 +36,74 @@ Pantone matches are approximate screen comparisons against a curated reference l
 | Palette export | `.css` `.json` `.svg` |
 | Image export | `.png` |
 
-## Documentation
+## Requirements
 
-- [Documentation index](docs/README.md) — all raugen-color documents
-- [User guide](docs/DESKTOP.md) — workspace, tools, photos, contrast, and export
-- [Screenshots](docs/ui/README.md) — sample view of the studio
-- [Packaging](packaging/README.md) — build the Windows, macOS, and Linux packages
-- [Python library](docs/LIBRARY.md) — call the studio from another Python package
+- Windows, macOS, or Linux
+- Python 3.11 or later, when running from source or using the library
+- No separate Python install for a packaged desktop build
 
 ## Install from source
 
-Python 3.11 or later is required.
+Linux and macOS:
 
 ```bash
 git clone https://github.com/raugen-ai/raugen-color.git
 cd raugen-color
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
 .venv/bin/pip install -e .
 .venv/bin/python -m raugen_color
 ```
 
-On Linux and macOS, `make install` and `make run` do the same from the repository root.
+Windows:
 
-Other Python packages can import the installed library. See [Use raugen-color from Python](docs/LIBRARY.md).
+```powershell
+git clone https://github.com/raugen-ai/raugen-color.git
+cd raugen-color
+py -3 -m venv .venv
+.venv\Scripts\pip install -e .
+.venv\Scripts\python.exe -m raugen_color
+```
+
+On Linux and macOS, the Makefile runs the same steps from the repository root:
+
+```bash
+make install
+make run
+```
+
+`make test` runs the test suite. `make package` builds the desktop package for the current system.
+
+## Use from Python
+
+Install the package in the environment that will import it:
+
+```bash
+pip install git+https://github.com/raugen-ai/raugen-color.git
+```
+
+The import name is `raugen_color`. Importing the library does not open the desktop window.
 
 ```python
-from raugen_color import contrast, harmonize
+from raugen_color import contrast, harmonize, hex_color
 
+print(hex_color("abc"))
 print(harmonize("#3366FF", "Triadic"))
 print(contrast("#111111", "#FFFFFF"))
 ```
 
-On Windows, use `.venv\Scripts\python.exe -m raugen_color`.
+The [library guide](docs/LIBRARY.md) lists every public function, including photo sampling, palette export, and Pantone search.
+
+## Build a desktop package
+
+The [packaging guide](packaging/README.md) builds `raugen-color.exe`, `raugen-color-linux`, and the two Mac disk images. Each package includes the studio, Python, and Qt.
+
+## Documentation
+
+- [Documentation index](docs/README.md) — all raugen-color documents
+- [User guide](docs/DESKTOP.md) — workspace, tools, photos, contrast, and export
+- [Python library](docs/LIBRARY.md) — install, examples, and the public API
+- [Screenshots](docs/ui/README.md) — sample view of the studio
+- [Packaging](packaging/README.md) — build the Windows, macOS, and Linux packages
 
 ## License
 
