@@ -22,6 +22,7 @@ from raugen_color.colors import (
     wcag,
 )
 from raugen_color.engine import (
+    Engine,
     export_palette,
     export_png,
     extract,
@@ -47,6 +48,7 @@ from raugen_color.model import Palette, StudioError, parse_palette_text
 __version__ = "0.1.0"
 
 __all__ = [
+    "Engine",
     "GRADIENTS",
     "HARMONIES",
     "NAMED_COLORS",

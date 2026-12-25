@@ -14,23 +14,31 @@ pip install -e .
 
 Importing the package does not open the desktop window.
 
+The desktop studio and other packages use the same `Engine`. Create one engine, edit its palette, extract colors from a photo, and export.
+
 ```python
-from raugen_color import contrast, harmonize, hex_color, steps
+from raugen_color import Engine
+
+color = Engine()
+color.generate("#3366FF")
+color.export_palette("palette.css", "CSS")
+color.load_photo("photo.jpg")
+print(color.extract_palette(5))
+color.export_png("palette.png")
+```
+
+Color conversion and photo helpers are also available as functions:
+
+```python
+from raugen_color import contrast, extract, harmonize, hex_color, open_photo, steps
 
 print(hex_color("abc"))
 print(harmonize("#3366FF", "Triadic"))
 print(steps("#000000", "#FFFFFF", 5))
 print(contrast("#111111", "#FFFFFF"))
-```
-
-Read a photo and extract a palette:
-
-```python
-from raugen_color import extract, open_photo, render_palette
 
 photo = open_photo("photo.jpg")
 colors = extract(photo, 5)
-render_palette(colors).save("palette.png")
 ```
 
 Invalid photo or export input raises `StudioError`. Invalid hex input to the search helpers raises `ValueError`.
@@ -39,6 +47,7 @@ Invalid photo or export input raises `StudioError`. Invalid hex input to the sea
 
 | Name | What it does |
 | --- | --- |
+| `Engine` | Central color engine. Owns the working palette, photo, and saved palettes |
 | `hex_color(value)` | Return a normalized `#RRGGBB` color, or `None` if the value is not hex |
 | `rgb(color)` | Return `[r, g, b]` for a hex color |
 | `to_hex(values)` | Return a hex color from RGB values |

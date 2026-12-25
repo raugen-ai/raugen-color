@@ -84,14 +84,15 @@ pip install git+https://github.com/raugen-ai/raugen-color.git
 The import name is `raugen_color`. Importing the library does not open the desktop window.
 
 ```python
-from raugen_color import contrast, harmonize, hex_color
+from raugen_color import Engine
 
-print(hex_color("abc"))
-print(harmonize("#3366FF", "Triadic"))
-print(contrast("#111111", "#FFFFFF"))
+color = Engine()
+color.generate("#3366FF")
+color.export_palette("palette.css", "CSS")
+print(color.colors)
 ```
 
-The [library guide](docs/LIBRARY.md) lists every public function, including photo sampling, palette export, and Pantone search.
+The [library guide](docs/LIBRARY.md) lists the engine and every public function, including photo sampling, palette export, and Pantone search.
 
 ## Build a desktop package
 

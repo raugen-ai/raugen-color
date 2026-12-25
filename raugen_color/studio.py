@@ -45,7 +45,6 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from raugen_color import engine, library
 from raugen_color.colors import (
     HARMONIES,
     cmyk,
@@ -58,17 +57,8 @@ from raugen_color.colors import (
     to_hex,
     wcag,
 )
-from raugen_color.model import (
-    DEFAULT_TOOL,
-    TOOLS,
-    Palette,
-    StudioError,
-    load_saved,
-    parse_palette_text,
-    remember,
-    save_saved,
-    tool,
-)
+from raugen_color.engine import Engine, sample
+from raugen_color.model import TOOLS, StudioError, tool
 
 STYLE = """
 QMainWindow, QWidget { background: #09090b; color: #e4e4e7; font-size: 12px; }
@@ -220,7 +210,7 @@ class PhotoView(QLabel):
         y = (event.position().y() - y0) / shown.height()
         if not (0 <= x <= 1 and 0 <= y <= 1):
             return
-        color = engine.sample(self._image, x, y)
+        color = sample(self._image, x, y)
         if color:
             self.sampled.emit(color)
 
@@ -375,11 +365,7 @@ class StudioWindow(QMainWindow):
         super().__init__()
         self.setWindowTitle("raugen-color")
         self.resize(1280, 820)
-        self.palette_state = Palette(DEFAULT_TOOL)
-        self.saved_path = saved_path or SAVED_PATH
-        self.saved = load_saved(self.saved_path)
-        self.photo = engine.open_photo(library.SAMPLE_PHOTO)
-        self.photo_path = library.SAMPLE_PHOTO
+        self.engine = Engine(saved_path or SAVED_PATH)
         self._building = False
         self._build_menu()
         self._build_toolbar()
@@ -387,6 +373,18 @@ class StudioWindow(QMainWindow):
         self.setStatusBar(QStatusBar())
         self.setAcceptDrops(True)
         self.refresh()
+
+    @property
+    def palette_state(self):
+        return self.engine.palette
+
+    @property
+    def photo(self):
+        return self.engine.photo
+
+    @property
+    def saved(self):
+        return self.engine.saved
 
     def _build_menu(self) -> None:
         file_menu = self.menuBar().addMenu("File")
@@ -658,14 +656,7 @@ class StudioWindow(QMainWindow):
         self.statusBar().showMessage(message, 2800)
 
     def select_tool(self, tool_id: str) -> None:
-        self.palette_state.select_tool(tool_id)
-        if self.palette_state.photo_tool and self.photo is None:
-            self.photo = engine.open_photo(library.SAMPLE_PHOTO)
-        if tool_id in {"image-color-palette-extractor", "palette-collage-maker"}:
-            try:
-                self.palette_state.apply_extracted(engine.extract(self.photo, self.palette_state.amount))
-            except StudioError:
-                pass
+        self.engine.select_tool(tool_id)
         self.refresh()
 
     def _tool_changed(self, index: int) -> None:
@@ -783,15 +774,7 @@ class StudioWindow(QMainWindow):
             category = ""
         self.library_category.blockSignals(True)
         self.library_category.clear()
-        if tool_id == "popular-colors":
-            categories = ["All themes", *library.named_categories()]
-            rows = library.search_named(query, category)
-        elif tool_id == "popular-color-palettes":
-            categories = ["All themes", *library.palette_categories()]
-            rows = library.search_palettes(query, category)
-        else:
-            categories = ["All themes"]
-            rows = library.search_gradients(query)
+        categories, rows = self.engine.search_library(query, category)
         self.library_category.addItems(categories)
         if category:
             self.library_category.setCurrentText(category)
@@ -809,7 +792,7 @@ class StudioWindow(QMainWindow):
 
     def refresh_matches(self) -> None:
         self.match_list.clear()
-        for item in library.nearest_pantone(self.palette_state.colors[0]):
+        for item in self.engine.nearest_pantone():
             row = QListWidgetItem(f"{item['name']}  {item['code']}  {item['hex']}")
             row.setData(Qt.ItemDataRole.UserRole, item)
             row.setBackground(QColor(item["hex"]))
@@ -839,9 +822,9 @@ class StudioWindow(QMainWindow):
             return
         try:
             if self.palette_state.tool_id in {"color-wheel", "color-palette-generator"}:
-                self.palette_state.generate(self.base_edit.text())
+                self.engine.generate(self.base_edit.text())
             else:
-                self.palette_state.edit(0, self.base_edit.text())
+                self.engine.edit(0, self.base_edit.text())
         except StudioError as exc:
             self.notify(str(exc))
         self.refresh()
@@ -855,50 +838,48 @@ class StudioWindow(QMainWindow):
     def _harmony_changed(self, mode: str) -> None:
         if self._building or not mode:
             return
-        self.palette_state.mode = mode
-        self.palette_state.generate()
+        self.engine.set_mode(mode)
         self.refresh()
 
     def _hue_changed(self, value: int) -> None:
         if self._building:
             return
-        _, sat, val = hsv(self.palette_state.colors[0])
-        self.palette_state.generate(from_hsv(value, sat or 70, val or 80))
+        self.engine.set_hue(value)
         self.refresh()
 
     def generate_palette(self) -> None:
         import random
 
-        self.palette_state.generate(from_hsv(random.random() * 360, 45 + random.random() * 45, 65 + random.random() * 35))
+        self.engine.generate(from_hsv(random.random() * 360, 45 + random.random() * 45, 65 + random.random() * 35))
         self.refresh()
 
     def _gradient_type_changed(self, value: str) -> None:
         if self._building:
             return
-        self.palette_state.radial = value == "Radial"
+        self.engine.set_radial(value == "Radial")
         self.refresh()
 
     def _angle_changed(self, value: int) -> None:
         if self._building:
             return
-        self.palette_state.angle = value
+        self.engine.set_angle(value)
         self.refresh()
 
     def _steps_changed(self, value: int) -> None:
         if self._building:
             return
-        self.palette_state.set_steps(value)
+        self.engine.set_steps(value)
         self.refresh()
 
     def _amount_changed(self, value: int) -> None:
         if self._building:
             return
-        self.palette_state.amount = value
+        self.engine.set_amount(value)
 
     def _position_changed(self, value: str) -> None:
         if self._building:
             return
-        self.palette_state.position = value
+        self.engine.set_position(value)
 
     def _channels_changed(self) -> None:
         if self._building or not self.channel_spins:
@@ -911,12 +892,12 @@ class StudioWindow(QMainWindow):
             color = from_hsv(*values)
         else:
             color = from_cmyk(values)
-        self.palette_state.edit(0, color)
+        self.engine.edit(0, color)
         self.refresh()
 
     def preview_paste(self) -> None:
         try:
-            self.palette_state.replace(parse_palette_text(self.paste.toPlainText()))
+            self.engine.replace_text(self.paste.toPlainText())
         except StudioError as exc:
             self.notify(str(exc))
             return
@@ -925,11 +906,7 @@ class StudioWindow(QMainWindow):
     def _library_chosen(self, item: QListWidgetItem) -> None:
         colors = item.data(Qt.ItemDataRole.UserRole)
         try:
-            if len(colors) == 1:
-                self.palette_state.edit(self.palette_state.focus, colors[0])
-                self.notify(f"Updated swatch {self.palette_state.focus + 1}")
-            else:
-                self.palette_state.replace(colors)
+            self.notify(self.engine.apply_library_colors(colors))
         except StudioError as exc:
             self.notify(str(exc))
         self.refresh()
@@ -940,48 +917,48 @@ class StudioWindow(QMainWindow):
         self.notify(f"Copied {match['code']}")
 
     def _photo_sampled(self, color: str) -> None:
-        self.palette_state.edit(0, color)
+        self.engine.edit(0, color)
         self.notify(f"Sampled {color}")
         self.refresh()
 
     def _wheel_picked(self, color: str) -> None:
-        self.palette_state.generate(color)
+        self.engine.generate(color)
         self.refresh()
 
     def _strip_chosen(self, index: int) -> None:
-        self.palette_state.focus = index
+        self.engine.focus(index)
         QApplication.clipboard().setText(self.palette_state.colors[index])
         self.notify(f"Copied {self.palette_state.colors[index]}")
         self.refresh()
 
     def _swatch_focused(self, row: int) -> None:
         if row >= 0:
-            self.palette_state.focus = row
+            self.engine.focus(row)
 
     def add_swatch(self) -> None:
         try:
-            self.palette_state.add()
+            self.engine.add()
         except StudioError as exc:
             self.notify(str(exc))
         self.refresh()
 
     def remove_swatch(self) -> None:
         try:
-            self.palette_state.remove(self.palette_state.focus)
+            self.engine.remove()
         except StudioError as exc:
             self.notify(str(exc))
         self.refresh()
 
     def move_swatch(self, offset: int) -> None:
-        self.palette_state.move(self.palette_state.focus, offset)
+        self.engine.move(offset)
         self.refresh()
 
     def shuffle(self) -> None:
-        self.palette_state.shuffle()
+        self.engine.shuffle()
         self.refresh()
 
     def reset_palette(self) -> None:
-        self.palette_state.reset()
+        self.engine.reset()
         self.refresh()
 
     def copy_palette(self) -> None:
@@ -989,9 +966,8 @@ class StudioWindow(QMainWindow):
         self.notify("Copied palette.")
 
     def save_palette(self) -> None:
-        self.saved = remember(self.saved, self.palette_state.colors)
         try:
-            save_saved(self.saved_path, self.saved)
+            self.engine.save_palette()
         except OSError:
             self.notify("This device could not save your palette.")
             return
@@ -1000,7 +976,7 @@ class StudioWindow(QMainWindow):
 
     def _saved_chosen(self, item: QListWidgetItem) -> None:
         try:
-            self.palette_state.replace(item.data(Qt.ItemDataRole.UserRole))
+            self.engine.load_saved(item.data(Qt.ItemDataRole.UserRole))
         except StudioError as exc:
             self.notify(str(exc))
         self.refresh()
@@ -1009,8 +985,7 @@ class StudioWindow(QMainWindow):
         row = self.saved_list.currentRow()
         if row < 0:
             return
-        self.saved = [colors for i, colors in enumerate(self.saved) if i != row]
-        save_saved(self.saved_path, self.saved)
+        self.engine.delete_saved(row)
         self.refresh()
 
     def open_photo(self) -> None:
@@ -1020,21 +995,15 @@ class StudioWindow(QMainWindow):
 
     def load_photo(self, path: str) -> None:
         try:
-            self.photo = engine.open_photo(path)
+            self.engine.load_photo(path)
         except StudioError as exc:
             self.notify(str(exc))
             return
-        self.photo_path = Path(path)
-        if self.palette_state.tool_id in {"image-color-palette-extractor", "palette-collage-maker"}:
-            try:
-                self.palette_state.apply_extracted(engine.extract(self.photo, self.palette_state.amount))
-            except StudioError as exc:
-                self.notify(str(exc))
         self.refresh()
 
     def extract_palette(self) -> None:
         try:
-            self.palette_state.apply_extracted(engine.extract(self.photo, self.palette_state.amount))
+            self.engine.extract_palette()
         except StudioError as exc:
             self.notify(str(exc))
         self.refresh()
@@ -1044,7 +1013,7 @@ class StudioWindow(QMainWindow):
         path, _ = QFileDialog.getSaveFileName(self, f"Export {fmt}", f"palette.{suffix}")
         if not path:
             return
-        engine.export_palette(path, self.palette_state.colors, fmt, self.palette_state.css())
+        self.engine.export_palette(path, fmt)
         self.notify(f"Saved {Path(path).name}")
 
     def export_png(self) -> None:
@@ -1053,15 +1022,7 @@ class StudioWindow(QMainWindow):
         path, _ = QFileDialog.getSaveFileName(self, "Export PNG", name, "PNG (*.png)")
         if not path:
             return
-        engine.export_png(
-            path,
-            self.palette_state.colors,
-            angle=self.palette_state.angle,
-            gradient=self.palette_state.gradient,
-            radial=self.palette_state.radial,
-            photo=self.photo if collage else None,
-            position=self.palette_state.position,
-        )
+        self.engine.export_png(path)
         self.notify(f"Saved {Path(path).name}")
 
     def show_help(self) -> None:

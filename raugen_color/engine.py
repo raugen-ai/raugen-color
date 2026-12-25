@@ -8,8 +8,25 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from raugen_color.colors import rgb, to_hex
-from raugen_color.model import StudioError
+from raugen_color.colors import from_hsv, rgb, to_hex
+from raugen_color.library import (
+    SAMPLE_PHOTO,
+    named_categories,
+    nearest_pantone,
+    palette_categories,
+    search_gradients,
+    search_named,
+    search_palettes,
+)
+from raugen_color.model import (
+    DEFAULT_TOOL,
+    Palette,
+    StudioError,
+    load_saved,
+    parse_palette_text,
+    remember,
+    save_saved,
+)
 
 PHOTO_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".tif", ".tiff"}
 
@@ -170,3 +187,150 @@ def export_png(
         image = render_palette(colors)
     image.save(target, format="PNG")
     return target
+
+
+class Engine:
+    """Central color engine used by the desktop studio and other packages."""
+
+    def __init__(self, saved_path: str | Path | None = None, tool_id: str = DEFAULT_TOOL) -> None:
+        self.palette = Palette(tool_id)
+        self.photo = open_photo(SAMPLE_PHOTO)
+        self.photo_path = SAMPLE_PHOTO
+        self.saved_path = Path(saved_path) if saved_path is not None else None
+        self.saved = load_saved(self.saved_path) if self.saved_path is not None else []
+
+    @property
+    def colors(self) -> list[str]:
+        return self.palette.colors
+
+    def select_tool(self, tool_id: str) -> None:
+        self.palette.select_tool(tool_id)
+        if self.palette.photo_tool and self.photo is None:
+            self.load_photo(SAMPLE_PHOTO)
+        if tool_id in {"image-color-palette-extractor", "palette-collage-maker"}:
+            try:
+                self.extract_palette()
+            except StudioError:
+                pass
+
+    def edit(self, index: int, color: str) -> None:
+        self.palette.edit(index, color)
+
+    def replace(self, colors: list[str]) -> None:
+        self.palette.replace(colors)
+
+    def replace_text(self, text: str) -> None:
+        self.palette.replace(parse_palette_text(text))
+
+    def add(self) -> None:
+        self.palette.add()
+
+    def remove(self, index: int | None = None) -> None:
+        self.palette.remove(self.palette.focus if index is None else index)
+
+    def move(self, offset: int, index: int | None = None) -> None:
+        self.palette.move(self.palette.focus if index is None else index, offset)
+
+    def shuffle(self) -> None:
+        self.palette.shuffle()
+
+    def reset(self) -> None:
+        self.palette.reset()
+
+    def generate(self, base: str | None = None) -> None:
+        self.palette.generate(base)
+
+    def set_mode(self, mode: str) -> None:
+        self.palette.mode = mode
+        self.palette.generate()
+
+    def set_hue(self, hue: float) -> None:
+        from raugen_color.colors import hsv
+
+        _hue, sat, val = hsv(self.palette.colors[0])
+        self.palette.generate(from_hsv(hue, sat or 70, val or 80))
+
+    def set_steps(self, count: int) -> None:
+        self.palette.set_steps(count)
+
+    def set_amount(self, value: int) -> None:
+        self.palette.amount = value
+
+    def set_position(self, value: str) -> None:
+        self.palette.position = value
+
+    def set_angle(self, value: int) -> None:
+        self.palette.angle = value
+
+    def set_radial(self, radial: bool) -> None:
+        self.palette.radial = radial
+
+    def focus(self, index: int) -> None:
+        if 0 <= index < len(self.palette.colors):
+            self.palette.focus = index
+
+    def apply_library_colors(self, colors: list[str]) -> str:
+        if len(colors) == 1:
+            self.palette.edit(self.palette.focus, colors[0])
+            return f"Updated swatch {self.palette.focus + 1}"
+        self.palette.replace(colors)
+        return "Palette updated."
+
+    def load_photo(self, path: str | Path) -> None:
+        self.photo = open_photo(path)
+        self.photo_path = Path(path)
+        if self.palette.tool_id in {"image-color-palette-extractor", "palette-collage-maker"}:
+            self.extract_palette()
+
+    def sample(self, x: float, y: float) -> str | None:
+        if self.photo is None:
+            return None
+        return sample(self.photo, x, y)
+
+    def extract_palette(self, count: int | None = None) -> list[str]:
+        if self.photo is None:
+            raise StudioError("Open a photo first.")
+        found = extract(self.photo, count or self.palette.amount)
+        self.palette.apply_extracted(found)
+        return found
+
+    def save_palette(self) -> None:
+        self.saved = remember(self.saved, self.palette.colors)
+        if self.saved_path is not None:
+            save_saved(self.saved_path, self.saved)
+
+    def load_saved(self, colors: list[str]) -> None:
+        self.palette.replace(colors)
+
+    def delete_saved(self, row: int) -> None:
+        if row < 0 or row >= len(self.saved):
+            return
+        self.saved = [colors for index, colors in enumerate(self.saved) if index != row]
+        if self.saved_path is not None:
+            save_saved(self.saved_path, self.saved)
+
+    def export_palette(self, path: str | Path, fmt: str) -> Path:
+        return export_palette(path, self.palette.colors, fmt, self.palette.css())
+
+    def export_png(self, path: str | Path) -> Path:
+        collage = self.palette.tool_id == "palette-collage-maker"
+        return export_png(
+            path,
+            self.palette.colors,
+            angle=self.palette.angle,
+            gradient=self.palette.gradient,
+            radial=self.palette.radial,
+            photo=self.photo if collage else None,
+            position=self.palette.position,
+        )
+
+    def search_library(self, query: str = "", category: str = "") -> tuple[list[str], list[dict]]:
+        tool_id = self.palette.tool_id
+        if tool_id == "popular-colors":
+            return ["All themes", *named_categories()], search_named(query, category)
+        if tool_id == "popular-color-palettes":
+            return ["All themes", *palette_categories()], search_palettes(query, category)
+        return ["All themes"], search_gradients(query)
+
+    def nearest_pantone(self, count: int = 5) -> list[dict]:
+        return nearest_pantone(self.palette.colors[0], count)
