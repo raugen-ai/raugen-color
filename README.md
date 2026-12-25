@@ -38,6 +38,7 @@ Pantone matches are approximate screen comparisons against a curated reference l
 - [User guide](docs/DESKTOP.md) — workspace, tools, photos, contrast, and export
 - [Screenshots](docs/ui/README.md) — sample view of the studio
 - [Packaging](packaging/README.md) — build the Windows, macOS, and Linux packages
+- [Python library](docs/LIBRARY.md) — call the studio from another Python package
 
 ## Install from source
 
@@ -53,6 +54,15 @@ python3 -m venv .venv
 ```
 
 On Linux and macOS, `make install` and `make run` do the same from the repository root.
+
+Other Python packages can import the installed library. See [Use raugen-color from Python](docs/LIBRARY.md).
+
+```python
+from raugen_color import contrast, harmonize
+
+print(harmonize("#3366FF", "Triadic"))
+print(contrast("#111111", "#FFFFFF"))
+```
 
 On Windows, use `.venv\Scripts\python.exe -m raugen_color`.
 
