@@ -14,21 +14,24 @@ The packages include the studio and Python.
 ## Requirements
 
 - Python 3.11 or later
-- The project pack extra, which installs PyInstaller
+- Make, on Linux and macOS
+
+## Build
+
+From the repository root:
 
 ```bash
-python3 -m venv .venv
-.venv/bin/pip install -e ".[pack]"
+make package
 ```
 
-On Windows, create the environment with `py -3 -m venv .venv` and install with `.venv\Scripts\pip install -e ".[pack]"`.
+`make package` creates `.venv` if needed, installs the pack extra, and builds the package for this system.
 
 ## Linux
 
 On Linux:
 
 ```bash
-.venv/bin/python packaging/build.py
+make package
 ```
 
 The build writes `dist/release/raugen-color-linux`. Make the file executable, then open it:
