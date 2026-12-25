@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Classic Blue",
+    "code": "19-4052",
+    "hex": "#0F4C81"
+  },
+  {
+    "name": "Living Coral",
+    "code": "16-1546",
+    "hex": "#FF6F61"
+  },
+  {
+    "name": "Ultra Violet",
+    "code": "18-3838",
+    "hex": "#5F4B8B"
+  },
+  {
+    "name": "Greenery",
+    "code": "15-0343",
+    "hex": "#88B04B"
+  },
+  {
+    "name": "Rose Quartz",
+    "code": "13-1520",
+    "hex": "#F7CAC9"
+  },
+  {
+    "name": "Serenity",
+    "code": "15-3919",
+    "hex": "#92A8D1"
+  },
+  {
+    "name": "Marsala",
+    "code": "18-1438",
+    "hex": "#955251"
+  },
+  {
+    "name": "Radiant Orchid",
+    "code": "18-3224",
+    "hex": "#B565A7"
+  },
+  {
+    "name": "Emerald",
+    "code": "17-5641",
+    "hex": "#009B77"
+  },
+  {
+    "name": "Tangerine Tango",
+    "code": "17-1463",
+    "hex": "#DD4124"
+  },
+  {
+    "name": "Honeysuckle",
+    "code": "18-2120",
+    "hex": "#D94F70"
+  },
+  {
+    "name": "Turquoise",
+    "code": "15-5519",
+    "hex": "#45B8AC"
+  },
+  {
+    "name": "Mimosa",
+    "code": "14-0848",
+    "hex": "#EFC050"
+  },
+  {
+    "name": "Blue Iris",
+    "code": "18-3943",
+    "hex": "#5A5B9F"
+  },
+  {
+    "name": "Chili Pepper",
+    "code": "19-1557",
+    "hex": "#9B2335"
+  },
+  {
+    "name": "Sand Dollar",
+    "code": "13-1106",
+    "hex": "#DECDBE"
+  },
+  {
+    "name": "Blue Turquoise",
+    "code": "15-5217",
+    "hex": "#55B4B0"
+  },
+  {
+    "name": "Tigerlily",
+    "code": "17-1456",
+    "hex": "#E2583E"
+  },
+  {
+    "name": "Aqua Sky",
+    "code": "14-4318",
+    "hex": "#7BC4C4"
+  },
+  {
+    "name": "True Red",
+    "code": "19-1664",
+    "hex": "#BF1932"
+  },
+  {
+    "name": "Fuchsia Rose",
+    "code": "17-2031",
+    "hex": "#C74375"
+  },
+  {
+    "name": "Cerulean",
+    "code": "15-4020",
+    "hex": "#98B2D1"
+  },
+  {
+    "name": "Yellow",
+    "code": "13-0859",
+    "hex": "#F5DF4D"
+  },
+  {
+    "name": "Pink",
+    "code": "13-1404",
+    "hex": "#FA7A8C"
+  },
+  {
+    "name": "Purple",
+    "code": "18-3027",
+    "hex": "#6B5B95"
+  },
+  {
+    "name": "Orange",
+    "code": "15-1157",
+    "hex": "#F18F01"
+  },
+  {
+    "name": "Green",
+    "code": "17-6153",
+    "hex": "#6A994E"
+  },
+  {
+    "name": "Burgundy",
+    "code": "19-1617",
+    "hex": "#722F37"
+  }
+]

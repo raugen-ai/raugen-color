@@ -1,0 +1,4550 @@
+[
+  {
+    "id": 1,
+    "name": "Ocean Breeze",
+    "category": "Nature",
+    "colors": [
+      "#1A535C",
+      "#4ECDC4",
+      "#F7FFF7",
+      "#FF6B6B",
+      "#FFE66D"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Forest Fresh",
+    "category": "Nature",
+    "colors": [
+      "#2D3047",
+      "#93B7BE",
+      "#E0CA3C",
+      "#A37A74",
+      "#476C5E"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Neon Nights",
+    "category": "Nature",
+    "colors": [
+      "#0D0221",
+      "#0F4C81",
+      "#5FA8D3",
+      "#CAE1FF",
+      "#F8F8F8"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Autumn Leaves",
+    "category": "Nature",
+    "colors": [
+      "#D64161",
+      "#EA9E8D",
+      "#F3DE8A",
+      "#7D8491",
+      "#272932"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Midnight Sky",
+    "category": "Nature",
+    "colors": [
+      "#0B132B",
+      "#1C2541",
+      "#3A506B",
+      "#5BC0BE",
+      "#6FFFE9"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Earthy Tones",
+    "category": "Nature",
+    "colors": [
+      "#CB997E",
+      "#DDBEA9",
+      "#FFE8D6",
+      "#B7B7A4",
+      "#A5A58D"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Spring Bloom",
+    "category": "Nature",
+    "colors": [
+      "#E63946",
+      "#F1FAEE",
+      "#A8DADC",
+      "#457B9D",
+      "#1D3557"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Desert Sunset",
+    "category": "Nature",
+    "colors": [
+      "#FFC857",
+      "#E9724C",
+      "#C5283D",
+      "#481D24",
+      "#255F85"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Tropical Paradise",
+    "category": "Nature",
+    "colors": [
+      "#FFBE0B",
+      "#FB5607",
+      "#FF006E",
+      "#8338EC",
+      "#3A86FF"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Mountain Vista",
+    "category": "Nature",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Misty Forest",
+    "category": "Nature",
+    "colors": [
+      "#344E41",
+      "#3A5A40",
+      "#588157",
+      "#A3B18A",
+      "#DAD7CD"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Arctic Tundra",
+    "category": "Nature",
+    "colors": [
+      "#CAF0F8",
+      "#ADE8F4",
+      "#90E0EF",
+      "#48CAE4",
+      "#0077B6"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Coral Reef",
+    "category": "Nature",
+    "colors": [
+      "#FFCDB2",
+      "#FFB4A2",
+      "#E5989B",
+      "#B5838D",
+      "#6D6875"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Rainforest",
+    "category": "Nature",
+    "colors": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Savanna Sunset",
+    "category": "Nature",
+    "colors": [
+      "#03071E",
+      "#370617",
+      "#6A040F",
+      "#9D0208",
+      "#DC2F02"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Alpine Meadow",
+    "category": "Nature",
+    "colors": [
+      "#22223B",
+      "#4A4E69",
+      "#9A8C98",
+      "#C9ADA7",
+      "#F2E9E4"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sunset Vibes",
+    "category": "Moods",
+    "colors": [
+      "#F8B195",
+      "#F67280",
+      "#C06C84",
+      "#6C5B7B",
+      "#355C7D"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Pastel Dream",
+    "category": "Moods",
+    "colors": [
+      "#F9DBBD",
+      "#FFA5AB",
+      "#DA627D",
+      "#A53860",
+      "#450920"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Calm Mind",
+    "category": "Moods",
+    "colors": [
+      "#D8E2DC",
+      "#FFE5D9",
+      "#FFCAD4",
+      "#F4ACB7",
+      "#9D8189"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Energetic",
+    "category": "Moods",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Melancholy",
+    "category": "Moods",
+    "colors": [
+      "#355070",
+      "#6D597A",
+      "#B56576",
+      "#E56B6F",
+      "#EAAC8B"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Serenity",
+    "category": "Moods",
+    "colors": [
+      "#CCD5AE",
+      "#E9EDC9",
+      "#FEFAE0",
+      "#FAEDCD",
+      "#D4A373"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Excitement",
+    "category": "Moods",
+    "colors": [
+      "#F72585",
+      "#7209B7",
+      "#3A0CA3",
+      "#4361EE",
+      "#4CC9F0"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Nostalgia",
+    "category": "Moods",
+    "colors": [
+      "#FFADAD",
+      "#FFD6A5",
+      "#FDFFB6",
+      "#CAFFBF",
+      "#9BF6FF"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Tranquility",
+    "category": "Moods",
+    "colors": [
+      "#03045E",
+      "#023E8A",
+      "#0077B6",
+      "#0096C7",
+      "#00B4D8"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Passion",
+    "category": "Moods",
+    "colors": [
+      "#7400B8",
+      "#6930C3",
+      "#5E60CE",
+      "#5390D9",
+      "#4EA8DE"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Summer Popsicle",
+    "category": "Food",
+    "colors": [
+      "#FBF2C0",
+      "#F8D488",
+      "#F4A460",
+      "#D47766",
+      "#A13D63"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Candy Shop",
+    "category": "Food",
+    "colors": [
+      "#F72585",
+      "#B5179E",
+      "#7209B7",
+      "#560BAD",
+      "#480CA8"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Berry Smoothie",
+    "category": "Food",
+    "colors": [
+      "#590D22",
+      "#800F2F",
+      "#A4133C",
+      "#C9184A",
+      "#FF4D6D"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Citrus Burst",
+    "category": "Food",
+    "colors": [
+      "#FF9F1C",
+      "#FFBF69",
+      "#FFFFFF",
+      "#CBF3F0",
+      "#2EC4B6"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Chocolate Delight",
+    "category": "Food",
+    "colors": [
+      "#582F0E",
+      "#7F4F24",
+      "#936639",
+      "#A68A64",
+      "#B6AD90"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Mint Ice Cream",
+    "category": "Food",
+    "colors": [
+      "#D8F3DC",
+      "#B7E4C7",
+      "#95D5B2",
+      "#74C69D",
+      "#52B788"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Spice Market",
+    "category": "Food",
+    "colors": [
+      "#E76F51",
+      "#F4A261",
+      "#E9C46A",
+      "#2A9D8F",
+      "#264653"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Blueberry Pie",
+    "category": "Food",
+    "colors": [
+      "#03045E",
+      "#023E8A",
+      "#0077B6",
+      "#0096C7",
+      "#00B4D8"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Watermelon",
+    "category": "Food",
+    "colors": [
+      "#D90429",
+      "#EF233C",
+      "#FFFFFF",
+      "#8AC926",
+      "#CCFF66"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Coffee Tones",
+    "category": "Food",
+    "colors": [
+      "#774936",
+      "#8A5A44",
+      "#C68B59",
+      "#D8B08C",
+      "#FFF8F0"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Avocado Toast",
+    "category": "Food",
+    "colors": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Wine Tasting",
+    "category": "Food",
+    "colors": [
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF",
+      "#9D4EDD"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "City Lights",
+    "category": "Urban",
+    "colors": [
+      "#0D1B2A",
+      "#1B263B",
+      "#415A77",
+      "#778DA9",
+      "#E0E1DD"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Neon Street",
+    "category": "Urban",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Urban Jungle",
+    "category": "Urban",
+    "colors": [
+      "#353535",
+      "#3C6E71",
+      "#FFFFFF",
+      "#D9D9D9",
+      "#284B63"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Subway Tiles",
+    "category": "Urban",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Graffiti Wall",
+    "category": "Urban",
+    "colors": [
+      "#390099",
+      "#9E0059",
+      "#FF0054",
+      "#FF5400",
+      "#FFBD00"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Downtown",
+    "category": "Urban",
+    "colors": [
+      "#1A1A1D",
+      "#4E4E50",
+      "#6F2232",
+      "#950740",
+      "#C3073F"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Skyscraper",
+    "category": "Urban",
+    "colors": [
+      "#05668D",
+      "#028090",
+      "#00A896",
+      "#02C39A",
+      "#F0F3BD"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Concrete Jungle",
+    "category": "Urban",
+    "colors": [
+      "#565264",
+      "#706677",
+      "#A6808C",
+      "#CCB7AE",
+      "#D6CFCB"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Retro Wave",
+    "category": "Vintage",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Polaroid",
+    "category": "Vintage",
+    "colors": [
+      "#FFCDB2",
+      "#FFB4A2",
+      "#E5989B",
+      "#B5838D",
+      "#6D6875"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "70s Groove",
+    "category": "Vintage",
+    "colors": [
+      "#F9C80E",
+      "#F86624",
+      "#EA3546",
+      "#662E9B",
+      "#43BCCD"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Vinyl Record",
+    "category": "Vintage",
+    "colors": [
+      "#1A535C",
+      "#4ECDC4",
+      "#F7FFF7",
+      "#FF6B6B",
+      "#FFE66D"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Old Film",
+    "category": "Vintage",
+    "colors": [
+      "#774936",
+      "#8A5A44",
+      "#C68B59",
+      "#D8B08C",
+      "#FFF8F0"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Typewriter",
+    "category": "Vintage",
+    "colors": [
+      "#353535",
+      "#3C6E71",
+      "#FFFFFF",
+      "#D9D9D9",
+      "#284B63"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Sepia Tones",
+    "category": "Vintage",
+    "colors": [
+      "#582F0E",
+      "#7F4F24",
+      "#936639",
+      "#A68A64",
+      "#B6AD90"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Winter Frost",
+    "category": "Seasons",
+    "colors": [
+      "#CAF0F8",
+      "#ADE8F4",
+      "#90E0EF",
+      "#48CAE4",
+      "#0077B6"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Spring Garden",
+    "category": "Seasons",
+    "colors": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Summer Heat",
+    "category": "Seasons",
+    "colors": [
+      "#D00000",
+      "#DC2F02",
+      "#E85D04",
+      "#F48C06",
+      "#FAA307"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Fall Harvest",
+    "category": "Seasons",
+    "colors": [
+      "#582F0E",
+      "#7F4F24",
+      "#936639",
+      "#A68A64",
+      "#B6AD90"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Holiday Cheer",
+    "category": "Seasons",
+    "colors": [
+      "#0F4C5C",
+      "#5F9EA0",
+      "#E6B89C",
+      "#ED9390",
+      "#F67E7D"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Cherry Blossom",
+    "category": "Seasons",
+    "colors": [
+      "#FADDE1",
+      "#FFC4D6",
+      "#FFA6C1",
+      "#FF87AB",
+      "#FF5D8F"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Golden Autumn",
+    "category": "Seasons",
+    "colors": [
+      "#E09F3E",
+      "#9E2A2B",
+      "#540B0E",
+      "#350000",
+      "#FFF3B0"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Digital Space",
+    "category": "Tech",
+    "colors": [
+      "#3A0CA3",
+      "#4361EE",
+      "#4CC9F0",
+      "#F72585",
+      "#7209B7"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Code Editor",
+    "category": "Tech",
+    "colors": [
+      "#0D1B2A",
+      "#1B263B",
+      "#415A77",
+      "#778DA9",
+      "#E0E1DD"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Cyberpunk",
+    "category": "Tech",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Matrix",
+    "category": "Tech",
+    "colors": [
+      "#0B0C10",
+      "#1F2833",
+      "#C5C6C7",
+      "#66FCF1",
+      "#45A29E"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Wireframe",
+    "category": "Tech",
+    "colors": [
+      "#353535",
+      "#3C6E71",
+      "#FFFFFF",
+      "#D9D9D9",
+      "#284B63"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Dark Mode",
+    "category": "Tech",
+    "colors": [
+      "#121212",
+      "#1E1E1E",
+      "#2A2A2A",
+      "#3C3C3C",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Pixel Art",
+    "category": "Tech",
+    "colors": [
+      "#2C3E50",
+      "#E74C3C",
+      "#ECF0F1",
+      "#3498DB",
+      "#2980B9"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Monochrome",
+    "category": "Minimalist",
+    "colors": [
+      "#000000",
+      "#262626",
+      "#595959",
+      "#BABABA",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Scandinavian",
+    "category": "Minimalist",
+    "colors": [
+      "#FFFFFF",
+      "#F5F5F5",
+      "#EBEBEB",
+      "#CCCCCC",
+      "#333333"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Zen Garden",
+    "category": "Minimalist",
+    "colors": [
+      "#F6F6F6",
+      "#E8E8E8",
+      "#D9D9D9",
+      "#C0C0C0",
+      "#A1A1A1"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Clean Slate",
+    "category": "Minimalist",
+    "colors": [
+      "#FFFFFF",
+      "#F8F9FA",
+      "#E9ECEF",
+      "#DEE2E6",
+      "#CED4DA"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Subtle Tones",
+    "category": "Minimalist",
+    "colors": [
+      "#F8F9FA",
+      "#E9ECEF",
+      "#DEE2E6",
+      "#CED4DA",
+      "#ADB5BD"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Barely There",
+    "category": "Minimalist",
+    "colors": [
+      "#EDF2F4",
+      "#E5E5E5",
+      "#D9D9D9",
+      "#BFBFBF",
+      "#8D99AE"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Primary Colors",
+    "category": "Bold",
+    "colors": [
+      "#FF0000",
+      "#FFFF00",
+      "#0000FF",
+      "#FFFFFF",
+      "#000000"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Pop Art",
+    "category": "Bold",
+    "colors": [
+      "#FF6B6B",
+      "#4ECDC4",
+      "#FFE66D",
+      "#1A535C",
+      "#F7FFF7"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Superhero",
+    "category": "Bold",
+    "colors": [
+      "#780116",
+      "#F7B538",
+      "#DB7C26",
+      "#D8572A",
+      "#C32F27"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Carnival",
+    "category": "Bold",
+    "colors": [
+      "#390099",
+      "#9E0059",
+      "#FF0054",
+      "#FF5400",
+      "#FFBD00"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Electric",
+    "category": "Bold",
+    "colors": [
+      "#55DDE0",
+      "#33658A",
+      "#2F4858",
+      "#F6AE2D",
+      "#F26419"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Neon Signs",
+    "category": "Bold",
+    "colors": [
+      "#F72585",
+      "#7209B7",
+      "#3A0CA3",
+      "#4361EE",
+      "#4CC9F0"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Moroccan Spice",
+    "category": "Cultural",
+    "colors": [
+      "#7B2D26",
+      "#D95D39",
+      "#F0B67F",
+      "#D5E2BC",
+      "#6E8894"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Japanese Garden",
+    "category": "Cultural",
+    "colors": [
+      "#22223B",
+      "#4A4E69",
+      "#9A8C98",
+      "#C9ADA7",
+      "#F2E9E4"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Nordic Winter",
+    "category": "Cultural",
+    "colors": [
+      "#CAF0F8",
+      "#ADE8F4",
+      "#90E0EF",
+      "#48CAE4",
+      "#0077B6"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Mexican Fiesta",
+    "category": "Cultural",
+    "colors": [
+      "#E63946",
+      "#F1FAEE",
+      "#A8DADC",
+      "#457B9D",
+      "#1D3557"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Indian Holi",
+    "category": "Cultural",
+    "colors": [
+      "#9D4EDD",
+      "#C77DFF",
+      "#E0AAFF",
+      "#7B2CBF",
+      "#5A189A"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Greek Islands",
+    "category": "Cultural",
+    "colors": [
+      "#FFFFFF",
+      "#F4F1DE",
+      "#3D405B",
+      "#81B29A",
+      "#E07A5F"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "African Sunset",
+    "category": "Cultural",
+    "colors": [
+      "#03071E",
+      "#370617",
+      "#6A040F",
+      "#9D0208",
+      "#DC2F02"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Dragon Scales",
+    "category": "Fantasy",
+    "colors": [
+      "#10002B",
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Fairy Garden",
+    "category": "Fantasy",
+    "colors": [
+      "#D8F3DC",
+      "#B7E4C7",
+      "#95D5B2",
+      "#74C69D",
+      "#52B788"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Enchanted Forest",
+    "category": "Fantasy",
+    "colors": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Wizard's Potion",
+    "category": "Fantasy",
+    "colors": [
+      "#7400B8",
+      "#6930C3",
+      "#5E60CE",
+      "#5390D9",
+      "#4EA8DE"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Unicorn Dream",
+    "category": "Fantasy",
+    "colors": [
+      "#FFADAD",
+      "#FFD6A5",
+      "#FDFFB6",
+      "#CAFFBF",
+      "#9BF6FF"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Mermaid Lagoon",
+    "category": "Fantasy",
+    "colors": [
+      "#006D77",
+      "#83C5BE",
+      "#EDF6F9",
+      "#FFDDD2",
+      "#E29578"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Cosmic Dust",
+    "category": "Space",
+    "colors": [
+      "#03071E",
+      "#370617",
+      "#6A040F",
+      "#9D0208",
+      "#DC2F02"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Nebula Cloud",
+    "category": "Space",
+    "colors": [
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF",
+      "#9D4EDD"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Milky Way",
+    "category": "Space",
+    "colors": [
+      "#0B0C10",
+      "#1F2833",
+      "#C5C6C7",
+      "#66FCF1",
+      "#45A29E"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Solar System",
+    "category": "Space",
+    "colors": [
+      "#03045E",
+      "#023E8A",
+      "#0077B6",
+      "#0096C7",
+      "#00B4D8"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Northern Lights",
+    "category": "Space",
+    "colors": [
+      "#10002B",
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Asteroid Belt",
+    "category": "Space",
+    "colors": [
+      "#582F0E",
+      "#7F4F24",
+      "#936639",
+      "#A68A64",
+      "#B6AD90"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Black Hole",
+    "category": "Space",
+    "colors": [
+      "#000000",
+      "#14213D",
+      "#FCA311",
+      "#E5E5E5",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Martian Surface",
+    "category": "Space",
+    "colors": [
+      "#641220",
+      "#6E1423",
+      "#85182A",
+      "#A71E34",
+      "#B21E35"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Cotton Candy",
+    "category": "Pastel",
+    "colors": [
+      "#F8BBD0",
+      "#F48FB1",
+      "#F06292",
+      "#EC407A",
+      "#E91E63"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Mint Cream",
+    "category": "Pastel",
+    "colors": [
+      "#E0F2F1",
+      "#B2DFDB",
+      "#80CBC4",
+      "#4DB6AC",
+      "#26A69A"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Lavender Fields",
+    "category": "Pastel",
+    "colors": [
+      "#E1BEE7",
+      "#CE93D8",
+      "#BA68C8",
+      "#AB47BC",
+      "#9C27B0"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Peach Sorbet",
+    "category": "Pastel",
+    "colors": [
+      "#FFE0B2",
+      "#FFCC80",
+      "#FFB74D",
+      "#FFA726",
+      "#FF9800"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Baby Blue",
+    "category": "Pastel",
+    "colors": [
+      "#BBDEFB",
+      "#90CAF9",
+      "#64B5F6",
+      "#42A5F5",
+      "#2196F3"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Soft Lime",
+    "category": "Pastel",
+    "colors": [
+      "#F0F4C3",
+      "#E6EE9C",
+      "#DCE775",
+      "#D4E157",
+      "#CDDC39"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Blush Pink",
+    "category": "Pastel",
+    "colors": [
+      "#F8BBD0",
+      "#F48FB1",
+      "#F06292",
+      "#EC407A",
+      "#E91E63"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Powder Blue",
+    "category": "Pastel",
+    "colors": [
+      "#B3E5FC",
+      "#81D4FA",
+      "#4FC3F7",
+      "#29B6F6",
+      "#03A9F4"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Laser Show",
+    "category": "Neon",
+    "colors": [
+      "#FF1744",
+      "#F50057",
+      "#D500F9",
+      "#651FFF",
+      "#3D5AFE"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Glow Sticks",
+    "category": "Neon",
+    "colors": [
+      "#76FF03",
+      "#00E676",
+      "#00E5FF",
+      "#2979FF",
+      "#D500F9"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Cyber Punk",
+    "category": "Neon",
+    "colors": [
+      "#FF1744",
+      "#00E5FF",
+      "#FFEA00",
+      "#76FF03",
+      "#2979FF"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Electric Dreams",
+    "category": "Neon",
+    "colors": [
+      "#FF9100",
+      "#FF1744",
+      "#AA00FF",
+      "#2962FF",
+      "#00C853"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Rave Night",
+    "category": "Neon",
+    "colors": [
+      "#FF9100",
+      "#FF1744",
+      "#D500F9",
+      "#304FFE",
+      "#00BFA5"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Arcade Lights",
+    "category": "Neon",
+    "colors": [
+      "#FF3D00",
+      "#00E5FF",
+      "#FFEA00",
+      "#00E676",
+      "#651FFF"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Laser Beam",
+    "category": "Neon",
+    "colors": [
+      "#FF1744",
+      "#2979FF",
+      "#00E676",
+      "#FFEA00",
+      "#FF3D00"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Blue Gradient",
+    "category": "Monochromatic",
+    "colors": [
+      "#E3F2FD",
+      "#BBDEFB",
+      "#90CAF9",
+      "#64B5F6",
+      "#2196F3"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Green Shades",
+    "category": "Monochromatic",
+    "colors": [
+      "#E8F5E9",
+      "#C8E6C9",
+      "#A5D6A7",
+      "#81C784",
+      "#4CAF50"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Purple Haze",
+    "category": "Monochromatic",
+    "colors": [
+      "#F3E5F5",
+      "#E1BEE7",
+      "#CE93D8",
+      "#BA68C8",
+      "#9C27B0"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Red Tones",
+    "category": "Monochromatic",
+    "colors": [
+      "#FFEBEE",
+      "#FFCDD2",
+      "#EF9A9A",
+      "#E57373",
+      "#F44336"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Orange Spectrum",
+    "category": "Monochromatic",
+    "colors": [
+      "#FFF3E0",
+      "#FFE0B2",
+      "#FFCC80",
+      "#FFB74D",
+      "#FF9800"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Gray Scale",
+    "category": "Monochromatic",
+    "colors": [
+      "#FAFAFA",
+      "#F5F5F5",
+      "#EEEEEE",
+      "#E0E0E0",
+      "#BDBDBD"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Teal Tones",
+    "category": "Monochromatic",
+    "colors": [
+      "#E0F2F1",
+      "#B2DFDB",
+      "#80CBC4",
+      "#4DB6AC",
+      "#009688"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Terra Cotta",
+    "category": "Earthy",
+    "colors": [
+      "#EFEBE9",
+      "#D7CCC8",
+      "#BCAAA4",
+      "#A1887F",
+      "#795548"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Olive Garden",
+    "category": "Earthy",
+    "colors": [
+      "#F1F8E9",
+      "#DCEDC8",
+      "#C5E1A5",
+      "#AED581",
+      "#8BC34A"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Clay Pot",
+    "category": "Earthy",
+    "colors": [
+      "#D7CCC8",
+      "#BCAAA4",
+      "#A1887F",
+      "#8D6E63",
+      "#5D4037"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Moss Stone",
+    "category": "Earthy",
+    "colors": [
+      "#E0E0E0",
+      "#BDBDBD",
+      "#9E9E9E",
+      "#757575",
+      "#616161"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Desert Sand",
+    "category": "Earthy",
+    "colors": [
+      "#FFF8E1",
+      "#FFECB3",
+      "#FFE082",
+      "#FFD54F",
+      "#FFCA28"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Rustic Wood",
+    "category": "Earthy",
+    "colors": [
+      "#EFEBE9",
+      "#D7CCC8",
+      "#BCAAA4",
+      "#8D6E63",
+      "#4E342E"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Autumn Soil",
+    "category": "Earthy",
+    "colors": [
+      "#FFFDE7",
+      "#FFF9C4",
+      "#FFF59D",
+      "#FFF176",
+      "#FFEE58"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Sunset Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#FF9A9E",
+      "#FAD0C4",
+      "#FAD0C4",
+      "#FFECD2",
+      "#FCB69F"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Ocean Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#A1C4FD",
+      "#C2E9FB",
+      "#D4FC79",
+      "#96E6A1",
+      "#84FAB0"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Berry Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#FF9A9E",
+      "#FECFEF",
+      "#FECFEF",
+      "#FF9A9E",
+      "#A18CD1"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Mojito Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#96FBC4",
+      "#F9F586",
+      "#F9F586",
+      "#96FBC4",
+      "#96E6A1"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "Twilight Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#A18CD1",
+      "#FBC2EB",
+      "#FBC2EB",
+      "#A18CD1",
+      "#8FD3F4"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Peach Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#FFECD2",
+      "#FCB69F",
+      "#FCB69F",
+      "#FFECD2",
+      "#FF9A9E"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Mint Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#84FAB0",
+      "#8FD3F4",
+      "#8FD3F4",
+      "#84FAB0",
+      "#A1C4FD"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Instagram",
+    "category": "Social Media",
+    "colors": [
+      "#405DE6",
+      "#5851DB",
+      "#833AB4",
+      "#C13584",
+      "#E1306C"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Facebook",
+    "category": "Social Media",
+    "colors": [
+      "#3B5998",
+      "#8B9DC3",
+      "#DFE3EE",
+      "#F7F7F7",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Twitter",
+    "category": "Social Media",
+    "colors": [
+      "#1DA1F2",
+      "#AAB8C2",
+      "#E1E8ED",
+      "#F5F8FA",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "LinkedIn",
+    "category": "Social Media",
+    "colors": [
+      "#0077B5",
+      "#000000",
+      "#313335",
+      "#86888A",
+      "#CACCCE"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Pinterest",
+    "category": "Social Media",
+    "colors": [
+      "#E60023",
+      "#BD081C",
+      "#D50C22",
+      "#FF5247",
+      "#EFEFEF"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Snapchat",
+    "category": "Social Media",
+    "colors": [
+      "#FFFC00",
+      "#FFFFFF",
+      "#000000",
+      "#F23C57",
+      "#00C4FF"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "TikTok",
+    "category": "Social Media",
+    "colors": [
+      "#000000",
+      "#25F4EE",
+      "#FE2C55",
+      "#FFFFFF",
+      "#010101"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Retro Gaming",
+    "category": "Gaming",
+    "colors": [
+      "#D72631",
+      "#A2D5C6",
+      "#077B8A",
+      "#5C3C92",
+      "#2E2E2E"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Pixel World",
+    "category": "Gaming",
+    "colors": [
+      "#8BCDCD",
+      "#3A6EA5",
+      "#004E98",
+      "#FF6700",
+      "#FFCB77"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Console Buttons",
+    "category": "Gaming",
+    "colors": [
+      "#E71D36",
+      "#2EC4B6",
+      "#FF9F1C",
+      "#011627",
+      "#FDFFFC"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Game Over",
+    "category": "Gaming",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Level Up",
+    "category": "Gaming",
+    "colors": [
+      "#44AF69",
+      "#F8333C",
+      "#FCAB10",
+      "#2B9EB3",
+      "#DBD5B5"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Boss Fight",
+    "category": "Gaming",
+    "colors": [
+      "#390099",
+      "#9E0059",
+      "#FF0054",
+      "#FF5400",
+      "#FFBD00"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Power Up",
+    "category": "Gaming",
+    "colors": [
+      "#00A8E8",
+      "#007EA7",
+      "#003459",
+      "#00171F",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Anime Sky",
+    "category": "Anime",
+    "colors": [
+      "#48CAE4",
+      "#90E0EF",
+      "#ADE8F4",
+      "#CAF0F8",
+      "#03045E"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Manga Tones",
+    "category": "Anime",
+    "colors": [
+      "#000000",
+      "#FFFFFF",
+      "#F5F5F5",
+      "#C0C0C0",
+      "#808080"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "Kawaii Colors",
+    "category": "Anime",
+    "colors": [
+      "#FFAFCC",
+      "#FFC8DD",
+      "#CDB4DB",
+      "#BDE0FE",
+      "#A2D2FF"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Mecha Palette",
+    "category": "Anime",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Magical Girl",
+    "category": "Anime",
+    "colors": [
+      "#FF99C8",
+      "#FCF6BD",
+      "#D0F4DE",
+      "#A9DEF9",
+      "#E4C1F9"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Spirit World",
+    "category": "Anime",
+    "colors": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Shonen Battle",
+    "category": "Anime",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Hologram",
+    "category": "Futuristic",
+    "colors": [
+      "#00B4D8",
+      "#0077B6",
+      "#023E8A",
+      "#0096C7",
+      "#48CAE4"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Neon City",
+    "category": "Futuristic",
+    "colors": [
+      "#2D00F7",
+      "#6A00F4",
+      "#8900F2",
+      "#A100F2",
+      "#B100E8"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "AI Interface",
+    "category": "Futuristic",
+    "colors": [
+      "#0B090A",
+      "#161A1D",
+      "#660708",
+      "#A4161A",
+      "#BA181B"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Space Station",
+    "category": "Futuristic",
+    "colors": [
+      "#03071E",
+      "#370617",
+      "#6A040F",
+      "#9D0208",
+      "#D00000"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Quantum Realm",
+    "category": "Futuristic",
+    "colors": [
+      "#10002B",
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Cyber Security",
+    "category": "Futuristic",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Digital Wave",
+    "category": "Futuristic",
+    "colors": [
+      "#7400B8",
+      "#6930C3",
+      "#5E60CE",
+      "#5390D9",
+      "#4EA8DE"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "80s Vibes",
+    "category": "Retro",
+    "colors": [
+      "#FF70A6",
+      "#FF9770",
+      "#FFD670",
+      "#E9FF70",
+      "#70D6FF"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "70s Groove",
+    "category": "Retro",
+    "colors": [
+      "#54478C",
+      "#2C699A",
+      "#048BA8",
+      "#0DB39E",
+      "#16DB93"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "90s Patterns",
+    "category": "Retro",
+    "colors": [
+      "#F72585",
+      "#B5179E",
+      "#7209B7",
+      "#560BAD",
+      "#480CA8"
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Vintage Radio",
+    "category": "Retro",
+    "colors": [
+      "#582F0E",
+      "#7F4F24",
+      "#936639",
+      "#A68A64",
+      "#B6AD90"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "Disco Ball",
+    "category": "Retro",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Cassette Tape",
+    "category": "Retro",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ]
+  },
+  {
+    "id": 171,
+    "name": "Arcade Cabinet",
+    "category": "Retro",
+    "colors": [
+      "#FF0A54",
+      "#FF477E",
+      "#FF5C8A",
+      "#FF7096",
+      "#FF85A1"
+    ]
+  },
+  {
+    "id": 172,
+    "name": "Geometric",
+    "category": "Abstract",
+    "colors": [
+      "#F72585",
+      "#7209B7",
+      "#3A0CA3",
+      "#4361EE",
+      "#4CC9F0"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "Cubism",
+    "category": "Abstract",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  },
+  {
+    "id": 174,
+    "name": "Surrealism",
+    "category": "Abstract",
+    "colors": [
+      "#390099",
+      "#9E0059",
+      "#FF0054",
+      "#FF5400",
+      "#FFBD00"
+    ]
+  },
+  {
+    "id": 175,
+    "name": "Expressionism",
+    "category": "Abstract",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ]
+  },
+  {
+    "id": 176,
+    "name": "Minimalism",
+    "category": "Abstract",
+    "colors": [
+      "#F8F9FA",
+      "#E9ECEF",
+      "#DEE2E6",
+      "#CED4DA",
+      "#ADB5BD"
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Pop Art",
+    "category": "Abstract",
+    "colors": [
+      "#FF0A54",
+      "#FF477E",
+      "#FF5C8A",
+      "#FF7096",
+      "#FF85A1"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "Bauhaus",
+    "category": "Abstract",
+    "colors": [
+      "#0B090A",
+      "#161A1D",
+      "#660708",
+      "#A4161A",
+      "#BA181B"
+    ]
+  },
+  {
+    "id": 179,
+    "name": "Spring Bloom",
+    "category": "Seasonal",
+    "colors": [
+      "#A0C4FF",
+      "#BDB2FF",
+      "#FFC6FF",
+      "#FFFFFC",
+      "#9BF6FF"
+    ]
+  },
+  {
+    "id": 180,
+    "name": "Summer Heat",
+    "category": "Seasonal",
+    "colors": [
+      "#FFADAD",
+      "#FFD6A5",
+      "#FDFFB6",
+      "#CAFFBF",
+      "#9BF6FF"
+    ]
+  },
+  {
+    "id": 181,
+    "name": "Autumn Leaves",
+    "category": "Seasonal",
+    "colors": [
+      "#E63946",
+      "#F1FAEE",
+      "#A8DADC",
+      "#457B9D",
+      "#1D3557"
+    ]
+  },
+  {
+    "id": 182,
+    "name": "Winter Frost",
+    "category": "Seasonal",
+    "colors": [
+      "#CAF0F8",
+      "#ADE8F4",
+      "#90E0EF",
+      "#48CAE4",
+      "#0077B6"
+    ]
+  },
+  {
+    "id": 183,
+    "name": "Valentine",
+    "category": "Seasonal",
+    "colors": [
+      "#FF0A54",
+      "#FF477E",
+      "#FF5C8A",
+      "#FF7096",
+      "#FF85A1"
+    ]
+  },
+  {
+    "id": 184,
+    "name": "Halloween",
+    "category": "Seasonal",
+    "colors": [
+      "#FF7700",
+      "#FF8800",
+      "#FF9500",
+      "#FFA200",
+      "#FFAA00"
+    ]
+  },
+  {
+    "id": 185,
+    "name": "Christmas",
+    "category": "Seasonal",
+    "colors": [
+      "#B91372",
+      "#F71568",
+      "#F71568",
+      "#F7D6E0",
+      "#EFF7F6"
+    ]
+  },
+  {
+    "id": 186,
+    "name": "Apple",
+    "category": "Brands",
+    "colors": [
+      "#555555",
+      "#7D7D7D",
+      "#B4B4B4",
+      "#E5E5E5",
+      "#F5F5F7"
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Google",
+    "category": "Brands",
+    "colors": [
+      "#4285F4",
+      "#34A853",
+      "#FBBC05",
+      "#EA4335",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 188,
+    "name": "Spotify",
+    "category": "Brands",
+    "colors": [
+      "#1DB954",
+      "#191414",
+      "#FFFFFF",
+      "#535353",
+      "#B3B3B3"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "Netflix",
+    "category": "Brands",
+    "colors": [
+      "#E50914",
+      "#B81D24",
+      "#221F1F",
+      "#F5F5F1",
+      "#000000"
+    ]
+  },
+  {
+    "id": 190,
+    "name": "Airbnb",
+    "category": "Brands",
+    "colors": [
+      "#FF5A5F",
+      "#00A699",
+      "#FC642D",
+      "#484848",
+      "#767676"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "Slack",
+    "category": "Brands",
+    "colors": [
+      "#4A154B",
+      "#36C5F0",
+      "#2EB67D",
+      "#ECB22E",
+      "#E01E5A"
+    ]
+  },
+  {
+    "id": 192,
+    "name": "Twitch",
+    "category": "Brands",
+    "colors": [
+      "#9146FF",
+      "#F0F0FF",
+      "#000000",
+      "#6441A5",
+      "#B9A3E3"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Watercolor",
+    "category": "Artistic",
+    "colors": [
+      "#FFCDB2",
+      "#FFB4A2",
+      "#E5989B",
+      "#B5838D",
+      "#6D6875"
+    ]
+  },
+  {
+    "id": 194,
+    "name": "Oil Painting",
+    "category": "Artistic",
+    "colors": [
+      "#CB997E",
+      "#DDBEA9",
+      "#FFE8D6",
+      "#B7B7A4",
+      "#A5A58D"
+    ]
+  },
+  {
+    "id": 195,
+    "name": "Charcoal",
+    "category": "Artistic",
+    "colors": [
+      "#353535",
+      "#3C6E71",
+      "#FFFFFF",
+      "#D9D9D9",
+      "#284B63"
+    ]
+  },
+  {
+    "id": 196,
+    "name": "Acrylic",
+    "category": "Artistic",
+    "colors": [
+      "#F72585",
+      "#B5179E",
+      "#7209B7",
+      "#560BAD",
+      "#480CA8"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "Pastel Drawing",
+    "category": "Artistic",
+    "colors": [
+      "#F8EDEB",
+      "#F9DCC4",
+      "#FCD5CE",
+      "#FEC89A",
+      "#FFE5D9"
+    ]
+  },
+  {
+    "id": 198,
+    "name": "Ink Wash",
+    "category": "Artistic",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ]
+  },
+  {
+    "id": 199,
+    "name": "Gouache",
+    "category": "Artistic",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  },
+  {
+    "id": 200,
+    "name": "Flat Design",
+    "category": "Modern",
+    "colors": [
+      "#264653",
+      "#2A9D8F",
+      "#E9C46A",
+      "#F4A261",
+      "#E76F51"
+    ]
+  },
+  {
+    "id": 366,
+    "name": "Material Design",
+    "category": "Modern",
+    "colors": [
+      "#6200EA",
+      "#03DAC6",
+      "#018786",
+      "#B00020",
+      "#121212"
+    ]
+  },
+  {
+    "id": 367,
+    "name": "Glassmorphism",
+    "category": "Modern",
+    "colors": [
+      "#FFFFFF",
+      "#F8F9FA",
+      "#E9ECEF",
+      "#DEE2E6",
+      "#6C757D"
+    ]
+  },
+  {
+    "id": 368,
+    "name": "Neumorphism",
+    "category": "Modern",
+    "colors": [
+      "#F0F0F0",
+      "#E0E0E0",
+      "#D0D0D0",
+      "#A0A0A0",
+      "#303030"
+    ]
+  },
+  {
+    "id": 369,
+    "name": "Brutalism",
+    "category": "Modern",
+    "colors": [
+      "#000000",
+      "#FF0000",
+      "#FFFF00",
+      "#0000FF",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 370,
+    "name": "Minimalist UI",
+    "category": "Modern",
+    "colors": [
+      "#FFFFFF",
+      "#F8F9FA",
+      "#212529",
+      "#343A40",
+      "#7952B3"
+    ]
+  },
+  {
+    "id": 371,
+    "name": "Dark Mode UI",
+    "category": "Modern",
+    "colors": [
+      "#121212",
+      "#1E1E1E",
+      "#282828",
+      "#3F3F3F",
+      "#DADADA"
+    ]
+  },
+  {
+    "id": 372,
+    "name": "Soft UI",
+    "category": "Modern",
+    "colors": [
+      "#F8F9FA",
+      "#E9ECEF",
+      "#DEE2E6",
+      "#6C757D",
+      "#343A40"
+    ]
+  },
+  {
+    "id": 373,
+    "name": "Monochrome Modern",
+    "category": "Modern",
+    "colors": [
+      "#212529",
+      "#495057",
+      "#6C757D",
+      "#ADB5BD",
+      "#F8F9FA"
+    ]
+  },
+  {
+    "id": 374,
+    "name": "Vibrant Modern",
+    "category": "Modern",
+    "colors": [
+      "#7209B7",
+      "#3A0CA3",
+      "#4361EE",
+      "#4CC9F0",
+      "#F72585"
+    ]
+  },
+  {
+    "id": 375,
+    "name": "Clean Workspace",
+    "category": "Modern",
+    "colors": [
+      "#FFFFFF",
+      "#F8F9FA",
+      "#E9ECEF",
+      "#4361EE",
+      "#3A0CA3"
+    ]
+  },
+  {
+    "id": 376,
+    "name": "Startup Vibe",
+    "category": "Modern",
+    "colors": [
+      "#2D00F7",
+      "#6A00F4",
+      "#8900F2",
+      "#A100F2",
+      "#B100E8"
+    ]
+  },
+  {
+    "id": 377,
+    "name": "Tech Company",
+    "category": "Modern",
+    "colors": [
+      "#0466C8",
+      "#0353A4",
+      "#023E7D",
+      "#002855",
+      "#001845"
+    ]
+  },
+  {
+    "id": 378,
+    "name": "Modern Luxury",
+    "category": "Modern",
+    "colors": [
+      "#0B090A",
+      "#161A1D",
+      "#660708",
+      "#A4161A",
+      "#BA181B"
+    ]
+  },
+  {
+    "id": 379,
+    "name": "Scandinavian Modern",
+    "category": "Modern",
+    "colors": [
+      "#FFFFFF",
+      "#F5F3F4",
+      "#D3D3D3",
+      "#B1A7A6",
+      "#161A1D"
+    ]
+  },
+  {
+    "id": 201,
+    "name": "Mountain Lake",
+    "category": "Nature",
+    "colors": [
+      "#1A3A3A",
+      "#2E5E5E",
+      "#467878",
+      "#6BBABA",
+      "#A6DCDC"
+    ]
+  },
+  {
+    "id": 202,
+    "name": "Pine Forest",
+    "category": "Nature",
+    "colors": [
+      "#1E352F",
+      "#335145",
+      "#7A9B76",
+      "#A4C2A5",
+      "#D6E8DB"
+    ]
+  },
+  {
+    "id": 203,
+    "name": "Coastal Breeze",
+    "category": "Nature",
+    "colors": [
+      "#003049",
+      "#D62828",
+      "#F77F00",
+      "#FCBF49",
+      "#EAE2B7"
+    ]
+  },
+  {
+    "id": 204,
+    "name": "Autumn Harvest",
+    "category": "Nature",
+    "colors": [
+      "#9C6644",
+      "#BC8A5F",
+      "#DDBC95",
+      "#E2C9AC",
+      "#F2E5D7"
+    ]
+  },
+  {
+    "id": 205,
+    "name": "Wildflower Field",
+    "category": "Nature",
+    "colors": [
+      "#5F0F40",
+      "#9A031E",
+      "#FB8B24",
+      "#E36414",
+      "#0F4C5C"
+    ]
+  },
+  {
+    "id": 206,
+    "name": "Peaceful Mind",
+    "category": "Moods",
+    "colors": [
+      "#CFDBD5",
+      "#E8EDDF",
+      "#F5CB5C",
+      "#242423",
+      "#333533"
+    ]
+  },
+  {
+    "id": 207,
+    "name": "Joyful Spirit",
+    "category": "Moods",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  },
+  {
+    "id": 208,
+    "name": "Contemplative",
+    "category": "Moods",
+    "colors": [
+      "#577590",
+      "#43AA8B",
+      "#90BE6D",
+      "#F9C74F",
+      "#F8961E"
+    ]
+  },
+  {
+    "id": 209,
+    "name": "Dreamy State",
+    "category": "Moods",
+    "colors": [
+      "#CDB4DB",
+      "#FFC8DD",
+      "#FFAFCC",
+      "#BDE0FE",
+      "#A2D2FF"
+    ]
+  },
+  {
+    "id": 210,
+    "name": "Focused Energy",
+    "category": "Moods",
+    "colors": [
+      "#335C67",
+      "#FFF3B0",
+      "#E09F3E",
+      "#9E2A2B",
+      "#540B0E"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Fruit Salad",
+    "category": "Food",
+    "colors": [
+      "#FF595E",
+      "#FFCA3A",
+      "#8AC926",
+      "#1982C4",
+      "#6A4C93"
+    ]
+  },
+  {
+    "id": 212,
+    "name": "Sushi Plate",
+    "category": "Food",
+    "colors": [
+      "#1A1A1A",
+      "#4D4D4D",
+      "#F2F2F2",
+      "#E5989B",
+      "#B5838D"
+    ]
+  },
+  {
+    "id": 213,
+    "name": "Herb Garden",
+    "category": "Food",
+    "colors": [
+      "#344E41",
+      "#3A5A40",
+      "#588157",
+      "#A3B18A",
+      "#DAD7CD"
+    ]
+  },
+  {
+    "id": 214,
+    "name": "Spice Rack",
+    "category": "Food",
+    "colors": [
+      "#6F1D1B",
+      "#BB9457",
+      "#432818",
+      "#99582A",
+      "#FFE6A7"
+    ]
+  },
+  {
+    "id": 215,
+    "name": "Breakfast Table",
+    "category": "Food",
+    "colors": [
+      "#FFB627",
+      "#FEE1C7",
+      "#FA9500",
+      "#DCAB6B",
+      "#386641"
+    ]
+  },
+  {
+    "id": 216,
+    "name": "Urban Decay",
+    "category": "Urban",
+    "colors": [
+      "#463F3A",
+      "#8A817C",
+      "#BCB8B1",
+      "#F4F3EE",
+      "#E0AFA0"
+    ]
+  },
+  {
+    "id": 217,
+    "name": "City Skyline",
+    "category": "Urban",
+    "colors": [
+      "#0B132B",
+      "#1C2541",
+      "#3A506B",
+      "#5BC0BE",
+      "#6FFFE9"
+    ]
+  },
+  {
+    "id": 218,
+    "name": "Street Art",
+    "category": "Urban",
+    "colors": [
+      "#233D4D",
+      "#FE7F2D",
+      "#FCCA46",
+      "#A1C181",
+      "#619B8A"
+    ]
+  },
+  {
+    "id": 219,
+    "name": "Midnight City",
+    "category": "Urban",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 220,
+    "name": "Urban Loft",
+    "category": "Urban",
+    "colors": [
+      "#F4F1DE",
+      "#E07A5F",
+      "#3D405B",
+      "#81B29A",
+      "#F2CC8F"
+    ]
+  },
+  {
+    "id": 221,
+    "name": "Antique Paper",
+    "category": "Vintage",
+    "colors": [
+      "#EEE2DF",
+      "#EED7C5",
+      "#C89F9C",
+      "#C97C5D",
+      "#B36A5E"
+    ]
+  },
+  {
+    "id": 222,
+    "name": "Faded Photograph",
+    "category": "Vintage",
+    "colors": [
+      "#EDEDE9",
+      "#D6CCC2",
+      "#F5EBE0",
+      "#E3D5CA",
+      "#D5BDAF"
+    ]
+  },
+  {
+    "id": 223,
+    "name": "Vintage Postcard",
+    "category": "Vintage",
+    "colors": [
+      "#797D62",
+      "#9B9B7A",
+      "#D9AE94",
+      "#F1DCA7",
+      "#FFCB69"
+    ]
+  },
+  {
+    "id": 224,
+    "name": "Old Bookstore",
+    "category": "Vintage",
+    "colors": [
+      "#582F0E",
+      "#7F4F24",
+      "#936639",
+      "#A68A64",
+      "#B6AD90"
+    ]
+  },
+  {
+    "id": 225,
+    "name": "Retro Diner",
+    "category": "Vintage",
+    "colors": [
+      "#2D3142",
+      "#4F5D75",
+      "#BFC0C0",
+      "#FFFFFF",
+      "#EF8354"
+    ]
+  },
+  {
+    "id": 226,
+    "name": "Early Spring",
+    "category": "Seasons",
+    "colors": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ]
+  },
+  {
+    "id": 227,
+    "name": "Midsummer",
+    "category": "Seasons",
+    "colors": [
+      "#264653",
+      "#2A9D8F",
+      "#E9C46A",
+      "#F4A261",
+      "#E76F51"
+    ]
+  },
+  {
+    "id": 228,
+    "name": "Late Autumn",
+    "category": "Seasons",
+    "colors": [
+      "#582F0E",
+      "#7F4F24",
+      "#936639",
+      "#A68A64",
+      "#B6AD90"
+    ]
+  },
+  {
+    "id": 229,
+    "name": "Deep Winter",
+    "category": "Seasons",
+    "colors": [
+      "#10002B",
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF"
+    ]
+  },
+  {
+    "id": 230,
+    "name": "Spring Equinox",
+    "category": "Seasons",
+    "colors": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ]
+  },
+  {
+    "id": 231,
+    "name": "Circuit Board",
+    "category": "Tech",
+    "colors": [
+      "#0D1B2A",
+      "#1B263B",
+      "#415A77",
+      "#778DA9",
+      "#E0E1DD"
+    ]
+  },
+  {
+    "id": 232,
+    "name": "Binary Code",
+    "category": "Tech",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 233,
+    "name": "Server Room",
+    "category": "Tech",
+    "colors": [
+      "#353535",
+      "#3C6E71",
+      "#FFFFFF",
+      "#D9D9D9",
+      "#284B63"
+    ]
+  },
+  {
+    "id": 234,
+    "name": "Tech Startup",
+    "category": "Tech",
+    "colors": [
+      "#05668D",
+      "#028090",
+      "#00A896",
+      "#02C39A",
+      "#F0F3BD"
+    ]
+  },
+  {
+    "id": 235,
+    "name": "Digital Interface",
+    "category": "Tech",
+    "colors": [
+      "#22223B",
+      "#4A4E69",
+      "#9A8C98",
+      "#C9ADA7",
+      "#F2E9E4"
+    ]
+  },
+  {
+    "id": 236,
+    "name": "Less is More",
+    "category": "Minimalist",
+    "colors": [
+      "#FFFFFF",
+      "#F8F9FA",
+      "#E9ECEF",
+      "#DEE2E6",
+      "#CED4DA"
+    ]
+  },
+  {
+    "id": 237,
+    "name": "Simple Elegance",
+    "category": "Minimalist",
+    "colors": [
+      "#F8F9FA",
+      "#E9ECEF",
+      "#DEE2E6",
+      "#CED4DA",
+      "#ADB5BD"
+    ]
+  },
+  {
+    "id": 238,
+    "name": "Quiet Space",
+    "category": "Minimalist",
+    "colors": [
+      "#EDF2F4",
+      "#E5E5E5",
+      "#D9D9D9",
+      "#BFBFBF",
+      "#8D99AE"
+    ]
+  },
+  {
+    "id": 239,
+    "name": "Clean Lines",
+    "category": "Minimalist",
+    "colors": [
+      "#FFFFFF",
+      "#F5F5F5",
+      "#EBEBEB",
+      "#CCCCCC",
+      "#333333"
+    ]
+  },
+  {
+    "id": 240,
+    "name": "Minimal Contrast",
+    "category": "Minimalist",
+    "colors": [
+      "#F6F6F6",
+      "#E8E8E8",
+      "#D9D9D9",
+      "#C0C0C0",
+      "#A1A1A1"
+    ]
+  },
+  {
+    "id": 241,
+    "name": "Statement Maker",
+    "category": "Bold",
+    "colors": [
+      "#FF0000",
+      "#00FF00",
+      "#0000FF",
+      "#FFFF00",
+      "#FF00FF"
+    ]
+  },
+  {
+    "id": 242,
+    "name": "Loud & Proud",
+    "category": "Bold",
+    "colors": [
+      "#FF6B6B",
+      "#4ECDC4",
+      "#FFE66D",
+      "#1A535C",
+      "#F7FFF7"
+    ]
+  },
+  {
+    "id": 243,
+    "name": "Bold Contrast",
+    "category": "Bold",
+    "colors": [
+      "#780116",
+      "#F7B538",
+      "#DB7C26",
+      "#D8572A",
+      "#C32F27"
+    ]
+  },
+  {
+    "id": 244,
+    "name": "Vibrant Voice",
+    "category": "Bold",
+    "colors": [
+      "#390099",
+      "#9E0059",
+      "#FF0054",
+      "#FF5400",
+      "#FFBD00"
+    ]
+  },
+  {
+    "id": 245,
+    "name": "Maximum Impact",
+    "category": "Bold",
+    "colors": [
+      "#55DDE0",
+      "#33658A",
+      "#2F4858",
+      "#F6AE2D",
+      "#F26419"
+    ]
+  },
+  {
+    "id": 246,
+    "name": "Persian Bazaar",
+    "category": "Cultural",
+    "colors": [
+      "#7B2D26",
+      "#D95D39",
+      "#F0B67F",
+      "#D5E2BC",
+      "#6E8894"
+    ]
+  },
+  {
+    "id": 247,
+    "name": "Japanese Garden",
+    "category": "Cultural",
+    "colors": [
+      "#22223B",
+      "#4A4E69",
+      "#9A8C98",
+      "#C9ADA7",
+      "#F2E9E4"
+    ]
+  },
+  {
+    "id": 248,
+    "name": "Nordic Winter",
+    "category": "Cultural",
+    "colors": [
+      "#CAF0F8",
+      "#ADE8F4",
+      "#90E0EF",
+      "#48CAE4",
+      "#0077B6"
+    ]
+  },
+  {
+    "id": 249,
+    "name": "Mexican Fiesta",
+    "category": "Cultural",
+    "colors": [
+      "#E63946",
+      "#F1FAEE",
+      "#A8DADC",
+      "#457B9D",
+      "#1D3557"
+    ]
+  },
+  {
+    "id": 250,
+    "name": "Indian Holi",
+    "category": "Cultural",
+    "colors": [
+      "#9D4EDD",
+      "#C77DFF",
+      "#E0AAFF",
+      "#7B2CBF",
+      "#5A189A"
+    ]
+  },
+  {
+    "id": 251,
+    "name": "Greek Islands",
+    "category": "Cultural",
+    "colors": [
+      "#FFFFFF",
+      "#F4F1DE",
+      "#3D405B",
+      "#81B29A",
+      "#E07A5F"
+    ]
+  },
+  {
+    "id": 252,
+    "name": "African Sunset",
+    "category": "Cultural",
+    "colors": [
+      "#03071E",
+      "#370617",
+      "#6A040F",
+      "#9D0208",
+      "#DC2F02"
+    ]
+  },
+  {
+    "id": 253,
+    "name": "Dragon Scales",
+    "category": "Fantasy",
+    "colors": [
+      "#10002B",
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF"
+    ]
+  },
+  {
+    "id": 254,
+    "name": "Fairy Garden",
+    "category": "Fantasy",
+    "colors": [
+      "#D8F3DC",
+      "#B7E4C7",
+      "#95D5B2",
+      "#74C69D",
+      "#52B788"
+    ]
+  },
+  {
+    "id": 255,
+    "name": "Enchanted Forest",
+    "category": "Fantasy",
+    "colors": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ]
+  },
+  {
+    "id": 256,
+    "name": "Wizard's Potion",
+    "category": "Fantasy",
+    "colors": [
+      "#7400B8",
+      "#6930C3",
+      "#5E60CE",
+      "#5390D9",
+      "#4EA8DE"
+    ]
+  },
+  {
+    "id": 257,
+    "name": "Unicorn Dream",
+    "category": "Fantasy",
+    "colors": [
+      "#FFADAD",
+      "#FFD6A5",
+      "#FDFFB6",
+      "#CAFFBF",
+      "#9BF6FF"
+    ]
+  },
+  {
+    "id": 258,
+    "name": "Mermaid Lagoon",
+    "category": "Fantasy",
+    "colors": [
+      "#006D77",
+      "#83C5BE",
+      "#EDF6F9",
+      "#FFDDD2",
+      "#E29578"
+    ]
+  },
+  {
+    "id": 259,
+    "name": "Cosmic Dust",
+    "category": "Space",
+    "colors": [
+      "#03071E",
+      "#370617",
+      "#6A040F",
+      "#9D0208",
+      "#DC2F02"
+    ]
+  },
+  {
+    "id": 260,
+    "name": "Nebula Cloud",
+    "category": "Space",
+    "colors": [
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF",
+      "#9D4EDD"
+    ]
+  },
+  {
+    "id": 261,
+    "name": "Milky Way",
+    "category": "Space",
+    "colors": [
+      "#0B0C10",
+      "#1F2833",
+      "#C5C6C7",
+      "#66FCF1",
+      "#45A29E"
+    ]
+  },
+  {
+    "id": 262,
+    "name": "Solar System",
+    "category": "Space",
+    "colors": [
+      "#03045E",
+      "#023E8A",
+      "#0077B6",
+      "#0096C7",
+      "#00B4D8"
+    ]
+  },
+  {
+    "id": 263,
+    "name": "Northern Lights",
+    "category": "Space",
+    "colors": [
+      "#10002B",
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF"
+    ]
+  },
+  {
+    "id": 264,
+    "name": "Asteroid Belt",
+    "category": "Space",
+    "colors": [
+      "#582F0E",
+      "#7F4F24",
+      "#936639",
+      "#A68A64",
+      "#B6AD90"
+    ]
+  },
+  {
+    "id": 265,
+    "name": "Black Hole",
+    "category": "Space",
+    "colors": [
+      "#000000",
+      "#14213D",
+      "#FCA311",
+      "#E5E5E5",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 266,
+    "name": "Martian Surface",
+    "category": "Space",
+    "colors": [
+      "#641220",
+      "#6E1423",
+      "#85182A",
+      "#A71E34",
+      "#B21E35"
+    ]
+  },
+  {
+    "id": 267,
+    "name": "Cotton Candy",
+    "category": "Pastel",
+    "colors": [
+      "#F8BBD0",
+      "#F48FB1",
+      "#F06292",
+      "#EC407A",
+      "#E91E63"
+    ]
+  },
+  {
+    "id": 268,
+    "name": "Mint Cream",
+    "category": "Pastel",
+    "colors": [
+      "#E0F2F1",
+      "#B2DFDB",
+      "#80CBC4",
+      "#4DB6AC",
+      "#26A69A"
+    ]
+  },
+  {
+    "id": 269,
+    "name": "Lavender Fields",
+    "category": "Pastel",
+    "colors": [
+      "#E1BEE7",
+      "#CE93D8",
+      "#BA68C8",
+      "#AB47BC",
+      "#9C27B0"
+    ]
+  },
+  {
+    "id": 270,
+    "name": "Peach Sorbet",
+    "category": "Pastel",
+    "colors": [
+      "#FFE0B2",
+      "#FFCC80",
+      "#FFB74D",
+      "#FFA726",
+      "#FF9800"
+    ]
+  },
+  {
+    "id": 271,
+    "name": "Baby Blue",
+    "category": "Pastel",
+    "colors": [
+      "#BBDEFB",
+      "#90CAF9",
+      "#64B5F6",
+      "#42A5F5",
+      "#2196F3"
+    ]
+  },
+  {
+    "id": 272,
+    "name": "Soft Lime",
+    "category": "Pastel",
+    "colors": [
+      "#F0F4C3",
+      "#E6EE9C",
+      "#DCE775",
+      "#D4E157",
+      "#CDDC39"
+    ]
+  },
+  {
+    "id": 273,
+    "name": "Blush Pink",
+    "category": "Pastel",
+    "colors": [
+      "#F8BBD0",
+      "#F48FB1",
+      "#F06292",
+      "#EC407A",
+      "#E91E63"
+    ]
+  },
+  {
+    "id": 274,
+    "name": "Powder Blue",
+    "category": "Pastel",
+    "colors": [
+      "#B3E5FC",
+      "#81D4FA",
+      "#4FC3F7",
+      "#29B6F6",
+      "#03A9F4"
+    ]
+  },
+  {
+    "id": 275,
+    "name": "Laser Show",
+    "category": "Neon",
+    "colors": [
+      "#FF1744",
+      "#F50057",
+      "#D500F9",
+      "#651FFF",
+      "#3D5AFE"
+    ]
+  },
+  {
+    "id": 276,
+    "name": "Glow Sticks",
+    "category": "Neon",
+    "colors": [
+      "#76FF03",
+      "#00E676",
+      "#00E5FF",
+      "#2979FF",
+      "#D500F9"
+    ]
+  },
+  {
+    "id": 277,
+    "name": "Cyber Punk",
+    "category": "Neon",
+    "colors": [
+      "#FF1744",
+      "#00E5FF",
+      "#FFEA00",
+      "#76FF03",
+      "#2979FF"
+    ]
+  },
+  {
+    "id": 278,
+    "name": "Electric Dreams",
+    "category": "Neon",
+    "colors": [
+      "#FF9100",
+      "#FF1744",
+      "#AA00FF",
+      "#2962FF",
+      "#00C853"
+    ]
+  },
+  {
+    "id": 279,
+    "name": "Rave Night",
+    "category": "Neon",
+    "colors": [
+      "#FF9100",
+      "#FF1744",
+      "#D500F9",
+      "#304FFE",
+      "#00BFA5"
+    ]
+  },
+  {
+    "id": 280,
+    "name": "Arcade Lights",
+    "category": "Neon",
+    "colors": [
+      "#FF3D00",
+      "#00E5FF",
+      "#FFEA00",
+      "#00E676",
+      "#651FFF"
+    ]
+  },
+  {
+    "id": 281,
+    "name": "Laser Beam",
+    "category": "Neon",
+    "colors": [
+      "#FF1744",
+      "#2979FF",
+      "#00E676",
+      "#FFEA00",
+      "#FF3D00"
+    ]
+  },
+  {
+    "id": 282,
+    "name": "Blue Gradient",
+    "category": "Monochromatic",
+    "colors": [
+      "#E3F2FD",
+      "#BBDEFB",
+      "#90CAF9",
+      "#64B5F6",
+      "#2196F3"
+    ]
+  },
+  {
+    "id": 283,
+    "name": "Green Shades",
+    "category": "Monochromatic",
+    "colors": [
+      "#E8F5E9",
+      "#C8E6C9",
+      "#A5D6A7",
+      "#81C784",
+      "#4CAF50"
+    ]
+  },
+  {
+    "id": 284,
+    "name": "Purple Haze",
+    "category": "Monochromatic",
+    "colors": [
+      "#F3E5F5",
+      "#E1BEE7",
+      "#CE93D8",
+      "#BA68C8",
+      "#9C27B0"
+    ]
+  },
+  {
+    "id": 285,
+    "name": "Red Tones",
+    "category": "Monochromatic",
+    "colors": [
+      "#FFEBEE",
+      "#FFCDD2",
+      "#EF9A9A",
+      "#E57373",
+      "#F44336"
+    ]
+  },
+  {
+    "id": 286,
+    "name": "Orange Spectrum",
+    "category": "Monochromatic",
+    "colors": [
+      "#FFF3E0",
+      "#FFE0B2",
+      "#FFCC80",
+      "#FFB74D",
+      "#FF9800"
+    ]
+  },
+  {
+    "id": 287,
+    "name": "Gray Scale",
+    "category": "Monochromatic",
+    "colors": [
+      "#FAFAFA",
+      "#F5F5F5",
+      "#EEEEEE",
+      "#E0E0E0",
+      "#BDBDBD"
+    ]
+  },
+  {
+    "id": 288,
+    "name": "Teal Tones",
+    "category": "Monochromatic",
+    "colors": [
+      "#E0F2F1",
+      "#B2DFDB",
+      "#80CBC4",
+      "#4DB6AC",
+      "#009688"
+    ]
+  },
+  {
+    "id": 289,
+    "name": "Terra Cotta",
+    "category": "Earthy",
+    "colors": [
+      "#EFEBE9",
+      "#D7CCC8",
+      "#BCAAA4",
+      "#A1887F",
+      "#795548"
+    ]
+  },
+  {
+    "id": 290,
+    "name": "Olive Garden",
+    "category": "Earthy",
+    "colors": [
+      "#F1F8E9",
+      "#DCEDC8",
+      "#C5E1A5",
+      "#AED581",
+      "#8BC34A"
+    ]
+  },
+  {
+    "id": 291,
+    "name": "Clay Pot",
+    "category": "Earthy",
+    "colors": [
+      "#D7CCC8",
+      "#BCAAA4",
+      "#A1887F",
+      "#8D6E63",
+      "#5D4037"
+    ]
+  },
+  {
+    "id": 292,
+    "name": "Moss Stone",
+    "category": "Earthy",
+    "colors": [
+      "#E0E0E0",
+      "#BDBDBD",
+      "#9E9E9E",
+      "#757575",
+      "#616161"
+    ]
+  },
+  {
+    "id": 293,
+    "name": "Desert Sand",
+    "category": "Earthy",
+    "colors": [
+      "#FFF8E1",
+      "#FFECB3",
+      "#FFE082",
+      "#FFD54F",
+      "#FFCA28"
+    ]
+  },
+  {
+    "id": 294,
+    "name": "Rustic Wood",
+    "category": "Earthy",
+    "colors": [
+      "#EFEBE9",
+      "#D7CCC8",
+      "#BCAAA4",
+      "#8D6E63",
+      "#4E342E"
+    ]
+  },
+  {
+    "id": 295,
+    "name": "Autumn Soil",
+    "category": "Earthy",
+    "colors": [
+      "#FFFDE7",
+      "#FFF9C4",
+      "#FFF59D",
+      "#FFF176",
+      "#FFEE58"
+    ]
+  },
+  {
+    "id": 296,
+    "name": "Sunset Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#FF9A9E",
+      "#FAD0C4",
+      "#FAD0C4",
+      "#FFECD2",
+      "#FCB69F"
+    ]
+  },
+  {
+    "id": 297,
+    "name": "Ocean Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#A1C4FD",
+      "#C2E9FB",
+      "#D4FC79",
+      "#96E6A1",
+      "#84FAB0"
+    ]
+  },
+  {
+    "id": 298,
+    "name": "Berry Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#FF9A9E",
+      "#FECFEF",
+      "#FECFEF",
+      "#FF9A9E",
+      "#A18CD1"
+    ]
+  },
+  {
+    "id": 299,
+    "name": "Mojito Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#96FBC4",
+      "#F9F586",
+      "#F9F586",
+      "#96FBC4",
+      "#96E6A1"
+    ]
+  },
+  {
+    "id": 300,
+    "name": "Twilight Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#A18CD1",
+      "#FBC2EB",
+      "#FBC2EB",
+      "#A18CD1",
+      "#8FD3F4"
+    ]
+  },
+  {
+    "id": 301,
+    "name": "Peach Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#FFECD2",
+      "#FCB69F",
+      "#FCB69F",
+      "#FFECD2",
+      "#FF9A9E"
+    ]
+  },
+  {
+    "id": 302,
+    "name": "Mint Gradient",
+    "category": "Gradient",
+    "colors": [
+      "#84FAB0",
+      "#8FD3F4",
+      "#8FD3F4",
+      "#84FAB0",
+      "#A1C4FD"
+    ]
+  },
+  {
+    "id": 303,
+    "name": "Instagram",
+    "category": "Social Media",
+    "colors": [
+      "#405DE6",
+      "#5851DB",
+      "#833AB4",
+      "#C13584",
+      "#E1306C"
+    ]
+  },
+  {
+    "id": 304,
+    "name": "Facebook",
+    "category": "Social Media",
+    "colors": [
+      "#3B5998",
+      "#8B9DC3",
+      "#DFE3EE",
+      "#F7F7F7",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 305,
+    "name": "Twitter",
+    "category": "Social Media",
+    "colors": [
+      "#1DA1F2",
+      "#AAB8C2",
+      "#E1E8ED",
+      "#F5F8FA",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 306,
+    "name": "LinkedIn",
+    "category": "Social Media",
+    "colors": [
+      "#0077B5",
+      "#000000",
+      "#313335",
+      "#86888A",
+      "#CACCCE"
+    ]
+  },
+  {
+    "id": 307,
+    "name": "Pinterest",
+    "category": "Social Media",
+    "colors": [
+      "#E60023",
+      "#BD081C",
+      "#D50C22",
+      "#FF5247",
+      "#EFEFEF"
+    ]
+  },
+  {
+    "id": 308,
+    "name": "Snapchat",
+    "category": "Social Media",
+    "colors": [
+      "#FFFC00",
+      "#FFFFFF",
+      "#000000",
+      "#F23C57",
+      "#00C4FF"
+    ]
+  },
+  {
+    "id": 309,
+    "name": "TikTok",
+    "category": "Social Media",
+    "colors": [
+      "#000000",
+      "#25F4EE",
+      "#FE2C55",
+      "#FFFFFF",
+      "#010101"
+    ]
+  },
+  {
+    "id": 310,
+    "name": "Retro Gaming",
+    "category": "Gaming",
+    "colors": [
+      "#D72631",
+      "#A2D5C6",
+      "#077B8A",
+      "#5C3C92",
+      "#2E2E2E"
+    ]
+  },
+  {
+    "id": 311,
+    "name": "Pixel World",
+    "category": "Gaming",
+    "colors": [
+      "#8BCDCD",
+      "#3A6EA5",
+      "#004E98",
+      "#FF6700",
+      "#FFCB77"
+    ]
+  },
+  {
+    "id": 312,
+    "name": "Console Buttons",
+    "category": "Gaming",
+    "colors": [
+      "#E71D36",
+      "#2EC4B6",
+      "#FF9F1C",
+      "#011627",
+      "#FDFFFC"
+    ]
+  },
+  {
+    "id": 313,
+    "name": "Game Over",
+    "category": "Gaming",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 314,
+    "name": "Level Up",
+    "category": "Gaming",
+    "colors": [
+      "#44AF69",
+      "#F8333C",
+      "#FCAB10",
+      "#2B9EB3",
+      "#DBD5B5"
+    ]
+  },
+  {
+    "id": 315,
+    "name": "Boss Fight",
+    "category": "Gaming",
+    "colors": [
+      "#390099",
+      "#9E0059",
+      "#FF0054",
+      "#FF5400",
+      "#FFBD00"
+    ]
+  },
+  {
+    "id": 316,
+    "name": "Power Up",
+    "category": "Gaming",
+    "colors": [
+      "#00A8E8",
+      "#007EA7",
+      "#003459",
+      "#00171F",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 317,
+    "name": "Anime Sky",
+    "category": "Anime",
+    "colors": [
+      "#48CAE4",
+      "#90E0EF",
+      "#ADE8F4",
+      "#CAF0F8",
+      "#03045E"
+    ]
+  },
+  {
+    "id": 318,
+    "name": "Manga Tones",
+    "category": "Anime",
+    "colors": [
+      "#000000",
+      "#FFFFFF",
+      "#F5F5F5",
+      "#C0C0C0",
+      "#808080"
+    ]
+  },
+  {
+    "id": 319,
+    "name": "Kawaii Colors",
+    "category": "Anime",
+    "colors": [
+      "#FFAFCC",
+      "#FFC8DD",
+      "#CDB4DB",
+      "#BDE0FE",
+      "#A2D2FF"
+    ]
+  },
+  {
+    "id": 320,
+    "name": "Mecha Palette",
+    "category": "Anime",
+    "colors": [
+      "#2B2D42",
+      "#8D99AE",
+      "#EDF2F4",
+      "#EF233C",
+      "#D90429"
+    ]
+  },
+  {
+    "id": 321,
+    "name": "Magical Girl",
+    "category": "Anime",
+    "colors": [
+      "#FF99C8",
+      "#FCF6BD",
+      "#D0F4DE",
+      "#A9DEF9",
+      "#E4C1F9"
+    ]
+  },
+  {
+    "id": 322,
+    "name": "Spirit World",
+    "category": "Anime",
+    "colors": [
+      "#606C38",
+      "#283618",
+      "#FEFAE0",
+      "#DDA15E",
+      "#BC6C25"
+    ]
+  },
+  {
+    "id": 323,
+    "name": "Shonen Battle",
+    "category": "Anime",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  },
+  {
+    "id": 324,
+    "name": "Hologram",
+    "category": "Futuristic",
+    "colors": [
+      "#00B4D8",
+      "#0077B6",
+      "#023E8A",
+      "#0096C7",
+      "#48CAE4"
+    ]
+  },
+  {
+    "id": 325,
+    "name": "Neon City",
+    "category": "Futuristic",
+    "colors": [
+      "#2D00F7",
+      "#6A00F4",
+      "#8900F2",
+      "#A100F2",
+      "#B100E8"
+    ]
+  },
+  {
+    "id": 326,
+    "name": "AI Interface",
+    "category": "Futuristic",
+    "colors": [
+      "#0B090A",
+      "#161A1D",
+      "#660708",
+      "#A4161A",
+      "#BA181B"
+    ]
+  },
+  {
+    "id": 327,
+    "name": "Space Station",
+    "category": "Futuristic",
+    "colors": [
+      "#03071E",
+      "#370617",
+      "#6A040F",
+      "#9D0208",
+      "#D00000"
+    ]
+  },
+  {
+    "id": 328,
+    "name": "Quantum Realm",
+    "category": "Futuristic",
+    "colors": [
+      "#10002B",
+      "#240046",
+      "#3C096C",
+      "#5A189A",
+      "#7B2CBF"
+    ]
+  },
+  {
+    "id": 329,
+    "name": "Cyber Security",
+    "category": "Futuristic",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ]
+  },
+  {
+    "id": 330,
+    "name": "Digital Wave",
+    "category": "Futuristic",
+    "colors": [
+      "#7400B8",
+      "#6930C3",
+      "#5E60CE",
+      "#5390D9",
+      "#4EA8DE"
+    ]
+  },
+  {
+    "id": 331,
+    "name": "80s Vibes",
+    "category": "Retro",
+    "colors": [
+      "#FF70A6",
+      "#FF9770",
+      "#FFD670",
+      "#E9FF70",
+      "#70D6FF"
+    ]
+  },
+  {
+    "id": 332,
+    "name": "70s Groove",
+    "category": "Retro",
+    "colors": [
+      "#54478C",
+      "#2C699A",
+      "#048BA8",
+      "#0DB39E",
+      "#16DB93"
+    ]
+  },
+  {
+    "id": 333,
+    "name": "90s Patterns",
+    "category": "Retro",
+    "colors": [
+      "#F72585",
+      "#B5179E",
+      "#7209B7",
+      "#560BAD",
+      "#480CA8"
+    ]
+  },
+  {
+    "id": 334,
+    "name": "Vintage Radio",
+    "category": "Retro",
+    "colors": [
+      "#582F0E",
+      "#7F4F24",
+      "#936639",
+      "#A68A64",
+      "#B6AD90"
+    ]
+  },
+  {
+    "id": 335,
+    "name": "Disco Ball",
+    "category": "Retro",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  },
+  {
+    "id": 336,
+    "name": "Cassette Tape",
+    "category": "Retro",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ]
+  },
+  {
+    "id": 337,
+    "name": "Arcade Cabinet",
+    "category": "Retro",
+    "colors": [
+      "#FF0A54",
+      "#FF477E",
+      "#FF5C8A",
+      "#FF7096",
+      "#FF85A1"
+    ]
+  },
+  {
+    "id": 338,
+    "name": "Geometric",
+    "category": "Abstract",
+    "colors": [
+      "#F72585",
+      "#7209B7",
+      "#3A0CA3",
+      "#4361EE",
+      "#4CC9F0"
+    ]
+  },
+  {
+    "id": 339,
+    "name": "Cubism",
+    "category": "Abstract",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  },
+  {
+    "id": 340,
+    "name": "Surrealism",
+    "category": "Abstract",
+    "colors": [
+      "#390099",
+      "#9E0059",
+      "#FF0054",
+      "#FF5400",
+      "#FFBD00"
+    ]
+  },
+  {
+    "id": 341,
+    "name": "Expressionism",
+    "category": "Abstract",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ]
+  },
+  {
+    "id": 342,
+    "name": "Minimalism",
+    "category": "Abstract",
+    "colors": [
+      "#F8F9FA",
+      "#E9ECEF",
+      "#DEE2E6",
+      "#CED4DA",
+      "#ADB5BD"
+    ]
+  },
+  {
+    "id": 343,
+    "name": "Pop Art",
+    "category": "Abstract",
+    "colors": [
+      "#FF0A54",
+      "#FF477E",
+      "#FF5C8A",
+      "#FF7096",
+      "#FF85A1"
+    ]
+  },
+  {
+    "id": 344,
+    "name": "Bauhaus",
+    "category": "Abstract",
+    "colors": [
+      "#0B090A",
+      "#161A1D",
+      "#660708",
+      "#A4161A",
+      "#BA181B"
+    ]
+  },
+  {
+    "id": 345,
+    "name": "Spring Bloom",
+    "category": "Seasonal",
+    "colors": [
+      "#A0C4FF",
+      "#BDB2FF",
+      "#FFC6FF",
+      "#FFFFFC",
+      "#9BF6FF"
+    ]
+  },
+  {
+    "id": 346,
+    "name": "Summer Heat",
+    "category": "Seasonal",
+    "colors": [
+      "#FFADAD",
+      "#FFD6A5",
+      "#FDFFB6",
+      "#CAFFBF",
+      "#9BF6FF"
+    ]
+  },
+  {
+    "id": 347,
+    "name": "Autumn Leaves",
+    "category": "Seasonal",
+    "colors": [
+      "#E63946",
+      "#F1FAEE",
+      "#A8DADC",
+      "#457B9D",
+      "#1D3557"
+    ]
+  },
+  {
+    "id": 348,
+    "name": "Winter Frost",
+    "category": "Seasonal",
+    "colors": [
+      "#CAF0F8",
+      "#ADE8F4",
+      "#90E0EF",
+      "#48CAE4",
+      "#0077B6"
+    ]
+  },
+  {
+    "id": 349,
+    "name": "Valentine",
+    "category": "Seasonal",
+    "colors": [
+      "#FF0A54",
+      "#FF477E",
+      "#FF5C8A",
+      "#FF7096",
+      "#FF85A1"
+    ]
+  },
+  {
+    "id": 350,
+    "name": "Halloween",
+    "category": "Seasonal",
+    "colors": [
+      "#FF7700",
+      "#FF8800",
+      "#FF9500",
+      "#FFA200",
+      "#FFAA00"
+    ]
+  },
+  {
+    "id": 351,
+    "name": "Christmas",
+    "category": "Seasonal",
+    "colors": [
+      "#B91372",
+      "#F71568",
+      "#F71568",
+      "#F7D6E0",
+      "#EFF7F6"
+    ]
+  },
+  {
+    "id": 352,
+    "name": "Apple",
+    "category": "Brands",
+    "colors": [
+      "#555555",
+      "#7D7D7D",
+      "#B4B4B4",
+      "#E5E5E5",
+      "#F5F5F7"
+    ]
+  },
+  {
+    "id": 353,
+    "name": "Google",
+    "category": "Brands",
+    "colors": [
+      "#4285F4",
+      "#34A853",
+      "#FBBC05",
+      "#EA4335",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 354,
+    "name": "Spotify",
+    "category": "Brands",
+    "colors": [
+      "#1DB954",
+      "#191414",
+      "#FFFFFF",
+      "#535353",
+      "#B3B3B3"
+    ]
+  },
+  {
+    "id": 355,
+    "name": "Netflix",
+    "category": "Brands",
+    "colors": [
+      "#E50914",
+      "#B81D24",
+      "#221F1F",
+      "#F5F5F1",
+      "#000000"
+    ]
+  },
+  {
+    "id": 356,
+    "name": "Airbnb",
+    "category": "Brands",
+    "colors": [
+      "#FF5A5F",
+      "#00A699",
+      "#FC642D",
+      "#484848",
+      "#767676"
+    ]
+  },
+  {
+    "id": 357,
+    "name": "Slack",
+    "category": "Brands",
+    "colors": [
+      "#4A154B",
+      "#36C5F0",
+      "#2EB67D",
+      "#ECB22E",
+      "#E01E5A"
+    ]
+  },
+  {
+    "id": 358,
+    "name": "Twitch",
+    "category": "Brands",
+    "colors": [
+      "#9146FF",
+      "#F0F0FF",
+      "#000000",
+      "#6441A5",
+      "#B9A3E3"
+    ]
+  },
+  {
+    "id": 359,
+    "name": "Watercolor",
+    "category": "Artistic",
+    "colors": [
+      "#FFCDB2",
+      "#FFB4A2",
+      "#E5989B",
+      "#B5838D",
+      "#6D6875"
+    ]
+  },
+  {
+    "id": 360,
+    "name": "Oil Painting",
+    "category": "Artistic",
+    "colors": [
+      "#CB997E",
+      "#DDBEA9",
+      "#FFE8D6",
+      "#B7B7A4",
+      "#A5A58D"
+    ]
+  },
+  {
+    "id": 361,
+    "name": "Charcoal",
+    "category": "Artistic",
+    "colors": [
+      "#353535",
+      "#3C6E71",
+      "#FFFFFF",
+      "#D9D9D9",
+      "#284B63"
+    ]
+  },
+  {
+    "id": 362,
+    "name": "Acrylic",
+    "category": "Artistic",
+    "colors": [
+      "#F72585",
+      "#B5179E",
+      "#7209B7",
+      "#560BAD",
+      "#480CA8"
+    ]
+  },
+  {
+    "id": 363,
+    "name": "Pastel Drawing",
+    "category": "Artistic",
+    "colors": [
+      "#F8EDEB",
+      "#F9DCC4",
+      "#FCD5CE",
+      "#FEC89A",
+      "#FFE5D9"
+    ]
+  },
+  {
+    "id": 364,
+    "name": "Ink Wash",
+    "category": "Artistic",
+    "colors": [
+      "#001219",
+      "#005F73",
+      "#0A9396",
+      "#94D2BD",
+      "#E9D8A6"
+    ]
+  },
+  {
+    "id": 365,
+    "name": "Gouache",
+    "category": "Artistic",
+    "colors": [
+      "#F94144",
+      "#F3722C",
+      "#F8961E",
+      "#F9C74F",
+      "#90BE6D"
+    ]
+  }
+]

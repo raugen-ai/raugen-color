@@ -1,0 +1,2402 @@
+[
+  {
+    "name": "Black",
+    "hex": "#000000",
+    "category": "Basic"
+  },
+  {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "category": "Basic"
+  },
+  {
+    "name": "Red",
+    "hex": "#FF0000",
+    "category": "Basic"
+  },
+  {
+    "name": "Green",
+    "hex": "#008000",
+    "category": "Basic"
+  },
+  {
+    "name": "Blue",
+    "hex": "#0000FF",
+    "category": "Basic"
+  },
+  {
+    "name": "Yellow",
+    "hex": "#FFFF00",
+    "category": "Basic"
+  },
+  {
+    "name": "Cyan",
+    "hex": "#00FFFF",
+    "category": "Basic"
+  },
+  {
+    "name": "Magenta",
+    "hex": "#FF00FF",
+    "category": "Basic"
+  },
+  {
+    "name": "Silver",
+    "hex": "#C0C0C0",
+    "category": "Basic"
+  },
+  {
+    "name": "Gray",
+    "hex": "#808080",
+    "category": "Basic"
+  },
+  {
+    "name": "Maroon",
+    "hex": "#800000",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Dark Red",
+    "hex": "#8B0000",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Firebrick",
+    "hex": "#B22222",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Crimson",
+    "hex": "#DC143C",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Indian Red",
+    "hex": "#CD5C5C",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Light Coral",
+    "hex": "#F08080",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Salmon",
+    "hex": "#FA8072",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Dark Salmon",
+    "hex": "#E9967A",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Light Salmon",
+    "hex": "#FFA07A",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Tomato",
+    "hex": "#FF6347",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Coral",
+    "hex": "#FF7F50",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Red Orange",
+    "hex": "#FF4500",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Brick Red",
+    "hex": "#CB4154",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Chestnut",
+    "hex": "#954535",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Rust",
+    "hex": "#B7410E",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Burgundy",
+    "hex": "#800020",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Ruby",
+    "hex": "#E0115F",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Cardinal",
+    "hex": "#C41E3A",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Carmine",
+    "hex": "#960018",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Vermilion",
+    "hex": "#E34234",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Scarlet",
+    "hex": "#FF2400",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Cherry",
+    "hex": "#DE3163",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Candy Apple Red",
+    "hex": "#FF0800",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Mahogany",
+    "hex": "#C04000",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Auburn",
+    "hex": "#A52A2A",
+    "category": "Red Shades"
+  },
+  {
+    "name": "Pink",
+    "hex": "#FFC0CB",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Light Pink",
+    "hex": "#FFB6C1",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Hot Pink",
+    "hex": "#FF69B4",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Deep Pink",
+    "hex": "#FF1493",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Fuchsia",
+    "hex": "#FF00FF",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Magenta",
+    "hex": "#FF00FF",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Orchid",
+    "hex": "#DA70D6",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Medium Orchid",
+    "hex": "#BA55D3",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Medium Violet Red",
+    "hex": "#C71585",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Pale Violet Red",
+    "hex": "#DB7093",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Lavender Blush",
+    "hex": "#FFF0F5",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Rose",
+    "hex": "#FF007F",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Thulian Pink",
+    "hex": "#DE6FA1",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Amaranth",
+    "hex": "#E52B50",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Raspberry",
+    "hex": "#E30B5C",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Cerise",
+    "hex": "#DE3163",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Carnation Pink",
+    "hex": "#FFA6C9",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Coral Pink",
+    "hex": "#F88379",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Blush",
+    "hex": "#DE5D83",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Pastel Pink",
+    "hex": "#FFD1DC",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Flamingo Pink",
+    "hex": "#FC8EAC",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Shocking Pink",
+    "hex": "#FC0FC0",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Persian Pink",
+    "hex": "#F77FBE",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Bubblegum Pink",
+    "hex": "#FE5BAC",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "French Pink",
+    "hex": "#FD6C9E",
+    "category": "Pink Shades"
+  },
+  {
+    "name": "Orange",
+    "hex": "#FFA500",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Dark Orange",
+    "hex": "#FF8C00",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Coral",
+    "hex": "#FF7F50",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Tomato",
+    "hex": "#FF6347",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Orange Red",
+    "hex": "#FF4500",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Burnt Orange",
+    "hex": "#CC5500",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Pumpkin",
+    "hex": "#FF7518",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Tangerine",
+    "hex": "#F28500",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Peach",
+    "hex": "#FFE5B4",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Light Salmon",
+    "hex": "#FFA07A",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Apricot",
+    "hex": "#FBCEB1",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Melon",
+    "hex": "#FDBCB4",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Carrot",
+    "hex": "#ED9121",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Amber",
+    "hex": "#FFBF00",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Ochre",
+    "hex": "#CC7722",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Persimmon",
+    "hex": "#EC5800",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Rust",
+    "hex": "#B7410E",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Cinnamon",
+    "hex": "#D2691E",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Copper",
+    "hex": "#B87333",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Terracotta",
+    "hex": "#E2725B",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Salmon Pink",
+    "hex": "#FF91A4",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Coral Orange",
+    "hex": "#FF7F50",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Atomic Tangerine",
+    "hex": "#FF9966",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Mango",
+    "hex": "#FDBE02",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Cantaloupe",
+    "hex": "#FFA177",
+    "category": "Orange Shades"
+  },
+  {
+    "name": "Yellow",
+    "hex": "#FFFF00",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Gold",
+    "hex": "#FFD700",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Light Yellow",
+    "hex": "#FFFFE0",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Lemon Chiffon",
+    "hex": "#FFFACD",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Khaki",
+    "hex": "#F0E68C",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Dark Khaki",
+    "hex": "#BDB76B",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Goldenrod",
+    "hex": "#DAA520",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Dark Goldenrod",
+    "hex": "#B8860B",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Mustard",
+    "hex": "#FFDB58",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Saffron",
+    "hex": "#F4C430",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Banana",
+    "hex": "#FFE135",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Butter",
+    "hex": "#F1E788",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Cream",
+    "hex": "#FFFDD0",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Flax",
+    "hex": "#EEDC82",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Maize",
+    "hex": "#FBEC5D",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Dandelion",
+    "hex": "#F0E130",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Canary",
+    "hex": "#FFFF99",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Tuscan",
+    "hex": "#FAD6A5",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Ecru",
+    "hex": "#C2B280",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Straw",
+    "hex": "#E4D96F",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Corn",
+    "hex": "#FBEC5D",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Pineapple",
+    "hex": "#563C0D",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Jasmine",
+    "hex": "#F8DE7E",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Sandstorm",
+    "hex": "#ECD540",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Royal Yellow",
+    "hex": "#FADA5E",
+    "category": "Yellow Shades"
+  },
+  {
+    "name": "Green",
+    "hex": "#008000",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Lime",
+    "hex": "#00FF00",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Lime Green",
+    "hex": "#32CD32",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Forest Green",
+    "hex": "#228B22",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Dark Green",
+    "hex": "#006400",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Sea Green",
+    "hex": "#2E8B57",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Medium Sea Green",
+    "hex": "#3CB371",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Spring Green",
+    "hex": "#00FF7F",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Medium Spring Green",
+    "hex": "#00FA9A",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Light Green",
+    "hex": "#90EE90",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Pale Green",
+    "hex": "#98FB98",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Dark Sea Green",
+    "hex": "#8FBC8F",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Yellow Green",
+    "hex": "#9ACD32",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Olive Green",
+    "hex": "#556B2F",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Olive Drab",
+    "hex": "#6B8E23",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Olive",
+    "hex": "#808000",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Dark Olive Green",
+    "hex": "#556B2F",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Chartreuse",
+    "hex": "#7FFF00",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Lawn Green",
+    "hex": "#7CFC00",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Green Yellow",
+    "hex": "#ADFF2F",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Mint",
+    "hex": "#3EB489",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Emerald",
+    "hex": "#50C878",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Jade",
+    "hex": "#00A86B",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Teal",
+    "hex": "#008080",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Dark Cyan",
+    "hex": "#008B8B",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Light Sea Green",
+    "hex": "#20B2AA",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Medium Aquamarine",
+    "hex": "#66CDAA",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Aquamarine",
+    "hex": "#7FFFD4",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Turquoise",
+    "hex": "#40E0D0",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Medium Turquoise",
+    "hex": "#48D1CC",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Pale Turquoise",
+    "hex": "#AFEEEE",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Aqua",
+    "hex": "#00FFFF",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Cyan",
+    "hex": "#00FFFF",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Light Cyan",
+    "hex": "#E0FFFF",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Honeydew",
+    "hex": "#F0FFF0",
+    "category": "Green Shades"
+  },
+  {
+    "name": "Blue",
+    "hex": "#0000FF",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Navy",
+    "hex": "#000080",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Dark Blue",
+    "hex": "#00008B",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Medium Blue",
+    "hex": "#0000CD",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Royal Blue",
+    "hex": "#4169E1",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Cornflower Blue",
+    "hex": "#6495ED",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Dodger Blue",
+    "hex": "#1E90FF",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Deep Sky Blue",
+    "hex": "#00BFFF",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Sky Blue",
+    "hex": "#87CEEB",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Light Sky Blue",
+    "hex": "#87CEFA",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Steel Blue",
+    "hex": "#4682B4",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Light Steel Blue",
+    "hex": "#B0C4DE",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Light Blue",
+    "hex": "#ADD8E6",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Powder Blue",
+    "hex": "#B0E0E6",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Azure",
+    "hex": "#F0FFFF",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Alice Blue",
+    "hex": "#F0F8FF",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Cadet Blue",
+    "hex": "#5F9EA0",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Slate Blue",
+    "hex": "#6A5ACD",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Dark Slate Blue",
+    "hex": "#483D8B",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Medium Slate Blue",
+    "hex": "#7B68EE",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Midnight Blue",
+    "hex": "#191970",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Indigo",
+    "hex": "#4B0082",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Cobalt",
+    "hex": "#0047AB",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Cerulean",
+    "hex": "#007BA7",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Sapphire",
+    "hex": "#0F52BA",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Baby Blue",
+    "hex": "#89CFF0",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Periwinkle",
+    "hex": "#CCCCFF",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Denim",
+    "hex": "#1560BD",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Ultramarine",
+    "hex": "#120A8F",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Navy Blue",
+    "hex": "#000080",
+    "category": "Blue Shades"
+  },
+  {
+    "name": "Purple",
+    "hex": "#800080",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Dark Purple",
+    "hex": "#301934",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Medium Purple",
+    "hex": "#9370DB",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Thistle",
+    "hex": "#D8BFD8",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Plum",
+    "hex": "#DDA0DD",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Violet",
+    "hex": "#EE82EE",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Dark Violet",
+    "hex": "#9400D3",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Dark Orchid",
+    "hex": "#9932CC",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Blue Violet",
+    "hex": "#8A2BE2",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Indigo",
+    "hex": "#4B0082",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Slate Blue",
+    "hex": "#6A5ACD",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Medium Slate Blue",
+    "hex": "#7B68EE",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Lavender",
+    "hex": "#E6E6FA",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Amethyst",
+    "hex": "#9966CC",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Mauve",
+    "hex": "#E0B0FF",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Lilac",
+    "hex": "#C8A2C8",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Wisteria",
+    "hex": "#C9A0DC",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Grape",
+    "hex": "#6F2DA8",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Mulberry",
+    "hex": "#C54B8C",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Heliotrope",
+    "hex": "#DF73FF",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Phlox",
+    "hex": "#DF00FF",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Periwinkle",
+    "hex": "#CCCCFF",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Royal Purple",
+    "hex": "#7851A9",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Eggplant",
+    "hex": "#614051",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Byzantium",
+    "hex": "#702963",
+    "category": "Purple Shades"
+  },
+  {
+    "name": "Brown",
+    "hex": "#A52A2A",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Saddle Brown",
+    "hex": "#8B4513",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Sienna",
+    "hex": "#A0522D",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Chocolate",
+    "hex": "#D2691E",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Peru",
+    "hex": "#CD853F",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Sandy Brown",
+    "hex": "#F4A460",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Burly Wood",
+    "hex": "#DEB887",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Tan",
+    "hex": "#D2B48C",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Rosy Brown",
+    "hex": "#BC8F8F",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Moccasin",
+    "hex": "#FFE4B5",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Navajo White",
+    "hex": "#FFDEAD",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Peach Puff",
+    "hex": "#FFDAB9",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Bisque",
+    "hex": "#FFE4C4",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Blanched Almond",
+    "hex": "#FFEBCD",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Antique White",
+    "hex": "#FAEBD7",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Papaya Whip",
+    "hex": "#FFEFD5",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Seashell",
+    "hex": "#FFF5EE",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Beige",
+    "hex": "#F5F5DC",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Cornsilk",
+    "hex": "#FFF8DC",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Linen",
+    "hex": "#FAF0E6",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Old Lace",
+    "hex": "#FDF5E6",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Wheat",
+    "hex": "#F5DEB3",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Khaki",
+    "hex": "#F0E68C",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Mahogany",
+    "hex": "#C04000",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Chestnut",
+    "hex": "#954535",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Maroon",
+    "hex": "#800000",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Coffee",
+    "hex": "#6F4E37",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Bronze",
+    "hex": "#CD7F32",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Tiger",
+    "hex": "#C78A44",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Cinnamon",
+    "hex": "#D2691E",
+    "category": "Brown Shades"
+  },
+  {
+    "name": "Black",
+    "hex": "#000000",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Dark Slate Gray",
+    "hex": "#2F4F4F",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Dim Gray",
+    "hex": "#696969",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Slate Gray",
+    "hex": "#708090",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Gray",
+    "hex": "#808080",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Light Slate Gray",
+    "hex": "#778899",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Dark Gray",
+    "hex": "#A9A9A9",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Silver",
+    "hex": "#C0C0C0",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Light Gray",
+    "hex": "#D3D3D3",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Gainsboro",
+    "hex": "#DCDCDC",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "White Smoke",
+    "hex": "#F5F5F5",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "White",
+    "hex": "#FFFFFF",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Charcoal",
+    "hex": "#36454F",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Gunmetal",
+    "hex": "#2C3539",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Iron Gray",
+    "hex": "#434B4D",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Steel Gray",
+    "hex": "#71797E",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Nickel",
+    "hex": "#727472",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Pewter",
+    "hex": "#8E9093",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Aluminum",
+    "hex": "#848789",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Platinum",
+    "hex": "#E5E4E2",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Ash Gray",
+    "hex": "#B2BEB5",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Battleship Gray",
+    "hex": "#848482",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Taupe",
+    "hex": "#483C32",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Warm Gray",
+    "hex": "#808069",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Cool Gray",
+    "hex": "#8C92AC",
+    "category": "Gray Shades"
+  },
+  {
+    "name": "Pastel Pink",
+    "hex": "#FFD1DC",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Red",
+    "hex": "#FFCCCB",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Orange",
+    "hex": "#FFB347",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Yellow",
+    "hex": "#FDFD96",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Green",
+    "hex": "#77DD77",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Blue",
+    "hex": "#AEC6CF",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Purple",
+    "hex": "#B39EB5",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Violet",
+    "hex": "#CB99C9",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Magenta",
+    "hex": "#F49AC2",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Cyan",
+    "hex": "#99C5C4",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Lime",
+    "hex": "#BDECB6",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Peach",
+    "hex": "#FFE5B4",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Lavender",
+    "hex": "#D8B2D1",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Teal",
+    "hex": "#A0D6B4",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Brown",
+    "hex": "#D8BFD8",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Mint",
+    "hex": "#AAF0D1",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Coral",
+    "hex": "#F88379",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Salmon",
+    "hex": "#FFB7B2",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Turquoise",
+    "hex": "#AFEEEE",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Sky Blue",
+    "hex": "#87CEEB",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Mauve",
+    "hex": "#E0B0FF",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Lilac",
+    "hex": "#C8A2C8",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Periwinkle",
+    "hex": "#CCCCFF",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Aqua",
+    "hex": "#B0E0E6",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Pastel Beige",
+    "hex": "#EED9C4",
+    "category": "Pastel Colors"
+  },
+  {
+    "name": "Neon Red",
+    "hex": "#FF3131",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Orange",
+    "hex": "#FF5E00",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Yellow",
+    "hex": "#DFFF00",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Green",
+    "hex": "#39FF14",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Blue",
+    "hex": "#1F51FF",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Purple",
+    "hex": "#BC13FE",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Pink",
+    "hex": "#FF10F0",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Cyan",
+    "hex": "#0FF0FC",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Magenta",
+    "hex": "#FF00FF",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Lime",
+    "hex": "#CCFF00",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Coral",
+    "hex": "#FF6F61",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Turquoise",
+    "hex": "#00FDFF",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Fuchsia",
+    "hex": "#FE4164",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Aqua",
+    "hex": "#0FFEF9",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Violet",
+    "hex": "#9D00FF",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Scarlet",
+    "hex": "#FF2400",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Indigo",
+    "hex": "#4B0082",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Salmon",
+    "hex": "#FF91A4",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Azure",
+    "hex": "#007FFF",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Chartreuse",
+    "hex": "#7FFF00",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Hot Pink",
+    "hex": "#FF69B4",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Teal",
+    "hex": "#00FFEF",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Amber",
+    "hex": "#FFBF00",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Vermilion",
+    "hex": "#FF3A00",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Neon Emerald",
+    "hex": "#00FF7F",
+    "category": "Neon Colors"
+  },
+  {
+    "name": "Silver",
+    "hex": "#C0C0C0",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Gold",
+    "hex": "#FFD700",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Bronze",
+    "hex": "#CD7F32",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Copper",
+    "hex": "#B87333",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Brass",
+    "hex": "#B5A642",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Platinum",
+    "hex": "#E5E4E2",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Steel",
+    "hex": "#4682B4",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Aluminum",
+    "hex": "#848789",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Chrome",
+    "hex": "#DCDCDC",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Titanium",
+    "hex": "#878681",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Iron",
+    "hex": "#434B4D",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Nickel",
+    "hex": "#727472",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Pewter",
+    "hex": "#8E9093",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Gunmetal",
+    "hex": "#2C3539",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Rose Gold",
+    "hex": "#B76E79",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Antique Bronze",
+    "hex": "#665D1E",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Antique Brass",
+    "hex": "#CD9575",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Antique Copper",
+    "hex": "#996666",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Antique Gold",
+    "hex": "#CFB53B",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Antique Silver",
+    "hex": "#84848D",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Metallic Gold",
+    "hex": "#D4AF37",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Metallic Silver",
+    "hex": "#AAA9AD",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Metallic Bronze",
+    "hex": "#A67D3D",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Metallic Copper",
+    "hex": "#B87333",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Metallic Sepia",
+    "hex": "#704214",
+    "category": "Metallic Colors"
+  },
+  {
+    "name": "Sienna",
+    "hex": "#A0522D",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Burnt Sienna",
+    "hex": "#E97451",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Raw Sienna",
+    "hex": "#D68A59",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Burnt Umber",
+    "hex": "#8A3324",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Raw Umber",
+    "hex": "#826644",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Ochre",
+    "hex": "#CC7722",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Sepia",
+    "hex": "#704214",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Khaki",
+    "hex": "#C3B091",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Sand",
+    "hex": "#C2B280",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Tan",
+    "hex": "#D2B48C",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Beige",
+    "hex": "#F5F5DC",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Taupe",
+    "hex": "#483C32",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Ecru",
+    "hex": "#C2B280",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Clay",
+    "hex": "#A2A2D0",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Terracotta",
+    "hex": "#E2725B",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Rust",
+    "hex": "#B7410E",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Soil",
+    "hex": "#3B2F2F",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Mud",
+    "hex": "#70543E",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Desert Sand",
+    "hex": "#EDC9AF",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Dust",
+    "hex": "#B2996E",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Dirt",
+    "hex": "#9B7653",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Peat",
+    "hex": "#4D3B3B",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Mocha",
+    "hex": "#A38068",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Coffee",
+    "hex": "#6F4E37",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Caramel",
+    "hex": "#C68E17",
+    "category": "Earth Tones"
+  },
+  {
+    "name": "Ruby",
+    "hex": "#E0115F",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Emerald",
+    "hex": "#50C878",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Sapphire",
+    "hex": "#0F52BA",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Amethyst",
+    "hex": "#9966CC",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Topaz",
+    "hex": "#FFC87C",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Turquoise",
+    "hex": "#40E0D0",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Jade",
+    "hex": "#00A86B",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Pearl",
+    "hex": "#FDEEF4",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Opal",
+    "hex": "#A8C3BC",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Garnet",
+    "hex": "#733635",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Aquamarine",
+    "hex": "#7FFFD4",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Peridot",
+    "hex": "#AAFF00",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Zircon",
+    "hex": "#4682B4",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Tanzanite",
+    "hex": "#4B0082",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Alexandrite",
+    "hex": "#008000",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Morganite",
+    "hex": "#FFCCCC",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Citrine",
+    "hex": "#E4D00A",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Onyx",
+    "hex": "#353839",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Moonstone",
+    "hex": "#E6E6FA",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Amber",
+    "hex": "#FFBF00",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Coral",
+    "hex": "#FF7F50",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Lapis Lazuli",
+    "hex": "#26619C",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Jasper",
+    "hex": "#D73B3E",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Malachite",
+    "hex": "#0BDA51",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Obsidian",
+    "hex": "#3D3635",
+    "category": "Gemstone Colors"
+  },
+  {
+    "name": "Web Safe Black",
+    "hex": "#000000",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe White",
+    "hex": "#FFFFFF",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Red",
+    "hex": "#FF0000",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Green",
+    "hex": "#00FF00",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Blue",
+    "hex": "#0000FF",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Yellow",
+    "hex": "#FFFF00",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Cyan",
+    "hex": "#00FFFF",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Magenta",
+    "hex": "#FF00FF",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Gray",
+    "hex": "#808080",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Maroon",
+    "hex": "#800000",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Olive",
+    "hex": "#808000",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Green",
+    "hex": "#008000",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Purple",
+    "hex": "#800080",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Teal",
+    "hex": "#008080",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Navy",
+    "hex": "#000080",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Silver",
+    "hex": "#C0C0C0",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Lime",
+    "hex": "#00FF00",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Aqua",
+    "hex": "#00FFFF",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Fuchsia",
+    "hex": "#FF00FF",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Web Safe Orange",
+    "hex": "#FFA500",
+    "category": "Web Safe Colors"
+  },
+  {
+    "name": "Fair",
+    "hex": "#FFDBAC",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Ivory",
+    "hex": "#FFFFF0",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Porcelain",
+    "hex": "#F5F2EE",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Pale",
+    "hex": "#F1C27D",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Light",
+    "hex": "#E8BEAC",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Medium",
+    "hex": "#C68642",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Olive",
+    "hex": "#8D5524",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Tan",
+    "hex": "#D2B48C",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Bronze",
+    "hex": "#CD7F32",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Brown",
+    "hex": "#A52A2A",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Dark Brown",
+    "hex": "#5C4033",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Ebony",
+    "hex": "#3D2B1F",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Almond",
+    "hex": "#EFDECD",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Beige",
+    "hex": "#F5F5DC",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Chestnut",
+    "hex": "#954535",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Espresso",
+    "hex": "#3C2314",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Honey",
+    "hex": "#E6C67C",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Mahogany",
+    "hex": "#C04000",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Peach",
+    "hex": "#FFDAB9",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Sienna",
+    "hex": "#A0522D",
+    "category": "Skin Tones"
+  },
+  {
+    "name": "Chocolate",
+    "hex": "#7B3F00",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Vanilla",
+    "hex": "#F3E5AB",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Strawberry",
+    "hex": "#FC5A8D",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Blueberry",
+    "hex": "#4F86F7",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Banana",
+    "hex": "#FFE135",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Apple",
+    "hex": "#FF0800",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Grape",
+    "hex": "#6F2DA8",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Orange",
+    "hex": "#FFA500",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Lemon",
+    "hex": "#FFF700",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Lime",
+    "hex": "#32CD32",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Mint",
+    "hex": "#98FB98",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Caramel",
+    "hex": "#C68E17",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Coffee",
+    "hex": "#6F4E37",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Cream",
+    "hex": "#FFFDD0",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Butter",
+    "hex": "#F1E788",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Honey",
+    "hex": "#E6C67C",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Cinnamon",
+    "hex": "#D2691E",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Pumpkin",
+    "hex": "#FF7518",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Eggplant",
+    "hex": "#614051",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Avocado",
+    "hex": "#568203",
+    "category": "Food Colors"
+  },
+  {
+    "name": "Leaf Green",
+    "hex": "#71AA34",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Forest Green",
+    "hex": "#228B22",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Sky Blue",
+    "hex": "#87CEEB",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Ocean Blue",
+    "hex": "#4F42B5",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Sunset Orange",
+    "hex": "#FD5E53",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Mountain Purple",
+    "hex": "#8A2BE2",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Desert Sand",
+    "hex": "#EDC9AF",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Grass Green",
+    "hex": "#7CFC00",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Moss Green",
+    "hex": "#8A9A5B",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Cloud White",
+    "hex": "#F0F8FF",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Stone Gray",
+    "hex": "#928E85",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Bark Brown",
+    "hex": "#5D4037",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Flower Pink",
+    "hex": "#FF69B4",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Pollen Yellow",
+    "hex": "#FAFA33",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Berry Red",
+    "hex": "#C70039",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Autumn Orange",
+    "hex": "#FF7F00",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Winter Blue",
+    "hex": "#A1CAF1",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Spring Green",
+    "hex": "#00FF7F",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Summer Yellow",
+    "hex": "#FFEF00",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Fall Brown",
+    "hex": "#A0522D",
+    "category": "Nature Colors"
+  },
+  {
+    "name": "Antique White",
+    "hex": "#FAEBD7",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Old Lace",
+    "hex": "#FDF5E6",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Sepia",
+    "hex": "#704214",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Dusty Rose",
+    "hex": "#DCAE96",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Faded Denim",
+    "hex": "#6F8FAF",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Vintage Teal",
+    "hex": "#4C7D86",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Retro Green",
+    "hex": "#8DA399",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Aged Brass",
+    "hex": "#C9AE5D",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Patina",
+    "hex": "#639A8F",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Faded Red",
+    "hex": "#D3756B",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Antique Gold",
+    "hex": "#CFB53B",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Vintage Cream",
+    "hex": "#F3E0BE",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Weathered Blue",
+    "hex": "#7B9EA8",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Faded Purple",
+    "hex": "#967BB6",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Antique Pink",
+    "hex": "#F4C2C2",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Rustic Brown",
+    "hex": "#8B4513",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Faded Yellow",
+    "hex": "#F2E8C9",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Vintage Lavender",
+    "hex": "#9A7BB8",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Aged Copper",
+    "hex": "#996666",
+    "category": "Vintage Colors"
+  },
+  {
+    "name": "Weathered Wood",
+    "hex": "#B19980",
+    "category": "Vintage Colors"
+  }
+]
