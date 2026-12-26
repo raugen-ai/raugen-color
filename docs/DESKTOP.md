@@ -21,19 +21,19 @@ The six tabs group 16 tools. Choose a tool on the left, inspect the preview in t
 
 ## Start from a color
 
-**Explore** includes searchable colors, palettes and gradients. Choose an entry to apply it. Under **Create**, use **Color Wheel** or **Color Palette Generator** to set a harmony and adjust **Base hue**. This control derives its hue from the first swatch even when you select another swatch for editing.
+**Explore** includes searchable colors, palettes and gradients. Choose an entry to apply it. Under **Create**, use **Color Wheel** or **Palette generator** to set a harmony and adjust **Base hue**. This control derives its hue from the first swatch even when you select another swatch for editing.
 
 Choose **Add color** to duplicate the selected value, edit it, then use **Move left** or **Move right** to set the order. **Remove** deletes the selection. Save a version before shuffling, generating another harmony or changing tools that rebuild the palette.
 
 ## Pick or extract colors from a photo
 
 1. Click **Open photo** and choose a local image. Under **Extract**, open **Image Color Picker**. Click the photo and read the sampled hex value.
-2. Choose **Image Color Palette Extractor**, set the count and click **Extract palette**. Inspect the result for similar shades.
-3. To share a visual reference, use **Palette Collage Maker**. Choose **Bottom** or **Right** for the strip, then **Export PNG**.
+2. Choose **Extract palette**, set the count and click **Extract palette**. Inspect the result for similar shades.
+3. To share a visual reference, use **Photo collage**. Choose **Bottom** or **Right** for the strip, then **Export PNG**.
 
 ## Create a gradient
 
-Use **Gradients → Color Gradient Maker** to preview a continuous blend. Adjust **Angle** or enable **Radial**. To get discrete colors, choose **Gradient Palette Maker** and set **Steps**. The intermediate swatches are recalculated from the endpoints. Edit those endpoints to change the ramp.
+Use **Gradients → Color Gradient** to preview a continuous blend. Adjust **Angle** or enable **Radial**. To get discrete colors, choose **Gradient Palette** and set **Steps**. The intermediate swatches are recalculated from the endpoints. Edit those endpoints to change the ramp.
 
 ## Read the results
 
