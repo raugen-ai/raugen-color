@@ -1,51 +1,58 @@
-# Use raugen-color from Python
+# Raugen Color for Python
 
-Install the package, then import `raugen_color`. The distribution name is `raugen-color`. The import name uses an underscore because a hyphen is not valid in a Python module name.
-
-```bash
-pip install git+https://github.com/raugen-ai/raugen-color.git
-```
-
-From a local checkout:
+Use `raugen_color` to run the same engine from a script without opening a browser. Install with Git and Python 3.11 or later in an activated virtual environment.
 
 ```bash
-make setup
+python -m pip install git+https://github.com/raugen-ai/raugen-color.git
 ```
 
-Then import the package with `.venv/bin/python`.
+For a checkout, use `python -m pip install -e .` in the repository root instead. Run the examples from a writable directory. Use distinct output names to preserve your originals.
 
-Importing the package does not start the studio.
+## Check a color pair and export tokens
 
-The local studio and other packages use the same `Engine`. Create one engine, edit its palette, extract colors from a photo, and export.
+```python
+from raugen_color import Engine, contrast, wcag
+
+palette = Engine()
+palette.replace(["#182338", "#F7FAFF", "#386EDC"])
+score = contrast(*palette.colors[:2])
+print(round(score, 2), wcag(score))
+palette.export_palette("theme.css", "Tailwind")
+palette.export_palette("colors.json", "JSON")
+```
+
+Pass the unrounded ratio to `wcag` so rounding cannot change a borderline result. The Tailwind file contains an `@theme` block. JSON preserves swatch order. The format names for `export_palette` are case-sensitive.
+
+## Sample a photo and build a palette
+
+```python
+from raugen_color import Engine, sample
+
+palette = Engine()
+palette.load_photo("photo.jpg")
+print(sample(palette.photo, 0.5, 0.5))
+print(palette.extract_palette(5))
+palette.export_png("swatches.png")
+```
+
+Sampling coordinates are fractions of the image dimensions, measured from the top left. A fully transparent pixel can return `None`. Extraction updates the current palette. Save or export an existing palette first.
+
+## Persist palettes in a script
 
 ```python
 from raugen_color import Engine
 
-color = Engine()
-color.generate("#3366FF")
-color.export_palette("palette.css", "CSS")
-color.load_photo("photo.jpg")
-print(color.extract_palette(5))
-color.export_png("palette.png")
+colors = Engine(saved_path="project-palettes.json")
+colors.generate("#3366FF")
+colors.save_palette()
+print(colors.saved[0])
 ```
 
-Color conversion and photo helpers are also available as functions:
+With no `saved_path`, saved entries live in memory. The saved collection is a list of palettes, while a JSON export holds one palette. Invalid edits and unsupported photo or output formats can raise `StudioError`. Validate user input with `hex_color` before replacing a palette.
 
-```python
-from raugen_color import contrast, extract, harmonize, hex_color, open_photo, steps
+## API reference
 
-print(hex_color("abc"))
-print(harmonize("#3366FF", "Triadic"))
-print(steps("#000000", "#FFFFFF", 5))
-print(contrast("#111111", "#FFFFFF"))
-
-photo = open_photo("photo.jpg")
-colors = extract(photo, 5)
-```
-
-Invalid photo or export input raises `StudioError`. Invalid hex input to the search helpers raises `ValueError`.
-
-## API
+The table lists public imports and selected methods. See the [engine](../raugen_color/engine.py) for implementation details and [tests](../tests) for more examples.
 
 | Name | What it does |
 | --- | --- |
@@ -83,3 +90,5 @@ Invalid photo or export input raises `StudioError`. Invalid hex input to the sea
 | `search_gradients(query="")` | Search gradients |
 | `nearest_pantone(color, count=5)` | Return the nearest curated Pantone references |
 | `StudioError` | Raised when a photo or export cannot be completed |
+
+[Studio guide](DESKTOP.md) · [Documentation index](README.md)

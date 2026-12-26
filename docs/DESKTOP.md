@@ -1,88 +1,65 @@
-# raugen-color user guide
+# Using Raugen Color
 
-This guide describes the raugen-color workspace and the tasks you can complete in the studio.
+[Install and launch](../README.md#run-locally) · [Screenshot gallery](ui/README.md) · [Python API](LIBRARY.md)
 
-![raugen-color with the tool list, preview, and working palette](ui/studio.png)
+## Check a text and background pair
 
-## Workspace
+1. Under **Create**, open **Color Palette Viewer** from the left panel.
+2. Paste `#182338 #F7FAFF #386EDC` and choose **Preview colors**.
+3. Open **Contrast**. The first color is the text, the second is its background. Check the normal and large text results separately.
+4. Select the first swatch, edit **HEX value** and press Tab to compare another shade. Choose **Save palette** to keep it locally or **Export CSS** to use the values in a project.
 
-Start the studio from the repository root. On Windows, double-click `run.bat` or run `py -3 run.py`. On macOS, double-click `run.command` or run `python3 run.py`. On Linux, run `make run` or `python3 run.py`. It opens at [http://127.0.0.1:8773/](http://127.0.0.1:8773/).
+![A five-color palette with the third swatch selected for editing](ui/studio.png)
 
-The workspace has four areas:
+## Navigate the workspace
 
-| Area | Purpose |
+Use **File** for opening and exporting work, **Edit** for changes and **View** for panel visibility and full screen. **Help** opens the studio information. Press **Escape** to dismiss an open menu.
+
+The tabs above the toolbar group commands by task. Use **View → Hide side panels** for more space and **View → Show side panels** to restore them. The studio starts in dark mode. The theme button in the header switches between light and dark and remembers your choice when browser storage is available.
+
+The six tabs group 16 tools. Choose a tool on the left, inspect the preview in the center and edit the selected swatch on the right. The status bar shows the current tool and number of swatches.
+
+## Start from a color
+
+**Explore** includes searchable colors, palettes and gradients. Choose an entry to apply it. Under **Create**, use **Color Wheel** or **Color Palette Generator** to set a harmony and adjust **Base hue**. This control derives its hue from the first swatch even when you select another swatch for editing.
+
+Choose **Add color** to duplicate the selected value, edit it, then use **Move left** or **Move right** to set the order. **Remove** deletes the selection. Save a version before shuffling, generating another harmony or changing tools that rebuild the palette.
+
+## Pick or extract colors from a photo
+
+1. Click **Open photo** and choose a local image. Under **Extract**, open **Image Color Picker**. Click the photo and read the sampled hex value.
+2. Choose **Image Color Palette Extractor**, set the count and click **Extract palette**. Inspect the result for similar shades.
+3. To share a visual reference, use **Palette Collage Maker**. Choose **Bottom** or **Right** for the strip, then **Export PNG**.
+
+## Create a gradient
+
+Use **Gradients → Color Gradient Maker** to preview a continuous blend. Adjust **Angle** or enable **Radial**. To get discrete colors, choose **Gradient Palette Maker** and set **Steps**. The intermediate swatches are recalculated from the endpoints. Edit those endpoints to change the ramp.
+
+## Read the results
+
+**Contrast** tests only swatches one and two. Move another color into one of those positions to check it. The result applies to that pair of solid colors. Review the actual design separately when it includes transparency, imagery or gradients.
+
+In **Convert**, choose the tool for HEX, RGB, HSV or CMYK and enter the values for the selected color. Review the nearest reference colors alongside their codes.
+
+## Save or share
+
+**Save palette** stores up to 24 recent palettes in `~/.config/raugen-color/palettes.json` under your home directory. Select a saved row to reload it. Save an exported copy for long-term use. The saved swatches do not include the original photo.
+
+Use **Copy colors** for a quick transfer. Choose **Export → CSS stylesheet** for variables and a gradient, **Tailwind colors** for an `@theme` block, or **JSON palette** for ordered values. SVG is a swatch strip. PNG reflects the active output, so switch to the collage or gradient tool first when that is what you want to share.
+
+## Files and limits
+
+| Task | Accepted input or result |
 | --- | --- |
-| Toolbar | Open photo, save, copy, shuffle, reset, and export PNG, CSS, Tailwind, JSON, or SVG |
-| Tools | The 16 color tools |
-| Preview | The library, wheel, gradient, photo, contrast sample, or Pantone matches |
-| Working palette | Swatches and palettes saved on this device |
+| Paste a palette | 2–12 colors in three- or six-digit hex |
+| Open a photo | PNG, JPG, JPEG, WebP, GIF, BMP, TIF, TIFF |
+| Export values | CSS custom properties, Tailwind theme variables, JSON array of hex strings |
+| Export artwork | SVG swatches or a PNG of the palette, gradient or collage |
 
-The studio opens in dark mode. Use **Light** or **Dark** in the header to switch, and the choice stays on this device.
+Photo uploads have an 80 MB request limit including overhead. Pantone results are approximate matches from a curated list. Use a physical reference and a color-managed proof for print decisions.
 
-The status bar shows the current tool and the number of swatches.
+## Running a local session
 
-## Choose a tool
+Start `python3 run.py` from the checkout and leave the terminal open. If the browser does not appear, open [127.0.0.1:8773](http://127.0.0.1:8773/). To avoid a port conflict, start `python3 run.py --no-browser --port 8873` and visit [the alternate address](http://127.0.0.1:8873/). On Windows use `py -3` in place of `python3`.
 
-1. Click a tool in the **Tools** list.
-2. Use the controls in the preview.
-3. Edit the working palette on the right.
-
-The tools are:
-
-| Group | Tools |
-| --- | --- |
-| Explore | Popular Colors, Popular Color Palettes, Popular Color Gradients |
-| Create | Color Wheel, Color Palette Generator, Color Palette Viewer |
-| Gradients | Color Gradient Maker, Gradient Palette Maker |
-| Extract | Image Color Picker, Image Color Palette Extractor, Palette Collage Maker |
-| Contrast | Color Contrast Checker |
-| Convert | HEX, RGB, HSV, and CMYK to Pantone Converter |
-
-## Build a palette
-
-- Enter a hex code for the selected swatch.
-- On the color wheel or palette generator, choose a harmony, move the hue slider, or click **Generate palette**.
-- In the palette viewer, paste 2 to 12 hex colors and click **Preview colors**.
-- Select a swatch, then choose a named color to replace it. Choosing a palette or gradient replaces the working palette.
-- Add, reorder, or remove swatches. A palette holds 2 to 12 colors.
-- **Shuffle** reorders the swatches. **Reset** restores the starting colors for the current tool.
-
-## Work with a photo
-
-1. Choose Image Color Picker, Image Color Palette Extractor, or Palette Collage Maker.
-2. Click **Open photo**, or drop an image on the preview.
-3. Click the photo to sample a pixel.
-4. For extraction or a collage, set how many colors to extract and click **Extract palette**.
-5. For a collage, place the swatches on the bottom or the right, then export PNG.
-
-The studio opens a sample photo until you choose your own. Photos stay on this device.
-
-Supported photos are `.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, `.bmp`, `.tif`, and `.tiff`.
-
-## Check contrast
-
-Color Contrast Checker uses the first swatch as text and the second as background. The preview shows a headline, a paragraph, the contrast ratio, and WCAG AA and AAA results for normal and large text.
-
-Normal text passes AA at 4.5:1 and AAA at 7:1. Large text passes AA at 3:1 and AAA at 4.5:1.
-
-## Compare Pantone references
-
-The convert tools accept HEX, RGB, HSV, or CMYK. The preview lists the five closest colors in a curated Pantone reference list. Click a match to copy its code.
-
-These matches are approximate screen comparisons. Check a physical color guide before printing.
-
-## Save and export
-
-- **Save palette** keeps the working palette on this device. The studio keeps the latest 24.
-- Click a saved palette to restore it. **Delete** removes the selected one.
-- **Copy** copies the working palette as hex codes.
-- Export CSS, Tailwind, JSON, SVG, or PNG from the toolbar.
-
-CSS export writes `:root` variables and a `--gradient` value. Tailwind export writes an `@theme` block.
-
-## Related documents
-
-- [Product overview](../README.md)
-- [Screenshots](ui/README.md)
-- [Packaging](../packaging/README.md)
-- [Python library](LIBRARY.md)
+Tabs connected to one server share its working session. Use separate processes on different ports for independent projects. The server can write temporary copies to disk. Do not rely on closing a tab to remove them. Look in your browser’s download history for exports. Save your work before stopping the server with **Ctrl+C**.

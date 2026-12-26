@@ -1,61 +1,21 @@
-# raugen-color
+# Raugen Color
 
-raugen-color is a local color studio for Windows, macOS, and Linux. Browse named colors, palettes, and gradients, build harmonies, extract colors from a photo, check contrast, compare approximate Pantone references, and export CSS, Tailwind, JSON, SVG, or PNG. The studio opens in your browser and keeps photos and palettes on this device. The same package can also be imported from another Python program.
+Build a palette from a photograph, a single hue or a list of hex values. Check foreground and background contrast, then export the same swatches as CSS variables, a Tailwind theme or a visual reference.
 
-The online color studio is [Color Studio](https://raugen.com/ai-studio/color-studio) on raugen.com.
+[Studio guide](docs/DESKTOP.md) · [Python API](docs/LIBRARY.md) · [Screenshots](docs/ui/README.md) · [Build a desktop package](packaging/README.md)
 
-![raugen-color with the tool list, a working palette, and the palette generator](docs/ui/studio.png)
+![A five-color palette with the third swatch selected for editing](docs/ui/studio.png)
 
-## Get the studio
+## Check a text and background pair
 
-Start raugen-color from this repository, or build a desktop package with the [packaging guide](packaging/README.md). A packaged build includes Python, so it opens without a separate Python install. The local studio opens in your browser. Photos and palettes stay on this device.
+1. Under **Create**, open **Color Palette Viewer** from the left panel.
+2. Paste `#182338 #F7FAFF #386EDC` and choose **Preview colors**.
+3. Open **Contrast**. The first color is the text, the second is its background. Check the normal and large text results separately.
+4. Select the first swatch, edit **HEX value** and press Tab to compare another shade. Choose **Save palette** to keep it locally or **Export CSS** to use the values in a project.
 
-## Features
+## Run locally
 
-- Browse popular colors, palettes, and gradients
-- Pick a hue on the color wheel and generate harmony palettes
-- Paste hex colors to preview, reorder, and export a palette
-- Blend colors into a linear or radial gradient
-- Turn two endpoints into evenly spaced gradient steps
-- Sample a pixel in a photo and read HEX, RGB, HSV, and CMYK
-- Extract a palette from a photo and make a swatch collage
-- Check WCAG contrast for normal and large text
-- Compare HEX, RGB, HSV, or CMYK with a curated Pantone reference list
-- Save the latest 24 palettes on this device
-- Export CSS variables, Tailwind tokens, JSON, SVG swatches, or a PNG
-
-See the [user guide](docs/DESKTOP.md) for the workspace and step-by-step tasks.
-
-Pantone matches are approximate screen comparisons against a curated reference list. Check a physical color guide before printing.
-
-## Supported files
-
-| Kind | Formats |
-| --- | --- |
-| Photos | `.png` `.jpg` `.jpeg` `.webp` `.gif` `.bmp` `.tif` `.tiff` |
-| Palette export | `.css` `.json` `.svg` |
-| Image export | `.png` |
-
-## Requirements
-
-- Windows, macOS, or Linux
-- Python 3.11 or later, when running from source or using the library
-- A browser, when running the studio from source
-- No separate Python install for a packaged desktop build
-
-## Start the studio
-
-Install [Python 3.11 or later](https://www.python.org/downloads/), then clone the repository and start the studio. The first start creates a local environment, installs the package, and opens [http://127.0.0.1:8773/](http://127.0.0.1:8773/). Later starts reuse that environment.
-
-Windows: double-click `run.bat`, or:
-
-```powershell
-git clone https://github.com/raugen-ai/raugen-color.git
-cd raugen-color
-py -3 run.py
-```
-
-macOS: double-click `run.command`, or:
+Use [Python 3.11 or later](https://www.python.org/downloads/), Git and a current browser on Windows, macOS or Linux. The studio includes a sample photo and a built-in color library, so you can explore without importing a file.
 
 ```bash
 git clone https://github.com/raugen-ai/raugen-color.git
@@ -63,58 +23,52 @@ cd raugen-color
 python3 run.py
 ```
 
-Linux:
+On Windows, use `py -3 run.py` for the last command or double-click `run.bat`. On macOS you can also open `run.command`.
 
-```bash
-git clone https://github.com/raugen-ai/raugen-color.git
-cd raugen-color
-make run
-```
+The launcher creates `.venv` and installs missing dependencies on first use. Allow network access for setup. It opens [127.0.0.1:8773](http://127.0.0.1:8773/) and serves the bundled interface from your computer. Keep the terminal open while you work. Export your files before stopping the server with **Ctrl+C**.
 
-Use `--no-browser` on a headless host, or `--port 8873` for another port. `make test` runs the test suite. `make package` builds the desktop package for the current system.
+## Files and formats
 
-Without cloning the repository:
+| Task | Accepted input or result |
+| --- | --- |
+| Paste a palette | 2–12 colors in three- or six-digit hex |
+| Open a photo | PNG, JPG, JPEG, WebP, GIF, BMP, TIF, TIFF |
+| Export values | CSS custom properties, Tailwind theme variables, JSON array of hex strings |
+| Export artwork | SVG swatches or a PNG of the palette, gradient or collage |
 
-```bash
-pip install git+https://github.com/raugen-ai/raugen-color.git
-python -m raugen_color
-```
+Photo uploads have an 80 MB request limit including overhead. Pantone results are approximate matches from a curated list. Use a physical reference and a color-managed proof for print decisions.
 
-On Windows, use `py -3 -m pip install git+https://github.com/raugen-ai/raugen-color.git` and `py -3 -m raugen_color`.
+## Use the Python library
 
-## Use from Python
-
-Install the package in the environment that will import it:
-
-```bash
-pip install git+https://github.com/raugen-ai/raugen-color.git
-```
-
-The import name is `raugen_color`. Importing the library does not start the studio.
+Generate a harmony from a blue base and write a stylesheet. The exported CSS exposes numbered swatches such as `--color-swatch-1` and a `--gradient` property.
 
 ```python
 from raugen_color import Engine
 
-color = Engine()
-color.generate("#3366FF")
-color.export_palette("palette.css", "CSS")
-print(color.colors)
+palette = Engine()
+palette.generate("#3366FF")
+palette.export_palette("palette.css", "CSS")
 ```
 
-The [library guide](docs/LIBRARY.md) lists the engine and every public function, including photo sampling, palette export, and Pantone search.
+See the [library guide](docs/LIBRARY.md) for installation, additional examples and the API reference.
 
-## Build a desktop package
+## Develop and test
 
-The [packaging guide](packaging/README.md) builds `raugen-color.exe`, `raugen-color-linux`, and the two Mac disk images. Each package includes the studio and Python.
+From the repository root, run `make test` on macOS or Linux. With an activated Python environment on any platform, use the following commands.
 
-## Documentation
+```bash
+python -m pip install -e ".[dev]"
+python -m pytest -q
+```
 
-- [Documentation index](docs/README.md) — all raugen-color documents
-- [User guide](docs/DESKTOP.md) — workspace, tools, photos, contrast, and export
-- [Python library](docs/LIBRARY.md) — install, examples, and the public API
-- [Screenshots](docs/ui/README.md) — sample view of the studio
-- [Packaging](packaging/README.md) — build the Windows, macOS, and Linux packages
+The [React interface](studio/app) runs on Next.js. To work on it, install Node.js 22.13 or later and use npm from the repository root.
 
-## License
+```bash
+npm ci --prefix studio
+npm run typecheck --prefix studio
+npm run build --prefix studio
+```
 
-Apache-2.0. See [LICENSE](LICENSE).
+For live editing, keep `python3 run.py --no-browser` running and start `npm run dev --prefix studio` in a second terminal. The [development server](http://127.0.0.1:3013/) forwards API calls to port 8773. The production build replaces [raugen_color/web](raugen_color/web) with the static interface. Test that build through `run.py` and commit the generated assets with the source changes.
+
+[All documentation](docs/README.md) · [Apache 2.0 license](LICENSE) · Online studio · [Color Studio](https://raugen.com/ai-studio/color-studio)

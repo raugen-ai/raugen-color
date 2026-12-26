@@ -1,9 +1,15 @@
-# raugen-color screenshots
+# Raugen Color workspace
 
-This image shows raugen-color with the tool list, the palette generator, and the working palette.
+These screenshots show the bundled studio in dark mode at 1440 × 900. [Open the studio guide](../DESKTOP.md) for step-by-step instructions.
 
-| Screenshot | View |
-| --- | --- |
-| [studio.png](studio.png) | Browser studio with tools, preview, and the working palette |
+## Create
 
-The user guide uses this view to describe the studio. See [Using raugen-color](../DESKTOP.md).
+A five-color palette with the third swatch selected for editing.
+
+![A five-color palette with the third swatch selected for editing](studio.png)
+
+## Extract
+
+The image picker with a sample photograph and palette controls.
+
+![The image picker with a sample photograph and palette controls](extract.png)
