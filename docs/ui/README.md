@@ -4,6 +4,6 @@ This image shows raugen-color with the tool list, the palette generator, and the
 
 | Screenshot | View |
 | --- | --- |
-| [studio.png](studio.png) | Full window with tools, preview, and the working palette |
+| [studio.png](studio.png) | Browser studio with tools, preview, and the working palette |
 
 The user guide uses this view to describe the studio. See [Using raugen-color](../DESKTOP.md).
