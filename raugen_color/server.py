@@ -111,6 +111,7 @@ class StudioApp:
             "tools": TOOLS,
             "colors": palette.colors,
             "focus": palette.focus,
+            "base_hue": round(hsv(palette.colors[0])[0]),
             "mode": palette.mode,
             "angle": palette.angle,
             "radial": palette.radial,

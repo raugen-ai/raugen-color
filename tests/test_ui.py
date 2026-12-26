@@ -28,3 +28,12 @@ def test_studio_tools_and_saved_palette(tmp_path: Path) -> None:
     assert "--color-swatch-1:" in exported.read_text(encoding="utf-8")
     opened = app.open_files([(SAMPLE_PHOTO.name, SAMPLE_PHOTO.read_bytes())])
     assert opened["photo"] == SAMPLE_PHOTO.name
+
+
+def test_hue_control_tracks_the_first_swatch_when_focus_changes(tmp_path: Path) -> None:
+    app = StudioApp(saved_path=tmp_path / "palettes.json")
+    app.action({"op": "edit", "index": 0, "color": "#00FF00"})
+    app.action({"op": "edit", "index": 1, "color": "#0000FF"})
+    state = app.action({"op": "focus", "index": 1})
+    assert state["values"]["hsv"][0] == 240
+    assert state["base_hue"] == 120
