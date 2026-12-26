@@ -70,3 +70,11 @@ Photo uploads have an 80 MB request limit including overhead. Pantone results ar
 Start `python3 run.py` from the checkout and leave the terminal open. If the browser does not appear, open [127.0.0.1:8773](http://127.0.0.1:8773/). To avoid a port conflict, start `python3 run.py --no-browser --port 8873` and visit [the alternate address](http://127.0.0.1:8873/). On Windows use `py -3` in place of `python3`.
 
 Tabs connected to one server share its working session. Use separate processes on different ports for independent projects. The server can write temporary copies to disk. Do not rely on closing a tab to remove them. Look in your browser’s download history for exports. Save your work before stopping the server with **Ctrl+C**.
+
+## Shape a gradient and compare swatches
+
+In **Color Gradient**, click a swatch, change its percentage and press Enter. Stay between adjacent stops. Set two stops to the same percentage for a hard edge. **Space evenly** restores equal spacing. Your positions apply to CSS and gradient PNG exports. Adding, removing or replacing swatches resets spacing. Saved palettes store the colors.
+
+The inspector shows Protan, Deutan and Tritan approximations of the current swatches. Click a preview swatch to edit the original. Compare adjacent colors and use the contrast report separately. The previews use the [Machado, Oliveira and Fernandes model](https://profs.ic.uff.br/~laffernandes/content/publications/journal/2009_tvcg_15%286%29/machado_oliveira_fernandes-tvcg-15%286%29-2009-corrected.pdf).
+
+![Shape a gradient and compare swatches](ui/stops.png)

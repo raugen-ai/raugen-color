@@ -17,3 +17,7 @@ The image picker with a sample photograph and palette controls.
 ## Contrast report
 
 ![Export options for swatches, design tokens and the contrast CSV](report.png)
+
+## Shape a gradient and compare swatches
+
+![Shape a gradient and compare swatches](stops.png)

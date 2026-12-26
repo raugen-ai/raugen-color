@@ -285,3 +285,13 @@
     min-width: 100px;
   }
 }
+.vision-line,.stop-editor {
+  display:flex;
+  align-items:center;
+  margin:5px 0;
+  font-size:11px;
+}
+.vision-line > span {width:54px; color:var(--muted)}
+.vision-line button {flex:1;height:26px;padding:0;min-width:0}
+.stop-editor {gap:10px}
+.stop-editor button {color:var(--accent); white-space:nowrap}

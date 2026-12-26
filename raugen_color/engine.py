@@ -3,13 +3,14 @@
 from __future__ import annotations
 
 import csv
+from bisect import bisect_right
 import json
 import math
 from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from raugen_color.colors import contrast, from_hsv, rgb, to_hex, wcag
+from raugen_color.colors import VISION, simulate, contrast, from_hsv, rgb, to_hex, wcag
 from raugen_color.library import (
     SAMPLE_PHOTO,
     named_categories,
@@ -97,10 +98,22 @@ def _stop_color(colors: list[str], t: float) -> tuple[int, int, int]:
     return _lerp(tuple(rgb(colors[index])), tuple(rgb(colors[index + 1])), local)  # type: ignore[arg-type]
 
 
-def render_gradient(colors: list[str], angle: float, radial: bool, width: int, height: int) -> Image.Image:
+def render_gradient(colors: list[str], angle: float, radial: bool, width: int, height: int,
+                    positions: list[float] | None = None) -> Image.Image:
     stops = [rgb(color) for color in colors]
     pixels = bytearray(width * height * 3)
-    last = max(1, len(stops) - 1)
+    if positions is None:
+        positions = [100*i / max(1, len(stops)-1) for i in range(len(stops))]
+
+    def segment(t):
+        percent = t * 100
+        i = bisect_right(positions, percent) - 1
+        if i < 0:
+            return stops[0], stops[0], 0
+        if i == len(stops)-1:
+            return stops[i], stops[i], 0
+        return stops[i], stops[i+1], (percent - positions[i]) / (positions[i+1] - positions[i])
+
     if radial:
         cx, cy = width / 2, height / 2
         radius = math.hypot(width, height) / 2 or 1
@@ -108,10 +121,7 @@ def render_gradient(colors: list[str], angle: float, radial: bool, width: int, h
             row = y * width * 3
             for x in range(width):
                 t = min(1.0, math.hypot(x - cx, y - cy) / radius)
-                scaled = t * last
-                index = min(last - 1, int(scaled)) if last else 0
-                local = scaled - index
-                start, end = stops[index], stops[min(index + 1, len(stops) - 1)]
+                start, end, local = segment(t)
                 offset = row + x * 3
                 pixels[offset] = int(start[0] + (end[0] - start[0]) * local)
                 pixels[offset + 1] = int(start[1] + (end[1] - start[1]) * local)
@@ -128,10 +138,7 @@ def render_gradient(colors: list[str], angle: float, radial: bool, width: int, h
         row = y * width * 3
         for x in range(width):
             t = max(0.0, min(1.0, ((x - x0) * vx + (y - y0) * vy) / denom))
-            scaled = t * last
-            index = min(last - 1, int(scaled)) if last else 0
-            local = scaled - index
-            start, end = stops[index], stops[min(index + 1, len(stops) - 1)]
+            start, end, local = segment(t)
             offset = row + x * 3
             pixels[offset] = int(start[0] + (end[0] - start[0]) * local)
             pixels[offset + 1] = int(start[1] + (end[1] - start[1]) * local)
@@ -175,6 +182,7 @@ def export_png(
     *,
     angle: float = 115,
     gradient: bool = False,
+    positions: list[float] | None = None,
     radial: bool = False,
     photo: Image.Image | None = None,
     position: str = "Bottom",
@@ -183,7 +191,7 @@ def export_png(
     if photo is not None:
         image = render_collage(photo, colors, position)
     elif gradient:
-        image = render_gradient(colors, angle, radial, 1440, 810)
+        image = render_gradient(colors, angle, radial, 1440, 810, positions)
     else:
         image = render_palette(colors)
     image.save(target, format="PNG")
@@ -259,6 +267,20 @@ class Engine:
 
     def set_position(self, value: str) -> None:
         self.palette.position = value
+
+    def set_stops(self, positions: list[float] | None) -> None:
+        if positions is not None:
+            if (not isinstance(positions, list) or len(positions) != len(self.colors)
+                    or any(type(p) not in (int, float) or not 0 <= p <= 100 for p in positions)
+                    or positions != sorted(positions)):
+                raise StudioError("Use one percentage per color, in order from 0 to 100.")
+            positions = positions.copy()
+        self.palette.stops = positions
+
+    def vision_preview(self, mode: str) -> list[str]:
+        if mode not in VISION:
+            raise StudioError("Choose Protan, Deutan or Tritan.")
+        return [simulate(color, mode) for color in self.colors]
 
     def set_angle(self, value: int) -> None:
         self.palette.angle = value
@@ -341,6 +363,7 @@ class Engine:
             self.palette.colors,
             angle=self.palette.angle,
             gradient=self.palette.gradient,
+            positions=self.palette.stops,
             radial=self.palette.radial,
             photo=self.photo if collage else None,
             position=self.palette.position,

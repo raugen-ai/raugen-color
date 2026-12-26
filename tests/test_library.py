@@ -49,3 +49,25 @@ def test_pair_report_sorts_by_ratio_and_keeps_swatch_positions(tmp_path):
     with path.open(newline="") as handle:
         parsed = list(csv.DictReader(handle))
     assert len(parsed) == 6 and parsed[0]["normal_aaa"] == "True"
+
+
+def test_gradient_positions_and_vision(tmp_path):
+    import pytest
+    from raugen_color.model import StudioError
+    from raugen_color.engine import render_gradient
+
+    color = Engine(tool_id="color-gradient-maker")
+    color.replace(["#000000", "#FF0000", "#FFFFFF"])
+    color.set_stops([0, 25, 100])
+    assert "#FF0000 25%" in color.palette.css()
+    image = render_gradient(color.colors, 90, False, 100, 10, color.palette.positions())
+    assert image.getpixel((25, 5)) == (255, 0, 0)
+    for mode in ("Protan", "Deutan", "Tritan"):
+        preview = color.vision_preview(mode)
+        assert preview[0] == "#000000" and preview[2] == "#FFFFFF"
+        assert preview[1] != color.colors[1] == "#FF0000"
+    with pytest.raises(StudioError):
+        color.set_stops([5, 3, 90])
+    assert color.palette.positions() == [0, 25, 100]
+    color.add()
+    assert color.palette.stops is None

@@ -194,6 +194,7 @@ class Palette:
         self.focus = 0
         self.mode = "Analogous"
         self.angle = 115
+        self.stops: list[float] | None = None
         self.radial = False
         self.amount = 5
         self.position = "Bottom"
@@ -216,7 +217,15 @@ class Palette:
 
     def css(self) -> str:
         kind = "radial-gradient(circle, " if self.radial else f"linear-gradient({self.angle}deg, "
-        return kind + ", ".join(self.colors) + ")"
+        values = self.colors if self.stops is None else [
+            f"{color} {stop:g}%" for color, stop in zip(self.colors, self.stops)
+        ]
+        return kind + ", ".join(values) + ")"
+
+    def positions(self) -> list[float]:
+        if self.stops is not None:
+            return self.stops.copy()
+        return [100*i/(len(self.colors)-1) for i in range(len(self.colors))]
 
     def select_tool(self, tool_id: str) -> None:
         self.tool_id = tool(tool_id)["id"]
@@ -235,6 +244,7 @@ class Palette:
             parsed.append(value)
         if not MIN_SWATCHES <= len(parsed) <= MAX_SWATCHES:
             raise StudioError("A palette needs 2 to 12 colors.")
+        self.stops = None
         self.colors = steps(parsed[0], parsed[-1], len(parsed)) if self.ramp else parsed
         self.focus = 0
 
@@ -254,6 +264,7 @@ class Palette:
             raise StudioError("Gradient steps are set with the step control.")
         if len(self.colors) >= MAX_SWATCHES:
             raise StudioError("A palette can hold 12 colors.")
+        self.stops = None
         self.colors.append(self.colors[self.focus])
         self.focus = len(self.colors) - 1
 
@@ -262,6 +273,7 @@ class Palette:
             raise StudioError("Gradient steps are set with the step control.")
         if len(self.colors) <= MIN_SWATCHES:
             raise StudioError("A palette needs at least two colors.")
+        self.stops = None
         self.colors = [color for i, color in enumerate(self.colors) if i != index]
         self.focus = min(self.focus, len(self.colors) - 1)
 
@@ -289,10 +301,12 @@ class Palette:
         self.replace(harmonize(color, self.mode))
 
     def set_steps(self, count: int) -> None:
+        self.stops = None
         self.colors = steps(self.colors[0], self.colors[-1], count)
         self.focus = 0
 
     def reset(self) -> None:
+        self.stops = None
         self.colors = first_palette(self.tool_id)
         self.focus = 0
 

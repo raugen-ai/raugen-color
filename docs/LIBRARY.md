@@ -96,3 +96,17 @@ The table lists public imports and selected methods. See the [engine](../raugen_
 | `StudioError` | Raised when a photo or export cannot be completed |
 
 [Studio guide](DESKTOP.md) · [Documentation index](README.md)
+
+## Shape a gradient and compare swatches
+
+```python
+from raugen_color import Engine
+
+palette = Engine(tool_id="color-gradient-maker")
+palette.replace(["#183352", "#117799", "#FCF5E1"])
+palette.set_stops([0, 35, 100])
+palette.export_palette("ramp.css", "CSS")
+print(palette.vision_preview("Deutan"))
+```
+
+Use one ordered percentage per color, or `set_stops(None)` to reset. `vision_preview` accepts `Protan`, `Deutan` or `Tritan` and returns a separate list of hex values. The simulation applies [full-severity matrices](https://github.com/njsmith/colorspacious/blob/master/colorspacious/cvd.py) to linear RGB.

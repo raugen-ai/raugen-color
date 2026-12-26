@@ -78,12 +78,34 @@ def from_cmyk(values: list[float] | tuple[float, ...]) -> str:
     return to_hex([255 * (1 - n / 100) * (1 - k / 100) for n in (c, m, y)])
 
 
-def luminance(color: str) -> float:
+# Machado, Oliveira & Fernandes (2009), linear RGB matrices at severity 1.0.
+# https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html
+VISION = {
+    "Protan": ((.152286, 1.052583, -.204868), (.114503, .786281, .099216), (-.003882, -.048116, 1.051998)),
+    "Deutan": ((.367322, .860646, -.227968), (.280085, .672501, .047413), (-.011820, .042940, .968881)),
+    "Tritan": ((1.255528, -.076749, -.178779), (-.078411, .930809, .147602), (.004733, .691367, .303900)),
+}
+
+
+def simulate(color: str, mode: str) -> str:
+    def encode(value):
+        value = clamp(value, 1)
+        return 255 * (12.92 * value if value <= .0031308 else 1.055 * value ** (1 / 2.4) - .055)
+
+    linear = _linear(color)
+    return to_hex([encode(sum(w * x for w, x in zip(row, linear))) for row in VISION[mode]])
+
+
+def _linear(color: str) -> list[float]:
     channels = []
     for channel in rgb(color):
         value = channel / 255
         channels.append(value / 12.92 if value <= 0.04045 else ((value + 0.055) / 1.055) ** 2.4)
-    r, g, b = channels
+    return channels
+
+
+def luminance(color: str) -> float:
+    r, g, b = _linear(color)
     return 0.2126 * r + 0.7152 * g + 0.0722 * b
 
 

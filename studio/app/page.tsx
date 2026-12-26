@@ -25,6 +25,8 @@ type State = {
   base_hue: number;
   mode: string;
   angle: number;
+  stops: number[];
+  vision: Record<string, string[]>;
   radial: boolean;
   amount: number;
   position: string;
@@ -670,6 +672,34 @@ export default function Page() {
                 />
               ))}
             </div>
+            {(state.tool === "color-gradient-maker" || state.tool === "popular-color-gradient") && (
+              <div className="stop-editor">
+                <label className="field">
+                  <span>Stop {state.focus + 1} position (%)</span>
+                  <input
+                    type="number"
+                    min={state.stops[state.focus - 1] ?? 0}
+                    max={state.stops[state.focus + 1] ?? 100}
+                    step="any"
+                    key={state.focus + "-" + state.stops.join(",")}
+                    defaultValue={+state.stops[state.focus].toFixed(3)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter") e.currentTarget.blur();
+                    }}
+                    onBlur={(e) => {
+                      const v = e.target.valueAsNumber;
+                      e.target.value = String(+state.stops[state.focus].toFixed(3));
+                      if (Number.isFinite(v))
+                        act({
+                          op: "set_stops",
+                          positions: state.stops.map((n, i) => (i === state.focus ? v : n)),
+                        });
+                    }}
+                  />
+                </label>
+                <button onClick={() => act({ op: "set_stops", positions: null })}>Space evenly</button>
+              </div>
+            )}
             <div className="selected-color">
               <span style={{ background: state.colors[state.focus] }} />
               <div>
@@ -707,6 +737,23 @@ export default function Page() {
                 Move right
               </button>
             </div>
+          </div>
+          <PanelHeading>Color vision preview</PanelHeading>
+          <div className="panel-body">
+            {Object.entries(state.vision).map(([mode, colors]) => (
+              <div className="vision-line" key={mode}>
+                <span>{mode}</span>
+                {colors.map((color, i) => (
+                  <button
+                    key={i}
+                    aria-label={`${mode} swatch ${i + 1}, ${color}`}
+                    title={color}
+                    style={{ background: color }}
+                    onClick={() => act({ op: "focus", index: i })}
+                  />
+                ))}
+              </div>
+            ))}
           </div>
           <PanelHeading count={state.saved.length}>Saved palettes</PanelHeading>
           <div className="panel-body">

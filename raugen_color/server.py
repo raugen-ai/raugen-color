@@ -114,6 +114,8 @@ class StudioApp:
             "base_hue": round(hsv(palette.colors[0])[0]),
             "mode": palette.mode,
             "angle": palette.angle,
+            "stops": palette.positions(),
+            "vision": {mode: self.engine.vision_preview(mode) for mode in ("Protan", "Deutan", "Tritan")},
             "radial": palette.radial,
             "amount": palette.amount,
             "position": palette.position,
@@ -182,8 +184,10 @@ class StudioApp:
             engine.set_amount(int(payload.get("value") or 5))
         elif op == "set_position":
             engine.set_position(str(payload.get("value") or "Bottom"))
+        elif op == "set_stops":
+            engine.set_stops(payload.get("positions"))
         elif op == "set_angle":
-            engine.set_angle(int(payload.get("value") or 115))
+            engine.set_angle(int(payload.get("value", 115)))
         elif op == "set_radial":
             engine.set_radial(bool(payload.get("radial")))
         elif op == "apply_library":
@@ -228,7 +232,7 @@ class StudioApp:
         if palette.tool_id == "palette-collage-maker" and self.engine.photo is not None:
             image = render_collage(self.engine.photo, palette.colors, palette.position)
         elif palette.gradient:
-            image = render_gradient(palette.colors, palette.angle, palette.radial, 960, 540)
+            image = render_gradient(palette.colors, palette.angle, palette.radial, 960, 540, palette.stops)
         else:
             image = render_palette(palette.colors, 960, 540)
         return _png(image)

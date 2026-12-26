@@ -17,6 +17,10 @@ Build a palette from a photograph, a single hue or a list of hex values. Check f
 
 Choose **Contrast CSV** to compare every pair in a palette. The spreadsheet starts with the highest contrast and lists the swatch numbers, hex values, ratio and AA and AAA results for normal and large text.
 
+## Shape a gradient and compare swatches
+
+Choose **Gradients** and set each swatch’s stop position. Compare the palette in three color vision previews while keeping its original hex values.
+
 ## Run locally
 
 Use [Python 3.11 or later](https://www.python.org/downloads/), Git and a current browser on Windows, macOS or Linux. The studio includes a sample photo and a built-in color library, so you can explore without importing a file.
