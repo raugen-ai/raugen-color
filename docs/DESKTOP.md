@@ -17,6 +17,8 @@ The workspace has four areas:
 | Preview | The library, wheel, gradient, photo, contrast sample, or Pantone matches |
 | Working palette | Swatches and palettes saved on this device |
 
+The studio opens in dark mode. Use **Light** or **Dark** in the header to switch, and the choice stays on this device.
+
 The status bar shows the current tool and the number of swatches.
 
 ## Choose a tool

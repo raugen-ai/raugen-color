@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { ThemeToggle } from "./theme";
 
 type Tool = { id: string; group: string; title: string; description: string };
 type LibraryItem = { name: string; hex?: string; colors?: string[]; category?: string; code?: string };
@@ -105,7 +106,10 @@ export default function Page() {
     <div className="app">
       <header className="header">
         <div className="brand"><span className="mark">C</span> raugen-color</div>
-        <div className="local">Local · this device</div>
+        <div className="header-end">
+          <ThemeToggle />
+          <div className="local">Local · this device</div>
+        </div>
       </header>
       <div className="toolbar">
         <button className="primary" onClick={() => openRef.current?.click()}>Open photo</button>
