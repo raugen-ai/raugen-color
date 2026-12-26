@@ -171,6 +171,7 @@ export default function Page() {
             { id: "png", label: "PNG image", detail: "Palette, gradient, or photo collage" },
             { id: "css", label: "CSS stylesheet", detail: "Color variables and gradient" },
             { id: "svg", label: "SVG vector", detail: "Scalable palette swatches" },
+            { id: "csv", label: "Contrast report", detail: "All swatch pairs · AA and AAA results" },
             { id: "json", label: "JSON palette", detail: "Color values as structured data" },
             { id: "tailwind", label: "Tailwind colors", detail: "Theme color variables" },
           ]}
@@ -287,6 +288,9 @@ export default function Page() {
           </ToolButton>
           <ToolButton icon="text" onClick={() => download("css")}>
             Export CSS
+          </ToolButton>
+          <ToolButton icon="export" disabled={state.colors.length < 2} onClick={() => download("csv")}>
+            Contrast CSV
           </ToolButton>
         </ToolGroup>
       </div>

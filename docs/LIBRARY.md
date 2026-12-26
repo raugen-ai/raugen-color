@@ -19,6 +19,8 @@ score = contrast(*palette.colors[:2])
 print(round(score, 2), wcag(score))
 palette.export_palette("theme.css", "Tailwind")
 palette.export_palette("colors.json", "JSON")
+print(palette.contrast_report()[0])
+palette.export_contrast("contrast.csv")
 ```
 
 Pass the unrounded ratio to `wcag` so rounding cannot change a borderline result. The Tailwind file contains an `@theme` block. JSON preserves swatch order. The format names for `export_palette` are case-sensitive.
@@ -49,6 +51,8 @@ print(colors.saved[0])
 ```
 
 With no `saved_path`, saved entries live in memory. The saved collection is a list of palettes, while a JSON export holds one palette. Invalid edits and unsupported photo or output formats can raise `StudioError`. Validate user input with `hex_color` before replacing a palette.
+
+`Engine.contrast_report()` returns dictionaries sorted by decreasing ratio. Each contains `swatch_a`, `color_a`, `swatch_b`, `color_b`, `ratio` and the four boolean fields returned by `wcag`. Swatches are numbered from 1. `Engine.export_contrast(path)` writes the same rows to a UTF-8 CSV with a header. It requires two or more colors.
 
 ## API reference
 

@@ -15,6 +15,8 @@ Build a palette from a photograph, a single hue or a list of hex values. Check f
 3. Open **Contrast**. The first color is the text, the second is its background. Check the normal and large text results separately.
 4. Select the first swatch, edit **HEX value** and press Tab to compare another shade. Choose **Save palette** to keep it locally or **Export CSS** to use the values in a project.
 
+Choose **Contrast CSV** to compare every pair in a palette. The spreadsheet starts with the highest contrast and lists the swatch numbers, hex values, ratio and AA and AAA results for normal and large text.
+
 ## Run locally
 
 Use [Python 3.11 or later](https://www.python.org/downloads/), Git and a current browser on Windows, macOS or Linux. The studio includes a sample photo and a built-in color library, so you can explore without importing a file.
@@ -35,6 +37,7 @@ The launcher creates `.venv` and installs missing dependencies on first use. All
 | --- | --- |
 | Paste a palette | 2–12 colors in three- or six-digit hex |
 | Open a photo | PNG, JPG, JPEG, WebP, GIF, BMP, TIF, TIFF |
+| Export report | CSV of all swatch pairs and contrast results |
 | Export values | CSS custom properties, Tailwind theme variables, JSON array of hex strings |
 | Export artwork | SVG swatches or a PNG of the palette, gradient or collage |
 

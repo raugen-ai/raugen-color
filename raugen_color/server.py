@@ -238,6 +238,8 @@ class StudioApp:
             path = self.folder / "palette.png"
             self.engine.export_png(path)
             return path, "image/png"
+        if kind == "csv":
+            return self.engine.export_contrast(self.folder / "contrast.csv"), "text/csv; charset=utf-8"
         names = {"css": "CSS", "json": "JSON", "svg": "SVG", "tailwind": "Tailwind"}
         if kind not in names:
             raise StudioError("Unknown export.")

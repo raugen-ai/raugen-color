@@ -41,6 +41,12 @@ Use **Gradients → Color Gradient** to preview a continuous blend. Adjust **Ang
 
 In **Convert**, choose the tool for HEX, RGB, HSV or CMYK and enter the values for the selected color. Review the nearest reference colors alongside their codes.
 
+## Review all swatch pairs
+
+Choose **Contrast CSV** on the toolbar or **Export → Contrast report**. Open `contrast.csv` in a spreadsheet. A five-swatch palette has ten pairs. Filter the `normal_aa` column to `True` to shortlist text and background combinations, then use the swatch numbers to find them on the canvas.
+
+Each pair appears once, sorted by decreasing contrast. Equal hex values in different positions are kept. The checks use the full ratio before display rounding.
+
 ## Save or share
 
 **Save palette** stores up to 24 recent palettes in `~/.config/raugen-color/palettes.json` under your home directory. Select a saved row to reload it. Save an exported copy for long-term use. The saved swatches do not include the original photo.
@@ -53,6 +59,7 @@ Use **Copy colors** for a quick transfer. Choose **Export → CSS stylesheet** f
 | --- | --- |
 | Paste a palette | 2–12 colors in three- or six-digit hex |
 | Open a photo | PNG, JPG, JPEG, WebP, GIF, BMP, TIF, TIFF |
+| Export report | CSV of all swatch pairs and contrast results |
 | Export values | CSS custom properties, Tailwind theme variables, JSON array of hex strings |
 | Export artwork | SVG swatches or a PNG of the palette, gradient or collage |
 

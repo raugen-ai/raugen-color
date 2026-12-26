@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
+import csv
 import json
 import math
 from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from raugen_color.colors import from_hsv, rgb, to_hex
+from raugen_color.colors import contrast, from_hsv, rgb, to_hex, wcag
 from raugen_color.library import (
     SAMPLE_PHOTO,
     named_categories,
@@ -308,6 +309,27 @@ class Engine:
         self.saved = [colors for index, colors in enumerate(self.saved) if index != row]
         if self.saved_path is not None:
             save_saved(self.saved_path, self.saved)
+
+    def contrast_report(self) -> list[dict]:
+        """Return one row per pair, sorted by descending unrounded contrast."""
+        rows = []
+        for index, first in enumerate(self.colors):
+            for other, second in enumerate(self.colors[index + 1:], index + 1):
+                ratio = contrast(first, second)
+                rows.append(dict(swatch_a=index + 1, color_a=first, swatch_b=other + 1,
+                                 color_b=second, ratio=ratio, **wcag(ratio)))
+        return sorted(rows, key=lambda row: row["ratio"], reverse=True)
+
+    def export_contrast(self, path: str | Path) -> Path:
+        rows = self.contrast_report()
+        if not rows:
+            raise StudioError("Add at least two swatches for a contrast report.")
+        target = Path(path)
+        with target.open("w", encoding="utf-8", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+            writer.writeheader()
+            writer.writerows(rows)
+        return target
 
     def export_palette(self, path: str | Path, fmt: str) -> Path:
         return export_palette(path, self.palette.colors, fmt, self.palette.css())

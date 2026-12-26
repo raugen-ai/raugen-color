@@ -13,3 +13,7 @@ A five-color palette with the third swatch selected for editing.
 The image picker with a sample photograph and palette controls.
 
 ![The image picker with a sample photograph and palette controls](extract.png)
+
+## Contrast report
+
+![Export options for swatches, design tokens and the contrast CSV](report.png)
