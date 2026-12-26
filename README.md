@@ -1,5 +1,7 @@
 # Raugen Color
 
+**Create palettes, sample photos, and check contrast before exporting design tokens.**
+
 Build a palette from a photograph, a single hue or a list of hex values. Check foreground and background contrast, then export the same swatches as CSS variables, a Tailwind theme or a visual reference.
 
 [Studio guide](docs/DESKTOP.md) · [Python API](docs/LIBRARY.md) · [Screenshots](docs/ui/README.md) · [Build a desktop package](packaging/README.md)
